@@ -1,0 +1,367 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<liquids Lang="fr" Encoding="utf-8">
+  <liquid Name="Acid">
+    <circulatoryLossTerm>fuites</circulatoryLossTerm>
+    <circulatoryLossNoun>fuite</circulatoryLossNoun>
+    <displayName>{{G|acide}}</displayName>
+    <adjective>{{G|acide}}</adjective>
+    <waterRitualName>acide</waterRitualName>
+    <smearedAdjective>{{G|acide}}</smearedAdjective>
+    <smearedName>{{G|à l'acide}}</smearedName>
+    <stainedName>{{G|acide}}</stainedName>
+    <part Name="MessageOnDrink" Message="{{G|C'est corrosif !}}"/>
+    <part Name="DamageOnDrink" Message="par {{G|boisson d'acide}}!"/>
+    <part Name="AcidEating" DamageMessage="par {{G|acide}}!"/>
+  </liquid>
+  <liquid Name="Asphalt">
+    <circulatoryLossTerm>fuites</circulatoryLossTerm>
+    <circulatoryLossNoun>fuite</circulatoryLossNoun>
+    <displayName>{{K|à l'asphalte}}</displayName>
+    <adjective>{{K|goudronneux}}</adjective>
+    <waterRitualName>étalon</waterRitualName>
+    <smearedAdjective>{{K|goudronneux}}</smearedAdjective>
+    <smearedName>{{K|à gaz}}</smearedName>
+    <stainedName>{{K|tar}}</stainedName>
+    <part Name="MessageOnDrink" Message="{{K|Ça brûle !}}"/>
+    <part Name="DamageOnDrink" Message="par {{K|boisson d'asphalte}}!"/>
+  </liquid>
+  <liquid Name="Algae">
+    <circulatoryLossTerm>fuites</circulatoryLossTerm>
+    <circulatoryLossNoun>fuite</circulatoryLossNoun>
+    <displayName>{{g|les algues}}</displayName>
+    <adjective>{{g|les algues}}</adjective>
+    <waterRitualName>les algues</waterRitualName>
+    <smearedAdjective>{{g|les algues}}</smearedAdjective>
+    <smearedName>{{g|couverts d'algues}}</smearedName>
+    <stainedName>{{g|les algues}}</stainedName>
+    <part Name="SnackOnDrink" Message="Le sel pique votre bouche et remplit votre souffle de l'air du lac."/>
+  </liquid>
+  <liquid Name="Blood">
+    <circulatoryLossTerm>saignement</circulatoryLossTerm>
+    <circulatoryLossNoun>sang</circulatoryLossNoun>
+    <displayName>{{r|sang}}</displayName>
+    <adjective>{{r|sang}}</adjective>
+    <waterRitualName>sang</waterRitualName>
+    <smearedAdjective>{{r|sang}}</smearedAdjective>
+    <smearedName>{{r|sang}}</smearedName>
+    <stainedName>{{r|sang}}</stainedName>
+    <part Name="MessageOnDrink" Message="Il a un goût métallique."/>
+  </liquid>
+  <liquid Name="BrainBrine">
+    <circulatoryLossTerm>fuites</circulatoryLossTerm>
+    <circulatoryLossNoun>fuite</circulatoryLossNoun>
+    <displayName>{{brainbrine|saline du cerveau}}</displayName>
+    <adjective>{{nervous|nerveux}}</adjective>
+    <waterRitualName>saline du cerveau</waterRitualName>
+    <smearedAdjective>{{nervous|nerveux}}</smearedAdjective>
+    <smearedName>{{nervous|nerveux}}</smearedName>
+    <stainedName>{{brainbrine|la brume cérébrale}}</stainedName>
+  </liquid>
+  <liquid Name="Cider">
+    <circulatoryLossTerm>fuites</circulatoryLossTerm>
+    <circulatoryLossNoun>fuite</circulatoryLossNoun>
+    <displayName>{{cider|cidre}}</displayName>
+    <adjective>{{cider|épicé}}</adjective>
+    <waterRitualName>cidre</waterRitualName>
+    <smearedAdjective>{{cider|parfumé}}</smearedAdjective>
+    <smearedName>{{cider|parfumé}}</smearedName>
+    <stainedName>{{cider|cidre}}</stainedName>
+    <part Name="DrankWine" Message="Il est épicé et délicieux."/>
+  </liquid>
+  <liquid Name="CloningDraught">
+    <circulatoryLossTerm>fuites</circulatoryLossTerm>
+    <circulatoryLossNoun>fuite</circulatoryLossNoun>
+    <displayName>{{cloning|débit de clonage}}</displayName>
+    <adjective>{{cloning|homogénéisés}}</adjective>
+    <waterRitualName>débit</waterRitualName>
+    <smearedAdjective>{{cloning|homogénéisés}}</smearedAdjective>
+    <smearedName>{{cloning|homogénéisés}}</smearedName>
+    <stainedName>{{cloning|débit de clonage}}</stainedName>
+    <part Name="CloningBehaviors" DrinkMessage="Vous vous sentez inquiétant et ambivalent."/>
+  </liquid>
+  <liquid Name="Convalessence">
+    <circulatoryLossTerm>fuites</circulatoryLossTerm>
+    <circulatoryLossNoun>fuite</circulatoryLossNoun>
+    <displayName>{{C|convalessence}}</displayName>
+    <adjective>{{C|luminous}}</adjective>
+    <waterRitualName>convalessence</waterRitualName>
+    <smearedAdjective>{{C|luminous}}</smearedAdjective>
+    <smearedName>{{C|luminous}}</smearedName>
+    <stainedName>{{C|convalessence}}</stainedName>
+    <part Name="MessageOnDrink" Message="Il est effervescent !"/>
+    <freezeObject Name="CryoGas">
+      <verb>sublimer</verb>
+    </freezeObject>
+  </liquid>
+  <liquid Name="Gel">
+    <slipperyMessage>{{Y|=subject.Does:slip= sur le gel !}}</slipperyMessage>
+    <circulatoryLossTerm>fuites</circulatoryLossTerm>
+    <circulatoryLossNoun>fuite</circulatoryLossNoun>
+    <displayName>{{Y|gel}}</displayName>
+    <adjective>{{Y|à l'absence de}}</adjective>
+    <waterRitualName>gel</waterRitualName>
+    <smearedAdjective>{{Y|à l'absence de}}</smearedAdjective>
+    <smearedName>{{Y|à l'absence de}}</smearedName>
+    <stainedName>{{Y|gel}}</stainedName>
+    <part Name="MessageOnDrink" Message="C'est très gras."/>
+  </liquid>
+  <liquid Name="GreenGoo">
+    <circulatoryLossTerm>écoulement</circulatoryLossTerm>
+    <circulatoryLossNoun>la boue</circulatoryLossNoun>
+    <displayName>{{G|gout vert}}</displayName>
+    <adjective>{{G|Le gout}}</adjective>
+    <waterRitualName>le goût</waterRitualName>
+    <smearedAdjective>{{G|Le gout}}</smearedAdjective>
+    <smearedName>{{G|Le gout}}</smearedName>
+    <stainedName>{{G|le goût}}</stainedName>
+    <part Name="PoisonOnGoingProne" Message="La colle toxique brûle vos yeux."/>
+    <part Name="PoisonOnDrink" Message="Vous sentez le poison courir dans vos veines !"/>
+    <part Name="MessageOnDrink" Message="C'est horrible !"/>
+  </liquid>
+  <liquid Name="Honey">
+    <circulatoryLossTerm>fuites</circulatoryLossTerm>
+    <circulatoryLossNoun>fuite</circulatoryLossNoun>
+    <displayName>{{w|miel}}</displayName>
+    <adjective>{{w|miellé}}</adjective>
+    <waterRitualName>miel</waterRitualName>
+    <smearedAdjective>{{w|collant}}</smearedAdjective>
+    <smearedName>{{w|collant}}</smearedName>
+    <stainedName>{{w|miel}}</stainedName>
+    <part Name="SnackOnDrink" Message="C'est délicieux !"/>
+  </liquid>
+  <liquid Name="Ink">
+    <slipperyMessage>{{K|=subject.Does:slip= sur l'encre !}}</slipperyMessage>
+    <circulatoryLossTerm>fuites</circulatoryLossTerm>
+    <circulatoryLossNoun>fuite</circulatoryLossNoun>
+    <displayName>{{K|l'encre}}</displayName>
+    <adjective>{{K|en couleur}}</adjective>
+    <waterRitualName>l'encre</waterRitualName>
+    <smearedAdjective>{{K|en couleur}}</smearedAdjective>
+    <smearedName>{{K|en couleur}}</smearedName>
+    <stainedName>{{K|l'encre}}</stainedName>
+    <part Name="MessageOnDrink" Message="C'est très noir."/>
+  </liquid>
+  <liquid Name="Lava">
+    <circulatoryLossTerm>fuites</circulatoryLossTerm>
+    <circulatoryLossNoun>fuite</circulatoryLossNoun>
+    <displayName>{{lava|la lave}}</displayName>
+    <adjective>{{lava|magmatique}}</adjective>
+    <waterRitualName>la lave</waterRitualName>
+    <smearedAdjective>{{lava|magmatique}}</smearedAdjective>
+    <smearedName>{{lava|couverts de lave}}</smearedName>
+    <stainedName>{{lava|la lave}}</stainedName>
+    <part Name="MessageOnDrink" Message="{{lava|Elle brûle !}}"/>
+    <part Name="DamageOnDrink" Message="par {{lava|boire de la lave}}!"/>
+    <part Name="AccomplishmentOnDrink">
+      <accomplishment>Inexplicablement, vous avez bu de la lave.</accomplishment>
+      <muralText>Pour des raisons tenues secrètes par la sphinx de l'expérience subjective, =name= a bu le thé interdit.</muralText>
+      <gospelText>En voyageant à travers =player.zone.name=, =name= s'est arrêté dans une taverne de =landmark.nearest=. Là, =player.subjective= a perdu un pari et a bu avec honte un verre de lave. Miraculeusement, =player.subjective= est sorti de la taverne intact.</gospelText>
+    </part>
+    <freezeObject Name="SmallBoulder">
+      <verb>solidifier</verb>
+    </freezeObject>
+    <freezeObject Name="MediumBoulder">
+      <verb>solidifier</verb>
+    </freezeObject>
+    <freezeObject Name="Shale">
+      <verb>solidifier</verb>
+    </freezeObject>
+  </liquid>
+  <liquid Name="NeutronFlux">
+    <circulatoryLossTerm>fluxant</circulatoryLossTerm>
+    <circulatoryLossNoun>fluxation</circulatoryLossNoun>
+    <displayName>{{neutronic|neutron}} {{Y|flux}}</displayName>
+    <adjective>{{neutronic|neutronique}}</adjective>
+    <waterRitualName>rituel de l'eau</waterRitualName>
+    <smearedAdjective>{{neutronic|neutronique}}</smearedAdjective>
+    <smearedName>{{neutronic|neutre}}</smearedName>
+    <stainedName>{{neutronic|flux}}</stainedName>
+  </liquid>
+  <liquid Name="Oil">
+    <slipperyMessage>{{C|=subject.Does:slip= sur l'huile !}}</slipperyMessage>
+    <circulatoryLossTerm>fuites</circulatoryLossTerm>
+    <circulatoryLossNoun>fuite</circulatoryLossNoun>
+    <displayName>{{K|pétrole}}</displayName>
+    <adjective>{{K|huileuse}}</adjective>
+    <waterRitualName>pétrole</waterRitualName>
+    <smearedAdjective>{{K|huileuse}}</smearedAdjective>
+    <smearedName>{{K|huileuse}}</smearedName>
+    <stainedName>{{K|pétrole}}</stainedName>
+    <part Name="MessageOnDrink" Message="{{K|C'est dégoûtant !}}"/>
+  </liquid>
+  <liquid Name="Ooze">
+    <circulatoryLossTerm>écoulement</circulatoryLossTerm>
+    <circulatoryLossNoun>la boue</circulatoryLossNoun>
+    <displayName>{{K|eau de chaux noire}}</displayName>
+    <adjective>{{K|écoulement}}</adjective>
+    <waterRitualName>la boue</waterRitualName>
+    <smearedAdjective>{{K|écoulement}}</smearedAdjective>
+    <smearedName>{{K|écoulement}}</smearedName>
+    <stainedName>{{K|la boue}}</stainedName>
+    <part Name="MessageOnDrink" Message="C'est dégoûtant !"/>
+    <part Name="DiseaseOnGoingProne" Message="Un relent de putréfaction inonde votre bouche. Vous vous étouffez dans une remontée de bile."/>
+    <part Name="DiseaseOnDrink" Message="Vous vous sentez malade !"/>
+  </liquid>
+  <liquid Name="PrimordialSoup">
+    <circulatoryLossTerm>fuites</circulatoryLossTerm>
+    <circulatoryLossNoun>fuite</circulatoryLossNoun>
+    <displayName>{{c|soupe primordiale}}</displayName>
+    <adjective>{{c|soupe}}</adjective>
+    <waterRitualName>soupe</waterRitualName>
+    <smearedAdjective>{{c|soupe}}</smearedAdjective>
+    <smearedName>{{c|soupe}}</smearedName>
+    <stainedName>{{c|soupe}}</stainedName>
+    <part Name="SoupSludgeSpawner">
+      <spawnMessage>Les liquides réagissant congèlent dans =object.a.name:withTitles=.</spawnMessage>
+      <stopMessage>Les liquides cessent de réagir.</stopMessage>
+      <startMessage>La soupe primordiale =subject.to.the.direction= commence à réagir avec le =liquid.name=.</startMessage>
+    </part>
+    <part Name="HydrateOnDrink" Message="Vous sentez la soupe qui remue dans votre estomac."/>
+  </liquid>
+  <liquid Name="Putrescence">
+    <circulatoryLossTerm>fuites</circulatoryLossTerm>
+    <circulatoryLossNoun>fuite</circulatoryLossNoun>
+    <displayName>{{putrid|dépollution}}</displayName>
+    <adjective>{{putrid|décomposé}}</adjective>
+    <waterRitualName>putrescence</waterRitualName>
+    <smearedAdjective>{{putrid|décomposé}}</smearedAdjective>
+    <smearedName>{{putrid|décomposé}}</smearedName>
+    <stainedName>{{putrid|dépollution}}</stainedName>
+    <part Name="VomitOnDrink" Message="C'est dégoûtant !"/>
+  </liquid>
+  <liquid Name="Salt">
+    <circulatoryLossTerm>fuites</circulatoryLossTerm>
+    <circulatoryLossNoun>fuite</circulatoryLossNoun>
+    <displayName>{{Y|le sel}}</displayName>
+    <adjective>{{Y|salée}}</adjective>
+    <waterRitualName>salt</waterRitualName>
+    <smearedAdjective>{{Y|salée}}</smearedAdjective>
+    <smearedName>{{Y|à l'encrustation de sel}}</smearedName>
+    <stainedName>{{Y|le sel}}</stainedName>
+    <part Name="SaltOnDrink" Message="Blech, c'est salé !"/>
+    <part Name="AltAdjectiveWhenPurityBelow" Alt="{{w|à la pâte}}"/>
+    <freezeObject Name="Halite">
+      <verb>solidifier</verb>
+    </freezeObject>
+  </liquid>
+  <liquid Name="Sap">
+    <circulatoryLossTerm>fuites</circulatoryLossTerm>
+    <circulatoryLossNoun>fuite</circulatoryLossNoun>
+    <displayName>{{W|sacs}}</displayName>
+    <adjective>{{W|sucre}}</adjective>
+    <waterRitualName>sacs</waterRitualName>
+    <smearedAdjective>{{W|saphir}}</smearedAdjective>
+    <smearedName>{{W|saphir}}</smearedName>
+    <stainedName>{{W|sacs}}</stainedName>
+    <part Name="SnackOnDrink" Message="C'est doux."/>
+  </liquid>
+  <liquid Name="Slime">
+    <slipperyMessage>{{slimy|=subject.Does:slip= sur la boue !}}</slipperyMessage>
+    <circulatoryLossTerm>écoulement</circulatoryLossTerm>
+    <circulatoryLossNoun>la boue</circulatoryLossNoun>
+    <displayName>{{slimy|la boue}}</displayName>
+    <adjective>{{slimy|visqueux}}</adjective>
+    <waterRitualName>liquide</waterRitualName>
+    <smearedAdjective>{{slimy|visqueux}}</smearedAdjective>
+    <smearedName>{{slimy|visqueux}}</smearedName>
+    <stainedName>{{g|la boue}}</stainedName>
+    <part Name="ConfuseOnDrink" Message="C'est dégoûtant !"/>
+  </liquid>
+  <liquid Name="Sludge">
+    <circulatoryLossTerm>écoulement</circulatoryLossTerm>
+    <circulatoryLossNoun>la boue</circulatoryLossNoun>
+    <displayName>{{w|boue brune}}</displayName>
+    <adjective>{{w|boue}}</adjective>
+    <waterRitualName>boue</waterRitualName>
+    <smearedAdjective>{{w|boue}}</smearedAdjective>
+    <smearedName>{{w|boue}}</smearedName>
+    <stainedName>{{w|boue}}</stainedName>
+    <part Name="RustOnGoingProne" Message="La boue brune se répand dans votre bouche. Son goût vous fait frissonner."/>
+    <part Name="PoisonOnDrink" Message="Vous vous sentez malade !"/>
+    <part Name="MessageOnDrink" Message="C'est horrible !"/>
+  </liquid>
+  <liquid Name="Sunslag">
+    <circulatoryLossTerm>fuites</circulatoryLossTerm>
+    <circulatoryLossNoun>fuite</circulatoryLossNoun>
+    <displayName>{{sunslag|soleil}}</displayName>
+    <adjective>{{radiant|rayonnant}}</adjective>
+    <waterRitualName>soleil</waterRitualName>
+    <smearedAdjective>{{radiant|rayonnant}}</smearedAdjective>
+    <smearedName>{{radiant|rayonnant}}</smearedName>
+    <stainedName>{{sunslag|soleil}}</stainedName>
+    <part Name="SunSlagOnDrink">
+      <tooMuchMessage>La lumière brûle votre bouche, mais vous ne pouvez pas être plus illuminé.</tooMuchMessage>
+      <noStatMessage>La lumière brûle votre bouche.</noStatMessage>
+      <boostedMessage>
+        La lumière brûle votre bouche et vous inspire.
+
+        Votre rapidité est augmentée de façon permanente par {{rules|=boost=}}.
+      </boostedMessage>
+      <accomplishmentText>Vous avez bu la crème de la Palladium Reef et vous avez été illuminé.</accomplishmentText>
+      <muralText>Vous voyez ? =player.name= Briser les os de Poléï et buvez leur moelle!</muralText>
+      <gospelText>En traversant =terrain.t=, =player.name= fit halte dans une taverne de =landmark.nearest=. =player.subjective= remporta un pari et but triomphalement une dose de scorie solaire. =player.Subjective= =player.verb:were= revigoré et quitta la taverne à une vitesse impossible à suivre.</gospelText>
+    </part>
+  </liquid>
+  <liquid Name="Water">
+    <slipperyMessage>{{C| =subject.Does:slip= sur la glace !}}</slipperyMessage>
+    <circulatoryLossTerm>fuites</circulatoryLossTerm>
+    <circulatoryLossNoun>fuite</circulatoryLossNoun>
+    <displayName>{{B|eau}}</displayName>
+    <adjective>{{Y|dilué}}</adjective>
+    <waterRitualName>eau</waterRitualName>
+    <smearedAdjective>{{B|mouillé}}</smearedAdjective>
+    <smearedName>{{B|mouillé}}</smearedName>
+    <stainedName>{{B|eau}}</stainedName>
+    <part Name="WaterHydration">
+      <amphibiousMessage>=subject.Does:pour= l'eau sur =subject.itself=!</amphibiousMessage>
+      <freshMessage>C'est frais !</freshMessage>
+    </part>
+    <part Name="AltSmearedAdjectiveWhenSecondaryTo" Alt="{{B|mouillé}}"/>
+    <part Name="AltSmearedAdjectiveWhenMixed" Alt="{{Y|dilué}}"/>
+    <part Name="AltNameWhenPure" Alt="{{B|eau douce}}"/>
+  </liquid>
+  <liquid Name="Wax">
+    <circulatoryLossTerm>fuites</circulatoryLossTerm>
+    <circulatoryLossNoun>fuite</circulatoryLossNoun>
+    <displayName>{{Y|la cire fondue}}</displayName>
+    <adjective>{{Y|les cerises}}</adjective>
+    <waterRitualName>la cire</waterRitualName>
+    <smearedAdjective>{{Y|de la cire}}</smearedAdjective>
+    <smearedName>{{Y|de la cire}}</smearedName>
+    <stainedName>{{Y|la cire}}</stainedName>
+    <part Name="TemperatureChangeOnDrink" Message="C'est chaud et dégoûtant."/>
+    <freezeObject Name="Wax Nodule">
+      <verb>geler</verb>
+    </freezeObject>
+    <freezeObject Name="Wax Block">
+      <verb>solidifier</verb>
+    </freezeObject>
+  </liquid>
+  <liquid Name="Wine">
+    <circulatoryLossTerm>fuites</circulatoryLossTerm>
+    <circulatoryLossNoun>fuite</circulatoryLossNoun>
+    <displayName>{{m|vin}}</displayName>
+    <adjective>{{m|lustre}}</adjective>
+    <waterRitualName>vin</waterRitualName>
+    <smearedAdjective>{{m|lustre}}</smearedAdjective>
+    <smearedName>{{m|lustre}}</smearedName>
+    <stainedName>{{m|vin}}</stainedName>
+    <part Name="HydrateOnDrink" Message="Vous êtes réchauffé par le breuvage !"/>
+  </liquid>
+  <liquid Name="WarmStatic">
+    <circulatoryLossTerm>fuites</circulatoryLossTerm>
+    <circulatoryLossNoun>fuite</circulatoryLossNoun>
+    <displayName>{{Y|chaud statique}}</displayName>
+    <adjective>{{Y|entropie}}</adjective>
+    <waterRitualName>chaud statique</waterRitualName>
+    <smearedAdjective>{{Y|entropie}}</smearedAdjective>
+    <smearedName>{{Y|entropie}}</smearedName>
+    <stainedName>{{Y|chaud statique}}</stainedName>
+    <part Name="GlitchOnPour">
+      <messageObject>=subject.T= =verb:glitch= dans =object.an=.</messageObject>
+      <messageZone>L'espace autour de vous commence à glisser.</messageZone>
+      <accomplishmentObject>Vous avez versé l'entropie brute de l'univers sur les choses et les avez fait glisser dans d'autres.</accomplishmentObject>
+      <accomplishmentZone>Vous avez versé l'entropie brute de l'univers sur le sol et avez fait glisser l'espace autour de vous.</accomplishmentZone>
+    </part>
+  </liquid>
+</liquids>

@@ -1,0 +1,800 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<inventoryActions Lang="fr" Encoding="utf-8">
+  <inventoryAction Name="InterfaceWithGritGateMainframe">
+    <display>interface</display>
+    <key>i</key>
+  </inventoryAction>
+  <inventoryAction Name="InterfaceWithBecomingNook">
+    <display>interface</display>
+    <key>i</key>
+  </inventoryAction>
+  <inventoryAction Name="InterfaceWithTerminal">
+    <display>interface</display>
+    <key>i</key>
+  </inventoryAction>
+  <inventoryAction Name="WakeSleeper">
+    <display>réveil</display>
+    <key>w</key>
+  </inventoryAction>
+  <inventoryAction Name="DismissProselyte">
+    <display>démissionner</display>
+    <key>d</key>
+  </inventoryAction>
+  <inventoryAction Name="DismissServitor">
+    <display>démissionner</display>
+    <key>d</key>
+  </inventoryAction>
+  <inventoryAction Name="CompanionStopFlying">
+    <display>Direction pour arrêter de voler</display>
+    <key>_</key>
+  </inventoryAction>
+  <inventoryAction Name="Read">
+    <display>lire</display>
+    <key>r</key>
+  </inventoryAction>
+  <inventoryAction Name="ReadUnread">
+    <display>lire</display>
+    <key>r</key>
+  </inventoryAction>
+  <inventoryAction Name="CancelLifeDrain">
+    <display>annuler le drainage de vie</display>
+    <key>c</key>
+  </inventoryAction>
+  <inventoryAction Name="CompanionAttackTarget">
+    <display>diriger l'attaque sur la cible</display>
+    <preferToHighlight>attaque</preferToHighlight>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="CompanionToggleEngagementAggressive">
+    <display>diriger l'attaque de manière agressive</display>
+    <preferToHighlight>engager</preferToHighlight>
+    <key>e</key>
+  </inventoryAction>
+  <inventoryAction Name="CompanionToggleEngagementDefensive">
+    <display>diriger l'attaque de manière défensive</display>
+    <preferToHighlight>engager</preferToHighlight>
+    <key>e</key>
+  </inventoryAction>
+  <inventoryAction Name="CompanionCome">
+    <display>Venez avec moi.</display>
+    <preferToHighlight>Venez.</preferToHighlight>
+    <key>c</key>
+  </inventoryAction>
+  <inventoryAction Name="CompanionGiveItems">
+    <display>Donner des éléments</display>
+    <key>g</key>
+  </inventoryAction>
+  <inventoryAction Name="CompanionMoveTo">
+    <display>Direction de déplacement</display>
+    <key>m</key>
+  </inventoryAction>
+  <inventoryAction Name="CompanionChangeFollowDistance">
+    <display>Direction pour changer la distance de suivi</display>
+    <key>f</key>
+  </inventoryAction>
+  <inventoryAction Name="CompanionStay">
+    <display>Je vais rester là-bas.</display>
+    <key>s</key>
+  </inventoryAction>
+  <inventoryAction Name="CompanionAbilityUse">
+    <display>Utilisation directe des capacités</display>
+    <key>u</key>
+  </inventoryAction>
+  <inventoryAction Name="CompanionRename">
+    <display>Renommer</display>
+    <key>r</key>
+  </inventoryAction>
+  <inventoryAction Name="Untarget">
+    <display>non désigné</display>
+    <key>t</key>
+  </inventoryAction>
+  <inventoryAction Name="Target">
+    <display>cible</display>
+    <key>t</key>
+  </inventoryAction>
+  <inventoryAction Name="ShowEffects">
+    <display>effets</display>
+    <key>w</key>
+  </inventoryAction>
+  <inventoryAction Name="Apply">
+    <display>appliquer</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="ApplyTo">
+    <display>s'appliquer à</display>
+    <key>A</key>
+  </inventoryAction>
+  <inventoryAction Name="ApplyEat">
+    <display>manger</display>
+    <key>e</key>
+  </inventoryAction>
+  <inventoryAction Name="ApplyToEat">
+    <display>alimenter à</display>
+    <key>f</key>
+  </inventoryAction>
+  <inventoryAction Name="ApplyImportant">
+    <display>appliquer</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="ApplyDefault">
+    <display>appliquer</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="DebugShowAttitude">
+    <display>montrer une attitude {{K|[débogage]}}</display>
+    <key>A</key>
+  </inventoryAction>
+  <inventoryAction Name="DebugEnableThinkOutLoud">
+    <display>permettre de penser à haute voix {{K|[débogage]}}</display>
+    <key>/</key>
+  </inventoryAction>
+  <inventoryAction Name="DebugDisableThinkOutLoud">
+    <display>désactiver la pensée à haute voix {{K|[débogage]}}</display>
+    <key>/</key>
+  </inventoryAction>
+  <inventoryAction Name="Chat">
+    <display>chat</display>
+    <key>h</key>
+  </inventoryAction>
+  <inventoryAction Name="Destroy">
+    <display>{{R|détruire}}</display>
+    <key>d</key>
+  </inventoryAction>
+  <inventoryAction Name="ResupplyForCloning">
+    <display>réapprovisionnement [1 drom de trait de clonage]</display>
+    <key>r</key>
+  </inventoryAction>
+  <inventoryAction Name="CmdCustomAbilityAdd">
+    <display>ajouter des capacités personnalisées</display>
+    <key>u</key>
+  </inventoryAction>
+  <inventoryAction Name="CmdCustomAbilityEdit">
+    <display>capacité personnalisée</display>
+    <key>u</key>
+  </inventoryAction>
+  <inventoryAction Name="BeStoodUp">
+    <display>Relever</display>
+    <key>s</key>
+  </inventoryAction>
+  <inventoryAction Name="Pet">
+    <display>caresser</display>
+    <key>p</key>
+  </inventoryAction>
+  <inventoryAction Name="Supply">
+    <display>approvisionnement</display>
+    <key>s</key>
+  </inventoryAction>
+  <inventoryAction Name="Butcher">
+    <display>boucher</display>
+    <key>b</key>
+  </inventoryAction>
+  <inventoryAction Name="LoadTonics">
+    <display>charger des toniques</display>
+    <key>o</key>
+  </inventoryAction>
+  <inventoryAction Name="EjectTonics">
+    <display>éjecter des toniques</display>
+    <key>j</key>
+  </inventoryAction>
+  <inventoryAction Name="LoadTonic">
+    <display>charger dans le module médical</display>
+    <key>m</key>
+  </inventoryAction>
+  <inventoryAction Name="ImprintRecoiler">
+    <display>imprimé</display>
+    <key>i</key>
+  </inventoryAction>
+  <inventoryAction Name="ActivateRecoilerTeleporter">
+    <display>activer</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="Look">
+    <display>Regardez !</display>
+    <key>l</key>
+  </inventoryAction>
+  <inventoryAction Name="ReadStory">
+    <display>Rappel de l'histoire</display>
+    <key>s</key>
+  </inventoryAction>
+  <inventoryAction Name="EnterInterior">
+    <display>entrer</display>
+    <key>e</key>
+  </inventoryAction>
+  <inventoryAction Name="ExitInterior">
+    <display>sortir</display>
+    <key>e</key>
+  </inventoryAction>
+  <inventoryAction Name="Examine">
+    <display>examiner</display>
+    <key>x</key>
+  </inventoryAction>
+  <inventoryAction Name="Eat">
+    <display>manger</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="EatSus">
+    <display>manger</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="Ascend">
+    <display>monter</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="AscendCable">
+    <display>monter</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="Descend">
+    <display>descendre</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="DescendCable">
+    <display>descendre</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="SleepOnBed">
+    <display>dormir</display>
+    <key>s</key>
+  </inventoryAction>
+  <inventoryAction Name="StandUpFromChair">
+    <display>défense</display>
+    <key>s</key>
+  </inventoryAction>
+  <inventoryAction Name="SitOnChair">
+    <display>siège</display>
+    <key>s</key>
+  </inventoryAction>
+  <inventoryAction Name="Close">
+    <display>fermé</display>
+    <key>c</key>
+  </inventoryAction>
+  <inventoryAction Name="Open">
+    <display>ouvert</display>
+    <key>o</key>
+  </inventoryAction>
+  <inventoryAction Name="OpenCasual">
+    <display>ouvert</display>
+    <key>o</key>
+  </inventoryAction>
+  <inventoryAction Name="ExitEnclosing">
+    <display>sortir</display>
+    <key>e</key>
+  </inventoryAction>
+  <inventoryAction Name="EnterEnclosing">
+    <display>entrer</display>
+    <key>e</key>
+  </inventoryAction>
+  <inventoryAction Name="ActivateForceProjector">
+    <display>activer</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="DeactivateForceProjector">
+    <display>désactiver</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="Pray">
+    <display>Je prie.</display>
+    <key>y</key>
+  </inventoryAction>
+  <inventoryAction Name="Desecrate">
+    <display>déshonorer</display>
+    <key>D</key>
+  </inventoryAction>
+  <inventoryAction Name="Detonate">
+    <display>détoner</display>
+    <key>n</key>
+  </inventoryAction>
+  <inventoryAction Name="ActivateAjiConch">
+    <display>le souffle</display>
+    <key>b</key>
+  </inventoryAction>
+  <inventoryAction Name="ActivateAnimateObject">
+    <display>activer</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="Defibrillate">
+    <display>activer</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="RaiseBanner">
+    <display>augmenter</display>
+    <key>r</key>
+  </inventoryAction>
+  <inventoryAction Name="BubbleLevel">
+    <display>détourner</display>
+    <key>f</key>
+  </inventoryAction>
+  <inventoryAction Name="LightCampfire">
+    <display>lumière</display>
+    <key>i</key>
+  </inventoryAction>
+  <inventoryAction Name="DrawWithCrayons">
+    <display>tirage au sort</display>
+    <key>w</key>
+  </inventoryAction>
+  <inventoryAction Name="BuildFromDataDisk">
+    <display>construire</display>
+    <key>b</key>
+  </inventoryAction>
+  <inventoryAction Name="LearnFromDataDisk">
+    <display>apprendre</display>
+    <key>l</key>
+  </inventoryAction>
+  <inventoryAction Name="DeactivateHologramBracelet">
+    <display>désactiver</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="ActivateHologramBracelet">
+    <display>activer</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="DeployInfrastructure">
+    <display>déploiement=deployNoun|spaceBefore=</display>
+    <key>y</key>
+  </inventoryAction>
+  <inventoryAction Name="FlipBeam">
+    <display>détourner</display>
+    <key>f</key>
+  </inventoryAction>
+  <inventoryAction Name="Engrave">
+    <display>gravure</display>
+    <key>e</key>
+  </inventoryAction>
+  <inventoryAction Name="ActivateFactionDeed">
+    <display>texte enchevêtré</display>
+    <key>n</key>
+  </inventoryAction>
+  <inventoryAction Name="ToggleForceEmitterDeactivate">
+    <display>désactiver</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="ToggleForceEmitterActivate">
+    <display>activer</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="RifleThroughGarbage">
+    <display>fusil</display>
+    <key>r</key>
+  </inventoryAction>
+  <inventoryAction Name="ActivateGenocideCurio">
+    <display>activer</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="BlowGrandfatherHorn">
+    <display>le souffle</display>
+    <key>b</key>
+  </inventoryAction>
+  <inventoryAction Name="Harvest">
+    <display>récolte</display>
+    <key>h</key>
+  </inventoryAction>
+  <inventoryAction Name="SmokeHookah">
+    <display>fumée</display>
+    <key>s</key>
+  </inventoryAction>
+  <inventoryAction Name="ActivateMechanicalWings">
+    <display>activer</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="ActivatePassiveFactionDeed">
+    <display>activer</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="DeactivateTemplarPhylactery">
+    <display>désactiver</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="ActivateTemplarPhylactery">
+    <display>activer</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="ActivatePortableWall">
+    <display>activer</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="ActivateSpiralBorer">
+    <display>activer</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="ActivateSkyshroud">
+    <display>activer</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="ActivateSummoningCurio">
+    <display>activer</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="ActivateTeleprojector">
+    <display>activer</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="Disassemble">
+    <display>démonter</display>
+    <key>m</key>
+  </inventoryAction>
+  <inventoryAction Name="DisassembleAll">
+    <display>démonter tous</display>
+    <key>M</key>
+  </inventoryAction>
+  <inventoryAction Name="Repair">
+    <display>réparer</display>
+    <key>r</key>
+  </inventoryAction>
+  <inventoryAction Name="RepairOnActor">
+    <display>réparer</display>
+    <key>R</key>
+  </inventoryAction>
+  <inventoryAction Name="PressIron">
+    <display>à la presse</display>
+    <key>p</key>
+  </inventoryAction>
+  <inventoryAction Name="DeactivateStopsvalinn">
+    <display>désactiver</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="ActivateStopsvalinn">
+    <display>activer</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="Tattoo">
+    <display>tatouage</display>
+    <key>t</key>
+  </inventoryAction>
+  <inventoryAction Name="ActivateTeleporter">
+    <display>activer</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="ActivateTeleporterPair">
+    <display>activer</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="ActivateTeleporterPairCooldown">
+    <display>activer [recharge : {{C|=turns=}} tour(s)]</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="ConfigureTemperatureController">
+    <display>température cible définie</display>
+    <key>s</key>
+  </inventoryAction>
+  <inventoryAction Name="SmokeThurible">
+    <display>l'encens</display>
+    <key>i</key>
+  </inventoryAction>
+  <inventoryAction Name="ActivateTimeCube">
+    <display>activer</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="TorchLight">
+    <display>lumière</display>
+    <key>i</key>
+  </inventoryAction>
+  <inventoryAction Name="TorchExtinguish">
+    <display>éteindre</display>
+    <key>x</key>
+  </inventoryAction>
+  <inventoryAction Name="FillSlotted">
+    <display>remplir =subject.basename|strip=</display>
+    <key>f</key>
+  </inventoryAction>
+  <inventoryAction Name="Unseal">
+    <display>déboucher</display>
+    <key>u</key>
+  </inventoryAction>
+  <inventoryAction Name="Seal">
+    <display>sceller</display>
+    <key>s</key>
+  </inventoryAction>
+  <inventoryAction Name="FillFrom">
+    <display>remplir</display>
+    <key>f</key>
+  </inventoryAction>
+  <inventoryAction Name="Drain">
+    <display>vider</display>
+    <key>r</key>
+  </inventoryAction>
+  <inventoryAction Name="Drink">
+    <display>boire</display>
+    <key>k</key>
+  </inventoryAction>
+  <inventoryAction Name="Pour">
+    <display>verser</display>
+    <key>p</key>
+  </inventoryAction>
+  <inventoryAction Name="AutoCollectLiquidOn">
+    <display>collecte automatique de liquide</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="AutoCollectLiquidOff">
+    <display>arrêter la collecte automatique de liquide</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="CollectLiquid">
+    <display>collecter le liquide</display>
+    <key>c</key>
+  </inventoryAction>
+  <inventoryAction Name="CleanWithLiquid">
+    <display>nettoyer tous vos articles [1 drom</display>
+    <key>n</key>
+  </inventoryAction>
+  <inventoryAction Name="CommandChangeGrip">
+    <display>modifier la prise</display>
+    <key>c</key>
+  </inventoryAction>
+  <inventoryAction Name="LoadMagazineAmmo">
+    <display>charger</display>
+    <key>o</key>
+  </inventoryAction>
+  <inventoryAction Name="UnloadMagazineAmmo">
+    <display>décharger</display>
+    <key>u</key>
+  </inventoryAction>
+  <inventoryAction Name="Psychometry">
+    <display>lire l'histoire avec la psychométrie</display>
+    <key>i</key>
+  </inventoryAction>
+  <inventoryAction Name="DrinkCharge">
+    <display>boire un chargeur</display>
+    <key>k</key>
+  </inventoryAction>
+  <inventoryAction Name="Unequip">
+    <display>retirer</display>
+    <key>r</key>
+  </inventoryAction>
+  <inventoryAction Name="CommandTakeObject">
+    <display>prendre</display>
+    <key>g</key>
+  </inventoryAction>
+  <inventoryAction Name="CommandDropObject">
+    <display>jeter</display>
+    <key>d</key>
+  </inventoryAction>
+  <inventoryAction Name="CommandDropAllObject">
+    <display>jeter tout</display>
+    <key>D</key>
+  </inventoryAction>
+  <inventoryAction Name="CommandAutoEquipObject">
+    <display>équiper (auto)</display>
+    <key>e</key>
+  </inventoryAction>
+  <inventoryAction Name="CommandEquipObject">
+    <display>équiper (manuel)</display>
+    <key>E</key>
+  </inventoryAction>
+  <inventoryAction Name="FightFire">
+    <display>combattre le feu</display>
+    <key>f</key>
+  </inventoryAction>
+  <inventoryAction Name="Attack">
+    <display>attaquer</display>
+    <key>k</key>
+  </inventoryAction>
+  <inventoryAction Name="Mod">
+    <display>Mod avec le bricolage</display>
+    <preferToHighlight>le bricolage</preferToHighlight>
+    <key>t</key>
+  </inventoryAction>
+  <inventoryAction Name="AddNotes">
+    <display>ajouter des notes</display>
+    <key>n</key>
+  </inventoryAction>
+  <inventoryAction Name="MarkUnimportant">
+    <display>marquer sans importance</display>
+    <key>i</key>
+  </inventoryAction>
+  <inventoryAction Name="MarkImportant">
+    <display>marquer important</display>
+    <key>i</key>
+  </inventoryAction>
+  <inventoryAction Name="RemoveNotes">
+    <display>supprimer les notes</display>
+    <key>n</key>
+  </inventoryAction>
+  <inventoryAction Name="CleanItem">
+    <display>propre</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="ShowInternals">
+    <display>Montrer les données internes {{K|[débogage]}}</display>
+    <key>W</key>
+  </inventoryAction>
+  <inventoryAction Name="RechargeCapacitor">
+    <display>recharge</display>
+    <key>R</key>
+  </inventoryAction>
+  <inventoryAction Name="RechargeEnergyCell">
+    <display>recharge</display>
+    <key>R</key>
+  </inventoryAction>
+  <inventoryAction Name="RechargeEnergyCellSlotted">
+    <display>recharge =subject.basename|strip=</display>
+    <key>R</key>
+  </inventoryAction>
+  <inventoryAction Name="ReplaceSocketCell">
+    <display>remplacement de cellule</display>
+    <preferToHighlight>cellule</preferToHighlight>
+    <key>c</key>
+  </inventoryAction>
+  <inventoryAction Name="ReplaceSocketCellEmpty">
+    <display>Installer une cellule</display>
+    <preferToHighlight>cellule</preferToHighlight>
+    <key>c</key>
+  </inventoryAction>
+  <inventoryAction Name="PowerSwitchOff">
+    <display>désactiver</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="PowerSwitchOn">
+    <display>activer</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="RemotePowerSwitchOff">
+    <display>désactiver</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="RemotePowerSwitchOn">
+    <display>activer</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="WindUp">
+    <display>le vent</display>
+    <key>w</key>
+  </inventoryAction>
+  <inventoryAction Name="Cook">
+    <display>cuisiner</display>
+    <key>c</key>
+  </inventoryAction>
+  <inventoryAction Name="ExtinguishCampfire">
+    <display>éteindre</display>
+    <key>x</key>
+  </inventoryAction>
+  <inventoryAction Name="CookWhipUp">
+    <display>Préparez un repas.</display>
+    <key>m</key>
+  </inventoryAction>
+  <inventoryAction Name="CookChooseIngredients">
+    <display>Choisissez des ingrédients pour cuisiner.</display>
+    <key>i</key>
+  </inventoryAction>
+  <inventoryAction Name="CookFromRecipe">
+    <display>Cuisiner à partir d'une recette.</display>
+    <key>r</key>
+  </inventoryAction>
+  <inventoryAction Name="CookPreserve">
+    <display>Conservez vos aliments frais.</display>
+    <key>f</key>
+  </inventoryAction>
+  <inventoryAction Name="CookPreserveExotic">
+    <display>Conservez vos aliments exotiques.</display>
+    <key>x</key>
+  </inventoryAction>
+  <inventoryAction Name="CookStopBleeding">
+    <display>Arrêtez le saignement.</display>
+    <key>b</key>
+  </inventoryAction>
+  <inventoryAction Name="CookTreatPoison">
+    <display>Traiter le poison.</display>
+    <key>p</key>
+  </inventoryAction>
+  <inventoryAction Name="CookTreatIllness">
+    <display>Traiter les maladies.</display>
+    <key>l</key>
+  </inventoryAction>
+  <inventoryAction Name="CookTreatDiseaseOnset">
+    <display>Traiter l'apparition de la maladie.</display>
+    <key>d</key>
+  </inventoryAction>
+  <inventoryAction Name="ToggleScrapOff">
+    <display>Arrêtez de les traiter comme des déchets.</display>
+    <preferToHighlight>déchets</preferToHighlight>
+    <key>S</key>
+  </inventoryAction>
+  <inventoryAction Name="ToggleScrapOn">
+    <display>Traitez ces objets comme des déchets.</display>
+    <preferToHighlight>déchets</preferToHighlight>
+    <key>S</key>
+  </inventoryAction>
+  <inventoryAction Name="DisarmMine">
+    <display>désarmer</display>
+    <key>d</key>
+  </inventoryAction>
+  <inventoryAction Name="ArmMine">
+    <display>armes</display>
+    <key>a</key>
+  </inventoryAction>
+  <inventoryAction Name="LayMineBomb">
+    <display>groupe</display>
+    <key>s</key>
+  </inventoryAction>
+  <inventoryAction Name="LayMine">
+    <display>coucher</display>
+    <key>L</key>
+  </inventoryAction>
+  <inventoryAction Name="PluckPolyp">
+    <display>dépouiller</display>
+    <key>p</key>
+  </inventoryAction>
+  <inventoryAction Name="Sacrifice">
+    <display>sacrifier</display>
+    <key>s</key>
+  </inventoryAction>
+  <inventoryAction Name="FlipSwitch">
+    <display>détourner</display>
+    <key>f</key>
+  </inventoryAction>
+  <inventoryAction Name="VehicleControl">
+    <display>contrôler</display>
+    <key>c</key>
+  </inventoryAction>
+  <inventoryAction Name="ReleaseVehicle">
+    <display>sortir</display>
+    <key>x</key>
+  </inventoryAction>
+  <inventoryAction Name="RecallVehicle">
+    <display>rappel =vehicleTerm=</display>
+    <key>c</key>
+  </inventoryAction>
+  <inventoryAction Name="RepairVehicle">
+    <display>réparation =vehicleTerm=</display>
+    <key>r</key>
+  </inventoryAction>
+  <inventoryAction Name="ActivateGolemMound">
+    <display>interface</display>
+    <key>i</key>
+  </inventoryAction>
+  <inventoryAction Name="CompanionEnterVehicle">
+    <display>diriger le suivi direct pour entrer</display>
+    <key>f</key>
+  </inventoryAction>
+  <inventoryAction Name="CommandSingleSeatEject">
+    <display>éjecter</display>
+    <key>j</key>
+  </inventoryAction>
+  <inventoryAction Name="StarshipLaunch">
+    <display>lancer</display>
+    <key>c</key>
+  </inventoryAction>
+  <inventoryAction Name="TelekineticPull">
+    <display>tirer télékinétiquement vers vous</display>
+    <key>p</key>
+  </inventoryAction>
+  <inventoryAction Name="TelekineticPullOne">
+    <display>tirer télékinétiquement un vers vous</display>
+    <key>P</key>
+  </inventoryAction>
+  <inventoryAction Name="TelekineticPullAndTake">
+    <display>tirer télékinétiquement vers vous et prendre</display>
+    <preferToHighlight>prendre</preferToHighlight>
+    <key>t</key>
+  </inventoryAction>
+  <inventoryAction Name="TelekineticPullAndTakeOne">
+    <display>tirer télékinétiquement un vers vous et prendre</display>
+    <preferToHighlight>prendre</preferToHighlight>
+    <key>T</key>
+  </inventoryAction>
+  <inventoryAction Name="TelekineticHurl">
+    <display>lancer télékinétiquement</display>
+    <key>h</key>
+  </inventoryAction>
+  <inventoryAction Name="TelekineticHurlOne">
+    <display>Lancer télékinétiquement un</display>
+    <key>H</key>
+  </inventoryAction>
+  <inventoryAction Name="TelekineticMove">
+    <display>déplacer télékinétiquement</display>
+    <key>m</key>
+  </inventoryAction>
+  <inventoryAction Name="TelekineticMoveOne">
+    <display>Déplacer télékinétiquement un</display>
+    <key>M</key>
+  </inventoryAction>
+  <inventoryAction Name="ToggleAllowAutogetStart">
+    <display>Début de l'auto-récupération</display>
+    <preferToHighlight>commencer</preferToHighlight>
+    <key>S</key>
+  </inventoryAction>
+  <inventoryAction Name="ToggleAllowAutogetStop">
+    <display>Arrêter l'auto-récupération</display>
+    <preferToHighlight>Arrêtez</preferToHighlight>
+    <key>S</key>
+  </inventoryAction>
+</inventoryActions>

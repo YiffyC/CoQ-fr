@@ -1,0 +1,41 @@
+name: Bug du mod
+description: Texte cassé, variable affichée telle quelle, plantage, affichage incorrect
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Que se passe-t-il ?
+      description: "Ex. : le message affiche « =subject.the= » au lieu du nom de la créature."
+    validations:
+      required: true
+  - type: textarea
+    id: reproduire
+    attributes:
+      label: Comment le reproduire ?
+      description: Ce que vous faisiez au moment du problème.
+    validations:
+      required: false
+  - type: input
+    id: version-mod
+    attributes:
+      label: Version du mod
+      description: Visible dans la liste des mods du jeu (ex. 0.8.1).
+    validations:
+      required: true
+  - type: input
+    id: version-jeu
+    attributes:
+      label: Version / branche du jeu
+      description: "Ex. : lang-experimental, build 2.0.xxx"
+    validations:
+      required: false
+  - type: textarea
+    id: capture
+    attributes:
+      label: Capture d'écran ou extrait de Player.log (facultatif)
+      description: Player.log se trouve dans %USERPROFILE%\AppData\LocalLow\Freehold Games\CavesOfQud\
+      render: text
+    validations:
+      required: false

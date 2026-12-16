@@ -1,0 +1,474 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<objects Lang="fr" Encoding="utf-8">
+  <object Name="Plant" Load="Merge">
+    <stag Name="Plank" Value="planche"/>
+    <stag Name="Fiber" Value="lame"/>
+    <stag Name="FiberMaterial" Value="la coquille"/>
+  </object>
+  <object Name="Shimscale Mangrove Tree_blue" Load="Merge">
+    <part Name="Render" DisplayName="arbre de mangrove à grande échelle"/>
+    <part Name="Description" Short="La lumière atteint son sommet à travers ses feuilles humides en dispersion, et ses racines ressemblent à une colonnade de cire fondue dans un labyrinthe et solidifiée."/>
+  </object>
+  <object Name="Shimscale Mangrove Tree" Load="Merge">
+    <part Name="Render" DisplayName="arbre de mangrove à grande échelle"/>
+    <part Name="Description" Short="La lumière atteint son sommet à travers ses feuilles humides en dispersion, et ses racines ressemblent à une colonnade de cire fondue dans un labyrinthe et solidifiée."/>
+  </object>
+  <object Name="Banana Tree" Load="Merge">
+    <part Name="Render" DisplayName="arbre de banane"/>
+    <part Name="Description" Short="Les mains fruitées grimpent sur les tiges de l'arbre trompeur, et quand la lumière se dégage de la surface du corm exposé, le spindle le jette dans la forêt élargie."/>
+  </object>
+  <object Name="Dogthorn Tree" Load="Merge">
+    <part Name="Render" DisplayName="arbre à épines"/>
+    <part Name="Description" Short="Un nid de racines enroulé se déverse à travers la terre. La boue est splendide et stinking."/>
+  </object>
+  <object Name="Leafless Dogthorn Tree" Load="Merge">
+    <part Name="Render" DisplayName="arbre à épines"/>
+    <part Name="Description" Short="Un nid de racines enroulé se déverse à travers la terre. La boue est splendide en pointes de piquants."/>
+  </object>
+  <object Name="Fracti" Load="Merge">
+    <part Name="Render" DisplayName="fractus"/>
+    <part Name="Description" Short="Un patch de pois particulièrement picoté."/>
+    <stag Name="Plank" Value="bande"/>
+    <stag Name="Fiber" Value="lame"/>
+    <stag Name="FiberMaterial" Value="fibre"/>
+  </object>
+  <object Name="Starapple Tree" Load="Merge">
+    <part Name="Render" DisplayName="arbre à pomme-étoile"/>
+    <part Name="Description" Short="Les pommes-étoiles pendent de branches de cendres, des mottes de lumière rouge et délicieuse dans un tableau blanchi."/>
+  </object>
+  <object Name="Starapple Tree Ripe" Load="Merge">
+    <part Name="Render" DisplayName="arbre à pomme-étoile"/>
+    <part Name="Description" Short="Les pommes-étoiles pendent de branches de cendres, des mottes de lumière rouge et délicieuse dans un tableau blanchi."/>
+  </object>
+  <object Name="Witchwood Tree" Load="Merge">
+    <part Name="Render" DisplayName="arbre de sorcière"/>
+    <part Name="Description" Short="Les feuilles dorées se déploient quand le vent du désert les humidifie. Des morceaux de bois, collés en minuscules anneaux croisés, ont été mordus par des herbivores."/>
+  </object>
+  <object Name="Dreadroot" Load="Merge">
+    <part Name="Render" DisplayName="Le dreadroot"/>
+    <part Name="Description" Short="La peau se dépouille du ventre du tubercule en murmurant avec des basses de terre, et les pousses battent en un staccato bouleversant."/>
+    <stag Name="Plank" Value="masse"/>
+  </object>
+  <object Name="Sunflower" Load="Merge">
+    <part Name="Render" DisplayName="tournesol"/>
+    <part Name="Description" Short="Des fleurs brillantes explosent à partir d'un disque central de fleurs plus sombres en spirale. Ensemble, elles ressemblent à un petit soleil."/>
+  </object>
+  <object Name="Dicalyptus Tree" Load="Merge">
+    <part Name="Render" DisplayName="arbre de diacalyptus"/>
+    <part Name="Description" Short="La courbe d'une cabane de coquille de pépins s'élance vers le ciel éthérique et se déploie dans une couronne de feuillage."/>
+  </object>
+  <object Name="Lahbloom" Load="Merge">
+    <part Name="Render" DisplayName="le lahblue"/>
+    <part Name="Description" Short="Les insectes tournent autour d'un quartet de pétales bruns dorés qui pendent sur leur tige épaisse. Lorsqu'une chose touche cette fleur, elle se lève en une rage onirique."/>
+  </object>
+  <object Name="Yuckwheat" Load="Merge">
+    <part Name="Render" DisplayName="le yuckwheat"/>
+    <part Name="Description" Short="Les pétales de corail poussent du haut d'une tige fragile. Une houe en métal ou en os a écrasé ses frères et sœurs et répandu leurs fibres acides sur le sol."/>
+    <stag Name="FiberMaterial" Value="la paille"/>
+  </object>
+  <object Name="Watervine" Load="Merge">
+    <part Name="Render" DisplayName="vigne d’eau"/>
+    <part Name="Description" Short="Le sel se rassemble dans ses rayures. Il est noué à des wafers gonflés d'humidité au lieu de feuilles."/>
+    <stag Name="Plank" Value="la paille"/>
+    <stag Name="Fiber" Value="la corde"/>
+    <stag Name="FiberMaterial" Value="vigne"/>
+  </object>
+  <object Name="Gnawed Watervine" Load="Merge">
+    <part Name="Render" DisplayName="vigne d’eau déchirée"/>
+    <part Name="Description" Short="Le sel se rassemble dans ses rayures. Il est noué à l'humidité avec des wafers gonflés au lieu de feuilles, et il semble être à moitié mangé."/>
+  </object>
+  <object Name="Brinestalk" Load="Merge">
+    <part Name="Render" DisplayName="tige saumâtre"/>
+    <part Name="Description" Short="Des piles de sel et de pourriture en fibre dressent ces pools de saumure. Elles appartiennent à personne."/>
+    <stag Name="Plank" Value="bouleau"/>
+    <stag Name="Fiber" Value="la corde"/>
+    <stag Name="FiberMaterial" Value="fibre"/>
+    <xtagGrammar massNoun="true"/>
+  </object>
+  <object Name="Swarmshade Tree_blue" Load="Merge">
+    <part Name="Render" DisplayName="arbre de l'ombre de la ronde"/>
+    <part Name="Description" Short="Une nébuleuse de feuilles épanouies qui s'épanouissent avec des ruisseaux secs et des boutons de coléoptères."/>
+  </object>
+  <object Name="Swarmshade Tree" Load="Merge">
+    <part Name="Render" DisplayName="arbre de l'ombre de la ronde"/>
+    <part Name="Description" Short="Une nébuleuse de feuilles épanouies qui s'épanouissent avec des ruisseaux secs et des boutons de coléoptères."/>
+  </object>
+  <object Name="Ziv Bough_blue" Load="Merge">
+    <part Name="Render" DisplayName="branche de la civ"/>
+    <part Name="Description" Short="La colonne de tronc tourne sur le chemin radial de la lumière et fleurit une couronne de laurier de victoire."/>
+  </object>
+  <object Name="Ziv Bough" Load="Merge">
+    <part Name="Render" DisplayName="branche de la civ"/>
+    <part Name="Description" Short="La colonne de tronc tourne sur le chemin radial de la lumière et fleurit une couronne de laurier de victoire."/>
+  </object>
+  <object Name="Star Palm" Load="Merge">
+    <part Name="Render" DisplayName="palme étoile"/>
+    <part Name="Description" Short="Les feuilles de soleil se heurtent à un tronc de cicatrices de ravageurs en forme d'étoile fondue."/>
+  </object>
+  <object Name="Slime Grass" Load="Merge">
+    <part Name="Render" DisplayName="herbe-écume"/>
+    <part Name="Description" Short="Les fils brillent avec un film de mousse."/>
+    <xtagGrammar iArticle="certains" adjunctNoun="le groupe"/>
+    <stag Name="Plank" Value="la paille"/>
+    <stag Name="Fiber" Value="fils"/>
+    <stag Name="FiberMaterial" Value="la paille"/>
+  </object>
+  <object Name="Grave Moss" Load="Merge">
+    <part Name="Render" DisplayName="mousse grave"/>
+    <part Name="Description" Short="Il est achromé et fragile, il se cramponne sous le pied, il se regroupe en tapis, il doit correspondre à la forme des bancs de corps humides dont il a fleuri, et avec du sang rouge foncé, il le fera à nouveau."/>
+    <xtagGrammar iArticle="certains"/>
+  </object>
+  <object Name="Stillvine" Load="Merge">
+    <part Name="Render" DisplayName="encore"/>
+    <part Name="Description" Short="Les canons fantômes sont tournés en silence et l'humidité se collecte sur leurs bourgeons."/>
+    <stag Name="Plank" Value="la paille"/>
+    <stag Name="Fiber" Value="la corde"/>
+    <stag Name="FiberMaterial" Value="vigne"/>
+  </object>
+  <object Name="Nimbus Beam" Load="Merge">
+    <part Name="Render" DisplayName="faisceau de nimbus"/>
+    <part Name="Description" Short="Des halos gonflés de feuilles vertes d'acide et de myrte entourent la longueur d'un minaret en bois qui s'élève vers le ciel. Le sommet percute la canopée pour gagner la partie du soleil."/>
+  </object>
+  <object Name="Nachash Tree" Load="Merge">
+    <part Name="Render" DisplayName="arbre de nachash"/>
+    <part Name="Description" Short="La mouche enfonce la couronne d'un tronc en pente comme la méduse, et l'air les fait tomber dans le désordre."/>
+  </object>
+  <object Name="Urberry Bush" Load="Merge">
+    <part Name="Render" DisplayName="arbustes de mûres"/>
+    <part Name="Description" Short="Au fond d'une racine voûtée, les feuilles pointent sous des angles parfaits pour filtrer la lumière du soleil et baigner les ur-buds dans la chaleur douce de l'or."/>
+  </object>
+  <object Name="n-Ary Tree" Load="Merge">
+    <part Name="Render" DisplayName="arbre n-ary"/>
+    <part Name="Description" Short="Les feuilles brillantes de sequin brillent dans les constellations d'indigo et les branches se forgent à travers le champignon entropie."/>
+  </object>
+  <object Name="Glitchwood Tree" Load="Merge">
+    <part Name="Render" DisplayName="arbre de déchets"/>
+    <part Name="Description" Short="Les racines pliées se détachent vers le haut et le regard tente de tracer une limite autour de feuilles simples, mais leurs lignes lumineuses crachent et perdent leurs dérivés."/>
+  </object>
+  <object Name="Icosahedar" Load="Merge">
+    <part Name="Render" DisplayName="icosahedre"/>
+    <part Name="Description" Short="Les branches de cire se dégringolent au poids des tubercules algébriques, chacune parfaite et régulière, ses faces mates avec de la rosée platonique sans éclat."/>
+  </object>
+  <object Name="Noisegrass" Load="Merge">
+    <part Name="Render" DisplayName="herbe bruissante"/>
+    <part Name="Description" Short="Le potentiel réel surfe le rhizome sur des vagues déchirées et quantifie en feuilles boisées d'herbe."/>
+    <xtagGrammar iArticle="certains"/>
+  </object>
+  <object Name="Yempuris" Load="Merge">
+    <part Name="Render" DisplayName="yempuris phi"/>
+    <part Name="Description" Short="Les bulles de souches vertes sont rangées dans des anneaux de croissance accélérée du réseau. Le rythme est magique; la volonté sincère et toujours avancée du monde végétal est capturée ici à un million de fois."/>
+    <stag Name="Plank" Value="la feuille"/>
+  </object>
+  <object Name="Fungus" Load="Merge">
+    <stag Name="Plank" Value="masse"/>
+  </object>
+  <object Name="Godshroom" Load="Merge">
+    <part Name="Render" DisplayName="{{o|le cas}}"/>
+    <part Name="Description" Short="Son aspect imprégné de coraux luxants, ce champignon attire l'attention comme aucun autre. Qud ne connaît pas une telle teinte, et donc vous demandez =player.reflexive=Peut-être une jotte de Dévoreurs eux-mêmes, momifiés dans le sol de la forêt arc-en-ciel ?"/>
+  </object>
+  <object Name="Brightshroom" Load="Merge">
+    <part Name="Render" DisplayName="le chou"/>
+    <part Name="Description" Short="Les hyphes brillantes projettent leur lumière douce vers le cap orbiculaire de la lampe terrestre."/>
+    <stag Name="HardMaterial" Value="la viande"/>
+  </object>
+  <object Name="Spotted Shagspook" Load="Merge">
+    <part Name="Render" DisplayName="une putain de fée"/>
+    <part Name="Description" Short="Son tronc est gras et sa poussière recouvre les taches de sa grosse couverture."/>
+  </object>
+  <object Name="Dandy Cap" Load="Merge">
+    <part Name="Render" DisplayName="coupe de laine"/>
+    <part Name="Description" Short="La nature a laissé un bonnet à la tige mince et courbée et des lamelles qui se détachent de son côté inférieur."/>
+  </object>
+  <object Name="Arsplice Hyphae" Load="Merge">
+    <part Name="Render" DisplayName="les hyphes de l'arsplice"/>
+    <part Name="Description" Short="Des anneaux de fées de champignons à tresses en herbe et en corail se déroulent sur leur réseau d'ombres et excrètent des écailles en forme de couverture."/>
+  </object>
+  <object Name="Coral" Load="Merge">
+    <stag Name="Plank" Value="colonie"/>
+    <stag Name="Fiber" Value="polypes"/>
+    <stag Name="FiberMaterial" Value="calcaire"/>
+  </object>
+  <object Name="PolypCache" Load="Merge">
+    <part Name="Render" DisplayName="bulbe enflammée"/>
+    <part Name="Description" Short="Un bouillon de film gonflé, en forme de bouillon de goût platine fondu au carbone, brûle à l'intérieur."/>
+  </object>
+  <object Name="Coral Polyp" Load="Merge">
+    <part Name="Render" DisplayName="polypes de corail"/>
+    <part Name="Description" Short="Les poils s'élancent dans un cercle sur une colonne de vase squelettique."/>
+  </object>
+  <object Name="Coral and Palladium Strut" Load="Merge">
+    <part Name="Render" DisplayName="étourdissement de palladium avec croissance de corail"/>
+    <part Name="Description" Short="Les polypes d'arc colonisent la topologie cylindrique du réseau et dessinent un quartier orthogonal dans un réseau de vie."/>
+  </object>
+  <object Name="Finger Coral" Load="Merge">
+    <part Name="Render" DisplayName="coral des doigts"/>
+    <part Name="Description" Short="Les êtres à corps mous excrètent les murs calcifiés de leurs arcologies sous forme de tours d'escalade en l'air."/>
+    <stag Name="Plank" Value="doigt"/>
+    <stag Name="Fiber" Value="polypes"/>
+    <stag Name="FiberMaterial" Value="calcaire"/>
+  </object>
+  <object Name="Palladium Strut" Load="Merge">
+    <part Name="Render" DisplayName="la pâle de palladium"/>
+    <part Name="Description" Short="Les éclats de la carapace pleine de cris sur des cylindres joints à des angles droits brillent à partir du palladium blanc argenté plus doux qui a autrefois effectué une hydro- et électroconduction à travers un vaste réseau arcologique."/>
+  </object>
+  <object Name="Sponge" Load="Merge">
+    <stag Name="Plank" Value="groupe"/>
+    <stag Name="Fiber" Value="balle"/>
+    <stag Name="FiberMaterial" Value="éponge"/>
+  </object>
+  <object Name="Tunnel Sponge" Load="Merge">
+    <part Name="Render" DisplayName="éponge de tunnel"/>
+    <part Name="Description" Short="Des squelettes poreux de spongines poussent les buttes inversés du tunnel, en forme de pierre, vers des angles."/>
+    <stag Name="Plank" Value="tunnel"/>
+    <stag Name="Fiber" Value="une bague"/>
+    <stag Name="FiberMaterial" Value="éponge"/>
+  </object>
+  <object Name="Bop Sponge" Load="Merge">
+    <part Name="Render" DisplayName="éponge de bop"/>
+    <part Name="Description" Short="Il est en gelée laminée, façonnée en globe avec des pores pour filtrer et manger des algues, et elle tremble."/>
+    <stag Name="Plank" Value="bande"/>
+    <stag Name="Fiber" Value="la joue"/>
+    <stag Name="FiberMaterial" Value="éponge"/>
+  </object>
+  <object Name="Crystal" Load="Merge">
+    <stag Name="Plank" Value="prisme"/>
+    <stag Name="Fiber" Value="déchets"/>
+    <stag Name="FiberMaterial" Value="le cristal"/>
+  </object>
+  <object Name="Psychal Rhythm Rock" Load="Merge">
+    <part Name="Render" DisplayName="Le rock du rythme psychique"/>
+    <part Name="Description" Short="Les prismes stalactitiques bavardent le matériel de pensée comprimé de milliards à travers la mer psychique."/>
+  </object>
+  <object Name="Chavvah Branch" Load="Merge">
+    <part Name="Render" DisplayName="branche cristalline"/>
+    <part Name="Description" Short="Les micro-colonnes de cristal incandescent sont regroupées en posies denses, et se ramifient dans le ciel comme de magnifiques fractaux. Elles renvoient le clair de lune l'une à l'autre."/>
+  </object>
+  <object Name="Chavvah Dense Leaves" Load="Merge">
+    <part Name="Render" DisplayName="feuilles de cristal denses"/>
+    <part Name="Description" Short="Des gouttes de rosée statique brouillent les bords cristallins tranchants. Les flats eux-mêmes sont rayonnants et rugissent sur une brise psychique. En gestalt, ils coulent comme des sequins réversibles à travers la frontière esprit/corps."/>
+  </object>
+  <object Name="Chavvah Sparse Leaves" Load="Merge">
+    <part Name="Render" DisplayName="feuilles de cristal rares"/>
+    <part Name="Description" Short="Des gouttes de rosée statique brouillent les bords cristallins tranchants. Les flats eux-mêmes sont rayonnants et rugissent sur une brise psychique. En gestalt, ils coulent comme des sequins réversibles à travers la frontière esprit/corps."/>
+  </object>
+  <object Name="Chavvah Chime Left" Load="Merge">
+    <part Name="Render" DisplayName="roche à la crête"/>
+    <part Name="Description" Short="Ses coins ont été cire par la statique et ses cornes cristallines brûlent par la lumière de la lune transduite. Elle sonne en tons proches et lointains."/>
+  </object>
+  <object Name="Chavvah Chime Right" Load="Merge">
+    <part Name="Render" DisplayName="roche à la crête"/>
+    <part Name="Description" Short="Ses coins ont été cire par la statique et ses cornes cristallines brûlent par la lumière de la lune transduite. Elle sonne en tons proches et lointains."/>
+  </object>
+  <object Name="Chavvah Taproot Floor" Load="Merge">
+    <part Name="Render" DisplayName="racine cristalline"/>
+    <part Name="Description" Short="Les petits pousses de cristal ont été écrasés par le poids pur de l'ego en un transducteur de pensée transitoire douce, robuste et équitable. Les émotions désalignées et les souvenirs cristallisent à mesure qu'ils montent le long de la racine."/>
+  </object>
+  <object Name="Crystalline Root" Load="Merge">
+    <part Name="Render" DisplayName="racine cristalline"/>
+    <part Name="Description" Short="Des fibres hexagonales de fil de cristal délicat traversent la terre et poussent la lueur psychique ambiante jusqu'aux cloches de la sagesse."/>
+  </object>
+  <object Name="Crystalline Radicle" Load="Merge">
+    <part Name="Render" DisplayName="racine cristalline jeune"/>
+    <part Name="Description" Short="Les fibres hexagonales de fil de cristal fragile, récemment déversé, traversent la terre et vibrent avec une plénitude pré-psychologique. Elles émettent une lumière ténue."/>
+  </object>
+  <object Name="TauSoft" Load="Merge">
+    <part Name="Render" DisplayName="doux et lumineux"/>
+    <part Name="Description" Short="Les racines du cœur s'enfilent dans le lien psychologique des arbres de cristal, brûlant à la lumière des émotions gazeuses, tous les morceaux de l'ordre ambiant dans le sol et la roche animés par une déformation dimensionnelle plus profonde. C'est une rive sur la mer psychique."/>
+  </object>
+  <object Name="BaseStalagmite" Load="Merge">
+    <part Name="Render" DisplayName="la stalagmite"/>
+  </object>
+  <object Name="MiasmaticStalagmite" Load="Merge">
+    <part Name="Description" Short="Une escadron de membres de pierre de fond s'accroche au sol de la grotte, et un tronc de calcite en bandes pique l'air pourri. Son apex tournoyant est enveloppé de vapeur faite de os."/>
+    <part Name="Render" DisplayName="stalagmite de cendres"/>
+  </object>
+  <object Name="DirtFloor" Load="Merge">
+    <part Name="Render" DisplayName="plancher de terre compacté"/>
+  </object>
+  <object Name="DirtPath" Load="Merge">
+    <part Name="Render" DisplayName="chemin de terre"/>
+  </object>
+  <object Name="DirtRoad" Load="Merge">
+    <part Name="Render" DisplayName="chemin de terre"/>
+  </object>
+  <object Name="SaltPath" Load="Merge">
+    <part Name="Render" DisplayName="chemin de pierre salée"/>
+  </object>
+  <object Name="PaintedFlowers" Load="Merge">
+    <part Name="Render" DisplayName="chemin de pierre salée"/>
+  </object>
+  <object Name="WhiteTile" Load="Merge">
+    <part Name="Render" DisplayName="carreaux blancs"/>
+  </object>
+  <object Name="GreenTile" Load="Merge">
+    <part Name="Render" DisplayName="carreaux verts"/>
+  </object>
+  <object Name="RedTile" Load="Merge">
+    <part Name="Render" DisplayName="carreaux rouges"/>
+  </object>
+  <object Name="FungalTrailBrick" Load="Merge">
+    <part Name="Render" DisplayName="chemin des coraux"/>
+    <part Name="Description" Short="Les briques de corail tesselent le chemin vers un autre endroit."/>
+  </object>
+  <object Name="CryptTrail" Load="Merge">
+    <part Name="Render" DisplayName="marche de marbre noir"/>
+    <part Name="Description" Short="Des rectangles en marbre noir tesselent le chemin."/>
+  </object>
+  <object Name="StiltTile" Load="Merge">
+    <part Name="Render" DisplayName="carreaux blancs"/>
+  </object>
+  <object Name="Bridge" Load="Merge">
+    <part Name="Render" DisplayName="pont"/>
+    <part Name="Description" Short="Les rectangles en brique tesselent le chemin."/>
+  </object>
+  <object Name="MetalWalkway" Load="Merge">
+    <part Name="Render" DisplayName="chemin métallique"/>
+    <part Name="Description" Short="Des rectangles métalliques tesselent le chemin."/>
+  </object>
+  <object Name="BrickWalkway" Load="Merge">
+    <part Name="Render" DisplayName="chemin en brique"/>
+    <part Name="Description" Short="Les rectangles en brique tesselent le chemin."/>
+  </object>
+  <object Name="MarbleWalkway" Load="Merge">
+    <part Name="Render" DisplayName="marche en marbre"/>
+    <part Name="Description" Short="Des rectangles de marbre tesselent le chemin."/>
+  </object>
+  <object Name="CyanMarbleWalkway" Load="Merge">
+    <part Name="Render" DisplayName="marche en marbre"/>
+    <part Name="Description" Short="Des rectangles de marbre tesselent le chemin."/>
+  </object>
+  <object Name="BlackMarbleWalkway" Load="Merge">
+    <part Name="Render" DisplayName="marche de marbre noir"/>
+    <part Name="Description" Short="Des rectangles en marbre noir tesselent le chemin."/>
+  </object>
+  <object Name="GreyMarbleWalkway" Load="Merge">
+    <part Name="Render" DisplayName="marche en marbre"/>
+    <part Name="Description" Short="Des rectangles de marbre gris recouvrent le chemin."/>
+  </object>
+  <object Name="WoodFloor" Load="Merge">
+    <part Name="Render" DisplayName="planche de bois"/>
+  </object>
+  <object Name="BrineBridge" Load="Merge">
+    <part Name="Render" DisplayName="pont"/>
+    <part Name="Description" Short="Un pont constitué de brins de bois secs."/>
+  </object>
+  <object Name="SaltDune" Load="Merge">
+    <part Name="Render" DisplayName="dune salée"/>
+  </object>
+  <object Name="HighSaltDune" Load="Merge">
+    <part Name="Render" DisplayName="dune salée"/>
+  </object>
+  <object Name="Sunken Room Stairs" Load="Merge">
+    <part Name="Render" DisplayName="marches en marbre"/>
+    <part Name="Description" Short="Les rectangles en marbre sont des dalles qui entrent et sortent de la fosse."/>
+  </object>
+  <object Name="Primal Grass" Load="Merge">
+    <part Name="Render" DisplayName="l'herbe primaire"/>
+    <stag Name="Plank" Value="la paille"/>
+    <stag Name="Fiber" Value="lame"/>
+    <stag Name="FiberMaterial" Value="l'herbe"/>
+  </object>
+  <object Name="SmallHexFloor" Load="Merge">
+    <part Name="Render" DisplayName="plancher étrange"/>
+  </object>
+  <object Name="FoamcreteFloor" Load="Merge">
+    <part Name="Render" DisplayName="plancher en mousse"/>
+  </object>
+  <object Name="Web" Load="Merge">
+    <part Name="Render" DisplayName="web"/>
+    <part Name="Description" Short="La soie brillante a été tournée en spirale de capture et montée sur une série de fils de pont."/>
+  </object>
+  <object Name="FrostWeb" Load="Merge">
+    <part Name="Render" DisplayName="une toile glacée"/>
+    <part Name="Description" Short="La soie brillante a été tournée en spirale de capture et montée sur une série de fils de pont. Des fractales de givre texturisent les fils en dehors du plan 2D."/>
+  </object>
+  <object Name="PhaseWeb" Load="Merge">
+    <part Name="Render" DisplayName="web de phase"/>
+    <part Name="Description" Short="La soie brillante était tissée en spirale de capture et montée sur une série de fils de pont. Le fil vibre à travers les dimensions dans le maniement."/>
+  </object>
+  <object Name="Stairs" Load="Merge">
+    <part Name="Render" DisplayName="les escaliers"/>
+    <xtagGrammar massNoun="true"/>
+  </object>
+  <object Name="StairsUp" Load="Merge">
+    <part Name="Render" DisplayName="les escaliers"/>
+    <part Name="Description" Short="La poussière fleurit sur l'escalier ascendant."/>
+  </object>
+  <object Name="StairsDown" Load="Merge">
+    <part Name="Render" DisplayName="escalier descendant"/>
+    <part Name="Description" Short="La lumière s'atténue sur l'escalier descendant."/>
+  </object>
+  <object Name="SlimyShaft" Load="Merge">
+    <part Name="Render" DisplayName="un puits gluant"/>
+    <part Name="StairsDown" PullMessage="Vous tombez dans le puits gluant !"/>
+    <part Name="Description" Short="Les tons mécaniques sont doux contre les murs mouillés de la boue d'un puits qui s'obscurcit. Un vide est en dessous."/>
+  </object>
+  <object Name="OpenShaft" Load="Merge">
+    <part Name="Render" DisplayName="un puits profond"/>
+    <part Name="Description" Short="L'obscurité envahit l'espace vide."/>
+    <xtagGrammar massNoun="false"/>
+  </object>
+  <object Name="Air" Load="Merge">
+    <part Name="Render" DisplayName="à l'air libre"/>
+    <part Name="StairsDown" PullMessage="Vous tombez !" JumpPrompt="C'est une chute très longue. Voulez-vous vraiment sauter ?"/>
+    <part Name="Description" Short="L'espace est vidé d'obstacles solides."/>
+    <tag Name="FallPreposition" Value="à travers"/>
+    <xtagGrammar massNoun="true"/>
+  </object>
+  <object Name="Pit" Load="Merge">
+    <part Name="Render" DisplayName="à l'air libre"/>
+    <part Name="StairsDown" PullMessage="Vous vous déplacez sur un bord de roche." JumpPrompt="C'est une chute très longue. Êtes-vous sûr(e) de vouloir sauter ?"/>
+    <part Name="Description" Short="L'espace est vidé d'obstacles solides."/>
+    <xtagGrammar massNoun="true"/>
+  </object>
+  <object Name="ElevatorShaft" Load="Merge">
+    <part Name="Render" DisplayName="le puits de l'ascenseur"/>
+    <part Name="Description" Short="Un lien sans charge descend dans un canal sombre et vaste."/>
+  </object>
+  <object Name="ReefOpenShaft" Load="Merge">
+    <part Name="Render" DisplayName="trou de corail"/>
+    <part Name="StairsDown" PullMessage=""/>
+    <part Name="Description" Short="Les ténèbres inondent les bords d'un puits ouvert."/>
+  </object>
+  <object Name="PondDown" Load="Merge">
+    <part Name="Render" DisplayName="petite fissure"/>
+    <part Name="Description" Short="Une fente dans la pierre rouge ouvre à une pulvérisation d'eau du sous-sol."/>
+  </object>
+  <object Name="Yd StairsDown Kitchen" Load="Merge">
+    <part Name="Render" DisplayName="les escaliers vers la cuisine"/>
+  </object>
+  <object Name="Yd StairsDown Columbarium" Load="Merge">
+    <part Name="Render" DisplayName="les escaliers vers le columbarium"/>
+  </object>
+  <object Name="Yd StairsDown Library" Load="Merge">
+    <part Name="Render" DisplayName="les escaliers vers la bibliothèque"/>
+  </object>
+  <object Name="Yd StairsDown Living Quarters" Load="Merge">
+    <part Name="Render" DisplayName="les escaliers vers les logements"/>
+  </object>
+  <object Name="Yd StairsDown Workshop" Load="Merge">
+    <part Name="Render" DisplayName="les escaliers vers l'atelier"/>
+  </object>
+  <object Name="Yd StairsDown Infirmary" Load="Merge">
+    <part Name="Render" DisplayName="les escaliers vers le quart de convalescence"/>
+  </object>
+  <object Name="Yd StairsDown Market" Load="Merge">
+    <part Name="Render" DisplayName="Escaliers vers le marché"/>
+  </object>
+  <object Name="Yd StairsDown Many Eyes" Load="Merge">
+    <part Name="Render" DisplayName="Des escaliers vers Many Eyes"/>
+  </object>
+  <object Name="Yd StairsDown Salon" Load="Merge">
+    <part Name="Render" DisplayName="Les escaliers vers le salon"/>
+  </object>
+  <object Name="Chavvah Spiral StairsUp" Load="Merge">
+    <part Name="Render" DisplayName="Escaliers en spirale"/>
+    <part Name="Description" Short="Les frustums lisses et nuageux flottent dans une hélice de suspension psionique"/>
+    <xtagGrammar iArticle="certains"/>
+  </object>
+  <object Name="Chavvah Spiral StairsDown" Load="Merge">
+    <part Name="Render" DisplayName="Escaliers en spirale vers le bas"/>
+    <part Name="Description" Short="Les frustums lisses et nuageux flottent dans une hélice de suspension psionique"/>
+    <xtagGrammar iArticle="certains"/>
+  </object>
+</objects>

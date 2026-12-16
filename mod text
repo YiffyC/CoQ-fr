@@ -1,0 +1,32 @@
+Traduction communautaire pour la branche lang-experimental de Caves of Qud (support officiel de localisation). Réalisée avec l'aide de modèles de langage locaux, relue et corrigée à la main sur de certains points + relecture de A à Z en cours.
+
+Installation
+
+Dans Steam, sur Caves of Qud : Propriétés → Bêtas → choisir la branche 'lang-experimental'.
+S'abonner à ce mod, puis l'activer dans le jeu sous Mods (autoriser les mods de script).
+En bas à gauche du menu principal, sous 'Languages', choisir Français.
+Redémarrer le jeu.
+Sauvegarde tes parties avant de basculer sur cette branche expérimentale.
+
+Ce qui est fait
+
+Les 40 tables XML officielles, ~25 500 valeurs (objets, créatures, compétences, mutations, quêtes, interface, options...)
+Les 5 770 fragments de chroniques procédurales
+Les dialogues (4 500+ répliques) ont reçu une passe visant un français plus naturel
+Messages construits par le code (combat, réputation, rituel de l'eau...) interceptés et traduits (150+ règles)
+Génération procédurale des noms propres corrigée
+Glossaire terminologique pour les termes propres à Qud
+Articles/genres/accords dynamiques gérés autant que possible
+
+Ce qui reste à faire:
+Gros volume de texte : des tournures maladroites ou contresens isolés subsistent, surtout dans les dialogues et livres
+Quelques annotations mécaniques entre crochets générées par le jeu restent en anglais (pas encore interceptables)
+Les noms de créatures/lieux les plus rares n'ont pas tous été relus individuellement
+Relecture continue au fil des retours
+Signaler un problème : captures d'écran + contexte précis bienvenus.
+
+Remerciements : De Noires pour le mod de traduction allemand qui a posé les bases de mon travail? Vielen dank, Freund!
+
+
+
+localization,fr,french,français,translate,translation,traduction

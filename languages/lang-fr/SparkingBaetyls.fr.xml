@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<sparkingbaetyls Lang="fr" Encoding="utf-8">
+  <rewards>
+    <reward Name="MeleeWeapon" Description="Une arme puissante"/>
+    <reward Name="Armor" Description="Une armure splendide"/>
+    <reward Name="MissileWeapon" Description="Un canon flamboyant"/>
+    <reward Name="Artifact" Description="Une curieuse invention"/>
+    <reward Name="AttributePoints" Description="Une preuve accrue"/>
+    <reward Name="MutationPoints" Description="Une preuve accrue"/>
+    <reward Name="SkillPoints" Description="Des compétences améliorées"/>
+    <reward Name="Reputation" Description="Une grande renommée"/>
+  </rewards>
+</sparkingbaetyls>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<strings Lang="fr" Encoding="utf-8">
+  <string Context="SaveManagementRow - Line 2" ID="{{C|Location:}} =location=">{{C|Lieu :}} =location=</string>
+  <string Context="SaveManagementRow - Line 3" ID="{{C|Last saved:}} =saveTime=">{{C|Dernière sauvegarde :}} =saveTime=</string>
+  <string Context="CharacterStatusScreen attribute points" ID="Attribute Points: {{=color=|=ap=}}">Points d’attribut : {{=color=|=ap=}}</string>
+</strings>

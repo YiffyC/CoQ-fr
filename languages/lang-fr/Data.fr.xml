@@ -1,0 +1,464 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<objects Lang="fr" Encoding="utf-8">
+  <object Name="BaseUnknown" Load="Merge">
+    <part Name="Render" DisplayName="Un artefact étrange"/>
+    <part Name="Description" Short="La poussière détermine le dispositif."/>
+  </object>
+  <object Name="UnknownGigantic" Load="Merge">
+    <part Name="Description" Short="La poussière détermine le gigantesque appareil."/>
+    <part Name="SizeAdjective" Adjective="géant"/>
+  </object>
+  <object Name="UnknownOddTrinket" Load="Merge">
+    <part Name="Render" DisplayName="une curieuse babiole"/>
+    <part Name="Description" Short="Une lumière brille sur le bord d'une petie babiole."/>
+  </object>
+  <object Name="UnknownStrangeTubes" Load="Merge">
+    <part Name="Render" DisplayName="tubes étranges"/>
+    <part Name="Description" Short="Les tubes à usage inconnu s'étendent à travers des joints soudés."/>
+  </object>
+  <object Name="UnknownStrangeFurniture" Load="Merge">
+    <part Name="Render" DisplayName="meubles étranges"/>
+    <part Name="Description" Short="Un objet assis d'intention vide capte la poussière et l'éclairage."/>
+    <xtagGrammar adjunctNoun="exemple" massNoun="true"/>
+  </object>
+  <object Name="UnknownBizarreContraption" Load="Merge">
+    <part Name="Render" DisplayName="Un appareil bizarre"/>
+    <part Name="Description" Short="Les boutons et les rivets croisent la machine inscrutable."/>
+  </object>
+  <object Name="UnknownMed" Load="Merge">
+    <part Name="Render" DisplayName="tube"/>
+    <part Name="Description" Short="Une étrange substance remplit un canal de verre."/>
+    <part Name="SizeAdjective" Adjective="petit"/>
+  </object>
+  <object Name="UnknownStrangeMeat" Load="Merge">
+    <part Name="Render" DisplayName="Un étrange morceau de viande"/>
+    <part Name="Description" Short="Un organe inconnu gémit du désespoir de la vie."/>
+  </object>
+  <object Name="UnknownStrangePlant" Load="Merge">
+    <part Name="Render" DisplayName="une plante étrange"/>
+    <part Name="Description" Short="Un tendre vert inconnu se tord en cercles de feuilles."/>
+  </object>
+  <object Name="UnknownPistol" Load="Merge">
+    <part Name="Render" DisplayName="pistolet"/>
+    <part Name="Description" Short="Des taches traversent le baril court d'une arme non identifiée."/>
+  </object>
+  <object Name="UnknownRifle" Load="Merge">
+    <part Name="Render" DisplayName="fusil"/>
+    <part Name="Description" Short="Des taches traversent le long baril d'une arme non identifiée."/>
+  </object>
+  <object Name="UnknownCannon" Load="Merge">
+    <part Name="Render" DisplayName="canon"/>
+    <part Name="Description" Short="Le Smokecar noircit la visée en fer et s'étire le long du canal principal de la grande arme."/>
+  </object>
+  <object Name="UnknownBow" Load="Merge">
+    <part Name="Render" DisplayName="l'arc"/>
+    <part Name="Description" Short="Le fil d'étirement relie les nocks d'un arc non identifié."/>
+  </object>
+  <object Name="UnknownGrenade" Load="Merge">
+    <part Name="Render" DisplayName="grenade"/>
+    <part Name="Description" Short="Un canister d'explosion est enveloppé de métal indéchiffrable."/>
+  </object>
+  <object Name="UnknownClub" Load="Merge">
+    <part Name="Render" DisplayName="club"/>
+    <part Name="Description" Short="Une pièce de matériau fusionné fait un bâton de battage."/>
+  </object>
+  <object Name="UnknownKnife" Load="Merge">
+    <part Name="Render" DisplayName="couteau"/>
+    <part Name="Description" Short="Un bord tranchant surpasse une poignée étrange."/>
+  </object>
+  <object Name="UnknownSword" Load="Merge">
+    <part Name="Render" DisplayName="l'épée"/>
+    <part Name="Description" Short="Une lame de longueur considérable passe par une poignée étrange."/>
+  </object>
+  <object Name="UnknownAxe" Load="Merge">
+    <part Name="Render" DisplayName="la hache"/>
+    <part Name="Description" Short="Un bord à la lame est suspendu sur un hachage taché par le doigt."/>
+  </object>
+  <object Name="UnknownShield" Load="Merge">
+    <part Name="Render" DisplayName="bouclier"/>
+    <part Name="Description" Short="Un écran courbé en matière de surface dure est utilisé par une prise soudée."/>
+  </object>
+  <object Name="UnknownArmor" Load="Merge">
+    <part Name="Render" DisplayName="armure"/>
+    <part Name="Description" Short="Une cuirassée en forme d'origine inconnue protège la bonne partie du corps."/>
+    <xtagGrammar massNoun="true"/>
+  </object>
+  <object Name="UnknownHelmet" Load="Merge">
+    <part Name="Render" DisplayName="casque"/>
+    <part Name="Description" Short="Un capot a été conçu à des fins inconnues."/>
+  </object>
+  <object Name="UnknownMask" Load="Merge">
+    <part Name="Render" DisplayName="masque"/>
+    <part Name="Description" Short="Un faux visage était conçu pour la mode et cousu avec une intention inconnue."/>
+  </object>
+  <object Name="UnknownGoggles" Load="Merge">
+    <part Name="Render" DisplayName="Les lunettes de soleil"/>
+    <part Name="Description" Short="Les voyants arrondis sont tenus par une corde."/>
+    <xtagGrammar adjunctNoun="paire"/>
+  </object>
+  <object Name="UnknownGloves" Load="Merge">
+    <part Name="Render" DisplayName="des gants"/>
+    <part Name="Description" Short="Des écharpes étranges vont s'adapter à la plupart des poignets et des doigts."/>
+    <xtagGrammar adjunctNoun="paire"/>
+  </object>
+  <object Name="UnknownJewelry" Load="Merge">
+    <part Name="Render" DisplayName="bijoux"/>
+    <part Name="Description" Short="Un torc rond brille pour les yeux non intentionnés."/>
+    <xtagGrammar adjunctNoun="pièce"/>
+  </object>
+  <object Name="UnknownCloak" Load="Merge">
+    <part Name="Render" DisplayName="cape"/>
+    <part Name="Description" Short="Un tissu de quelque type était cousu à une fin inconnue."/>
+  </object>
+  <object Name="UnknownBackpack" Load="Merge">
+    <part Name="Render" DisplayName="sac à dos"/>
+    <part Name="Description" Short="Un sac à ceinture était cousu pour transporter quelque chose."/>
+  </object>
+  <object Name="UnknownBoots" Load="Merge">
+    <part Name="Render" DisplayName="des bottes"/>
+    <part Name="Description" Short="Des taches d'usage prolongé traversent la surface de la chaussure."/>
+    <xtagGrammar adjunctNoun="paire"/>
+  </object>
+  <object Name="UnknownBottle" Load="Merge">
+    <part Name="Render" DisplayName="bouteille"/>
+    <part Name="Description" Short="C'est un vaisseau de bonne et inhabituelle fabrication."/>
+  </object>
+  <object Name="UnknownDataDisk" Load="Merge">
+    <part Name="Render" DisplayName="disque de données"/>
+    <part Name="Description" Short="Les morceaux dorment jusqu'à ce qu'ils soient animés à l'intérieur de leur cercueil rectangulaire."/>
+  </object>
+  <object Name="UnknownTool" Load="Merge">
+    <part Name="Render" DisplayName="outil"/>
+    <part Name="Description" Short="L'ensemble des parties étranges est regroupé comme une sorte d'outil."/>
+  </object>
+  <object Name="UnknownEmptyMed" Load="Merge">
+    <part Name="Render" DisplayName="tube"/>
+    <part Name="Description" Short="L'air vide presse un canal de verre."/>
+  </object>
+  <object Name="UnknownSmallMilkyTube" Load="Merge">
+    <part Name="Render" DisplayName="{{Y|lacté}} tube"/>
+  </object>
+  <object Name="UnknownSmallSmokeyTube" Load="Merge">
+    <part Name="Render" DisplayName="{{K|fumée}} tube"/>
+  </object>
+  <object Name="UnknownSmallRoseyTube" Load="Merge">
+    <part Name="Render" DisplayName="{{R|rosey}} tube"/>
+  </object>
+  <object Name="UnknownSmallTurquoiseTube" Load="Merge">
+    <part Name="Render" DisplayName="{{C|de couleur turquoise}} tube"/>
+  </object>
+  <object Name="UnknownSmallCobaltTube" Load="Merge">
+    <part Name="Render" DisplayName="{{b|le cobalt}} tube"/>
+  </object>
+  <object Name="UnknownSmallMossyTube" Load="Merge">
+    <part Name="Render" DisplayName="{{g|mousse}} tube"/>
+  </object>
+  <object Name="UnknownSmallGoldFleckedTube" Load="Merge">
+    <part Name="Render" DisplayName="{{W|couleur de l'or}} tube"/>
+  </object>
+  <object Name="UnknownSmallMuddyTube" Load="Merge">
+    <part Name="Render" DisplayName="{{w|boueuse}} tube"/>
+  </object>
+  <object Name="UnknownSmallVioletTube" Load="Merge">
+    <part Name="Render" DisplayName="{{m|la violete}} tube"/>
+  </object>
+  <object Name="UnknownSmallPlatinumTube" Load="Merge">
+    <part Name="Render" DisplayName="{{y|platine}} tube"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_artifacts" Load="Merge">
+    <tag Name="Description" Value="à base d'objets"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_thirst" Load="Merge">
+    <tag Name="Description" Value="à base d'eau et de soif"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_secrets" Load="Merge">
+    <tag Name="Description" Value="à base secrète"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_darkness" Load="Merge">
+    <tag Name="Description" Value="basé sur l'obscurité"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_armor" Load="Merge">
+    <tag Name="Description" Value="à base de blindages"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_plantMinor" Load="Merge">
+    <tag Name="Description" Value="à base de plantes simples"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_plantHighTier" Load="Merge">
+    <tag Name="Description" Value="puissants à base végétale"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_electric" Load="Merge">
+    <tag Name="Description" Value="à base électrique"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_cold" Load="Merge">
+    <tag Name="Description" Value="à base de froid"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_heat" Load="Merge">
+    <tag Name="Description" Value="à base de chaleur et de feu"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_love" Load="Merge">
+    <tag Name="Description" Value="fondée sur l'amour et la loyauté"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_teleport" Load="Merge">
+    <tag Name="Description" Value="à base de téléportation"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_regenLowtier" Load="Merge">
+    <tag Name="Description" Value="régénération et guérison"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_regenHightier" Load="Merge">
+    <tag Name="Description" Value="régénération puissante et guérison"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_medicinal" Load="Merge">
+    <tag Name="Description" Value="prévention et guérison des maladies"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_acid" Load="Merge">
+    <tag Name="Description" Value="à base d'acide"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_fungus" Load="Merge">
+    <tag Name="Description" Value="à base de champignons"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_phase" Load="Merge">
+    <tag Name="Description" Value="à base de phasage"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_HP" Load="Merge">
+    <tag Name="Description" Value="Basé sur les points de vie"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_reflectHighTier" Load="Merge">
+    <tag Name="Description" Value="réflexion des dommages puissants"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_reflect" Load="Merge">
+    <tag Name="Description" Value="réflexion des dommages"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_willpower" Load="Merge">
+    <tag Name="Description" Value="simple et basée sur la volonté"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_strength" Load="Merge">
+    <tag Name="Description" Value="basée sur la force"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_burrowing" Load="Merge">
+    <tag Name="Description" Value="à base de creusages"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_agility" Load="Merge">
+    <tag Name="Description" Value="basée sur l'agilité"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_fear" Load="Merge">
+    <tag Name="Description" Value="fondée sur la peur"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_fireBreath" Load="Merge">
+    <tag Name="Description" Value="respiration de feu"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_elderFireBreath" Load="Merge">
+    <tag Name="Description" Value="puissant souffle de feu"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_iceBreath" Load="Merge">
+    <tag Name="Description" Value="respiration par glace"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_elderIceBreath" Load="Merge">
+    <tag Name="Description" Value="puissante respiration de glace"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_corrosiveGasBreath" Load="Merge">
+    <tag Name="Description" Value="respiration de gaz corrosifs"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_elderCorrosiveGasBreath" Load="Merge">
+    <tag Name="Description" Value="puissante respiration de gaz corrosifs"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_sleepGasBreath" Load="Merge">
+    <tag Name="Description" Value="respiration de gaz du sommeil"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_elderSleepGasBreath" Load="Merge">
+    <tag Name="Description" Value="respiration de gaz du sommeil puissante"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_normalityGasBreath" Load="Merge">
+    <tag Name="Description" Value="respiration à gaz de normalité"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_elderNormalityGasBreath" Load="Merge">
+    <tag Name="Description" Value="résistance à la respiration de gaz"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_poisonGasBreath" Load="Merge">
+    <tag Name="Description" Value="respiration de gaz toxiques"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_elderPoisonGasBreath" Load="Merge">
+    <tag Name="Description" Value="respiration de gaz toxiques puissante"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_stunGasBreath" Load="Merge">
+    <tag Name="Description" Value="respiration par gaz de stupéfaction"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_elderStunGasBreath" Load="Merge">
+    <tag Name="Description" Value="respiration de gaz de stupéfaction puissante"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_confusionGasBreath" Load="Merge">
+    <tag Name="Description" Value="respiration de gaz confuse"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_elderConfusionGasBreath" Load="Merge">
+    <tag Name="Description" Value="respiration de gaz confuse puissante"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_starch" Load="Merge">
+    <tag Name="Description" Value="une vitesse spéciale basée sur la rapidité"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_lignin" Load="Merge">
+    <tag Name="Description" Value="à base de régénération spéciale"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_quicknessMinor" Load="Merge">
+    <tag Name="Description" Value="simple basé sur la rapidité"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_density" Load="Merge">
+    <tag Name="Description" Value="à base de densité volatile"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_attributes" Load="Merge">
+    <tag Name="Description" Value="à caractère incertain"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_slimeSpitting" Load="Merge">
+    <tag Name="Description" Value="à cracher de la boue"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_regenLowtierMinor" Load="Merge">
+    <tag Name="Description" Value="régénération simple et guérison"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_coldMinor" Load="Merge">
+    <tag Name="Description" Value="à base de froid simple"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_heatMinor" Load="Merge">
+    <tag Name="Description" Value="à base de chaleur simple et de feu"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_medicinalMinor" Load="Merge">
+    <tag Name="Description" Value="prévention des maladies"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_acidMinor" Load="Merge">
+    <tag Name="Description" Value="à base simple d'acide"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_tastyMinor" Load="Merge">
+    <tag Name="Description" Value="à base de goût simple"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_cloningMinor" Load="Merge">
+    <tag Name="Description" Value="clonage simple"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_stabilityMinor" Load="Merge">
+    <tag Name="Description" Value="base de stabilité simple"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_selfPoison" Load="Merge">
+    <tag Name="Description" Value="auto-empoisonnement"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_selfGlotrot" Load="Merge">
+    <tag Name="Description" Value="auto-maladie"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_rubberLowTier" Load="Merge">
+    <tag Name="Description" Value="à base de caoutchouc"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_rubberHighTier" Load="Merge">
+    <tag Name="Description" Value="à base de caoutchouc puissant"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_tongue" Load="Merge">
+    <tag Name="Description" Value="à base de langue"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_dissociation" Load="Merge">
+    <tag Name="Description" Value="dissociatif"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_random" Load="Merge">
+    <tag Name="Description" Value="au hasard"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_randomHighTier" Load="Merge">
+    <tag Name="Description" Value="aléatoire, généralement puissant"/>
+  </object>
+  <object Name="ProceduralCookingIngredient_ego" Load="Merge">
+    <tag Name="Description" Value="basé sur l'ego"/>
+  </object>
+  <object Name="BitType_0_R_Data" Load="Merge">
+    <tag Name="DisplayName" Value="{{R|systèmes de puissance de déchets}}"/>
+    <tag Name="DisplayCharacter" Value="B. Le"/>
+  </object>
+  <object Name="BitType_0_G_Data" Load="Merge">
+    <tag Name="DisplayName" Value="{{G|de la résine de cristal}}"/>
+    <tag Name="DisplayCharacter" Value="B. Le"/>
+  </object>
+  <object Name="BitType_0_B_Data" Load="Merge">
+    <tag Name="DisplayName" Value="{{B|déchets métalliques}}"/>
+    <tag Name="DisplayCharacter" Value="C. Le"/>
+  </object>
+  <object Name="BitType_0_C_Data" Load="Merge">
+    <tag Name="DisplayName" Value="{{C|déchets électroniques}}"/>
+    <tag Name="DisplayCharacter" Value="D"/>
+  </object>
+  <object Name="BitType_1_r_Data" Load="Merge">
+    <tag Name="DisplayName" Value="{{r|systèmes d'alimentation en phase}}"/>
+    <tag Name="DisplayCharacter" Value="1"/>
+  </object>
+  <object Name="BitType_2_g_Data" Load="Merge">
+    <tag Name="DisplayName" Value="{{g|cristal sans défaut}}"/>
+    <tag Name="DisplayCharacter" Value="2"/>
+  </object>
+  <object Name="BitType_3_b_Data" Load="Merge">
+    <tag Name="DisplayName" Value="{{b|alliage pur}}"/>
+    <tag Name="DisplayCharacter" Value="3"/>
+  </object>
+  <object Name="BitType_4_c_Data" Load="Merge">
+    <tag Name="DisplayName" Value="{{c|électronique vierge}}"/>
+    <tag Name="DisplayCharacter" Value="4"/>
+  </object>
+  <object Name="BitType_5_K_Data" Load="Merge">
+    <tag Name="DisplayName" Value="{{K|les nanomatériaux}}"/>
+    <tag Name="DisplayCharacter" Value="5"/>
+  </object>
+  <object Name="BitType_6_W_Data" Load="Merge">
+    <tag Name="DisplayName" Value="{{W|photonics}}"/>
+    <tag Name="DisplayCharacter" Value="6"/>
+  </object>
+  <object Name="BitType_7_Y_Data" Load="Merge">
+    <tag Name="DisplayName" Value="{{Y|Microcontroles d'IA}}"/>
+    <tag Name="DisplayCharacter" Value="7"/>
+  </object>
+  <object Name="BitType_8_M_Data" Load="Merge">
+    <tag Name="DisplayName" Value="{{M|métacrystal}}"/>
+    <tag Name="DisplayCharacter" Value="8"/>
+  </object>
+  <object Name="Data_Asterisk_SpiceVillage" Load="Merge">
+    <tag Name="Postfix" Value="Il est gravé avec des icônes dédiées à =spice.entity:sacredThing:the act of procreating=."/>
+  </object>
+  <object Name="Data_Asterisk_Joppa" Load="Merge">
+    <tag Name="DisplayName" Value="Joppa"/>
+    <tag Name="Postfix" Value="Il est sculpté en relief avec des vignes d'eau rampant le long de chaque point."/>
+  </object>
+  <object Name="Data_Asterisk_GritGate" Load="Merge">
+    <tag Name="DisplayName" Value="Grit Gate"/>
+    <tag Name="Postfix" Value="Il est gravé avec des lignes angulaires destinées à évoquer des schémas et des circuits."/>
+  </object>
+  <object Name="Data_Asterisk_BeyLah" Load="Merge">
+    <tag Name="DisplayName" Value="Bey Lah"/>
+    <tag Name="Postfix" Value="Il est gravé avec des empreintes de pattes cervicales qui vont des rayures au centre."/>
+  </object>
+  <object Name="Data_Asterisk_Kyakukya" Load="Merge">
+    <tag Name="DisplayName" Value="Kyakukya"/>
+    <tag Name="Postfix" Value="Il est gravé avec de minuscules champignons partout."/>
+  </object>
+  <object Name="Data_Asterisk_Ezra" Load="Merge">
+    <tag Name="DisplayName" Value="Ezra"/>
+    <tag Name="Postfix" Value="Il est sculpté en relief avec différents types de muses."/>
+  </object>
+  <object Name="Data_Asterisk_YdFreehold" Load="Merge">
+    <tag Name="DisplayName" Value="Yd Freehold"/>
+    <tag Name="Postfix" Value="Il est sculpté en relief avec des figures de svardym sautant des rayons vers le centre."/>
+  </object>
+  <object Name="Data_Asterisk_SixDayStilt" Load="Merge">
+    <tag Name="DisplayName" Value="Six Day Stilt"/>
+    <tag Name="Postfix" Value="Il est gravé avec un prédicateur, la main tendue, sur chaque rayon."/>
+  </object>
+  <object Name="Data_Asterisk_Mopango" Load="Merge">
+    <tag Name="DisplayName" Value="le mopango"/>
+    <tag Name="Postfix" Value="Il est gravé avec des étoiles sur chaque rayon et une rondure circulaire autour du centre."/>
+  </object>
+  <object Name="Data_Asterisk_Pariahs" Load="Merge">
+    <tag Name="DisplayName" Value="les paria"/>
+    <tag Name="Postfix" Value="Il est gravé avec des routes sinuantes, une seule figure marchant sur elles."/>
+  </object>
+  <object Name="Data_Asterisk_Chavvah" Load="Merge">
+    <tag Name="DisplayName" Value="Chavvah"/>
+    <tag Name="Postfix" Value="Il est gravé avec des racines cristallines qui s'enroulent autour de chaque rayon."/>
+  </object>
+  <object Name="Test_Bow With A Name" Load="Merge">
+    <part Name="Render" DisplayName="{{amorous|Arc portant un nom}}"/>
+    <xtagGrammar Proper="true"/>
+    <tag Name="IndefiniteArticle" Value="le"/>
+    <tag Name="DefiniteArticle" Value="le"/>
+  </object>
+  <object Name="Test_Named Canteen" Load="Merge">
+    <part Name="Render" DisplayName="{{G|Wilson}}"/>
+    <xtagGrammar Proper="true"/>
+  </object>
+</objects>

@@ -1,0 +1,235 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<statistics Lang="fr" Encoding="utf-8">
+  <statistic Name="Strength">
+    <displayName>force</displayName>
+    <displayNameSingular>force</displayNameSingular>
+    <displayTitle>Force</displayTitle>
+    <displayTitleSingular>Force</displayTitleSingular>
+    <shortName>FOR</shortName>
+    <shortTitle>For</shortTitle>
+    <narrationName>force</narrationName>
+    <helpText>Votre {{W|Force}} détermine les dégâts que vous infligez au corps à corps (en améliorant votre pénétration d’armure), votre capacité à résister aux déplacements forcés et votre capacité de charge.</helpText>
+  </statistic>
+  <statistic Name="Agility">
+    <displayName>agilité</displayName>
+    <displayNameSingular>agilité</displayNameSingular>
+    <displayTitle>Agilité</displayTitle>
+    <displayTitleSingular>Agilité</displayTitleSingular>
+    <shortName>AGI</shortName>
+    <shortTitle>Agi</shortTitle>
+    <narrationName>agilité</narrationName>
+    <helpText>Votre {{W|Agilité}} détermine votre précision avec les armes de corps à corps et à distance, ainsi que vos chances d’esquiver les attaques.</helpText>
+  </statistic>
+  <statistic Name="Toughness">
+    <displayName>endurance</displayName>
+    <displayNameSingular>endurance</displayNameSingular>
+    <displayTitle>Endurance</displayTitle>
+    <displayTitleSingular>Endurance</displayTitleSingular>
+    <shortName>END</shortName>
+    <shortTitle>End</shortTitle>
+    <narrationName>endurance</narrationName>
+    <helpText>Votre {{W|Endurance}} détermine votre nombre de points de vie, leur vitesse de régénération et votre capacité à résister au poison et aux maladies.</helpText>
+  </statistic>
+  <statistic Name="Intelligence">
+    <displayName>intelligence</displayName>
+    <displayNameSingular>intelligence</displayNameSingular>
+    <displayTitle>Intelligence</displayTitle>
+    <displayTitleSingular>Intelligence</displayTitleSingular>
+    <shortName>INT</shortName>
+    <shortTitle>Int</shortTitle>
+    <narrationName>intelligence</narrationName>
+    <helpText>Votre {{W|Intelligence}} détermine votre nombre de points de compétence et votre capacité à examiner les artefacts.</helpText>
+  </statistic>
+  <statistic Name="Willpower">
+    <displayName>volonté</displayName>
+    <displayNameSingular>volonté</displayNameSingular>
+    <displayTitle>Volonté</displayTitle>
+    <displayTitleSingular>Volonté</displayTitleSingular>
+    <shortName>VOL</shortName>
+    <shortTitle>Vol</shortTitle>
+    <narrationName>volonté</narrationName>
+    <helpText>Votre {{W|Volonté}} modifie le temps de recharge de vos capacités activées, détermine votre capacité à résister aux attaques mentales et modifie la vitesse de régénération de vos points de vie.</helpText>
+  </statistic>
+  <statistic Name="Ego">
+    <displayName>ego</displayName>
+    <displayNameSingular>ego</displayNameSingular>
+    <displayTitle>Ego</displayTitle>
+    <displayTitleSingular>Ego</displayTitleSingular>
+    <shortName>EGO</shortName>
+    <shortTitle>Ego</shortTitle>
+    <narrationName>ego</narrationName>
+    <helpText>Votre {{W|Ego}} détermine la puissance de vos mutations mentales, votre capacité à marchander avec les commerçants et votre capacité à dominer la volonté des autres êtres vivants.</helpText>
+  </statistic>
+  <statistic Name="AV">
+    <displayName>VA</displayName>
+    <displayNameSingular>VA</displayNameSingular>
+    <displayTitle>VA</displayTitle>
+    <displayTitleSingular>VA</displayTitleSingular>
+    <shortName>VA</shortName>
+    <shortTitle>VA</shortTitle>
+    <narrationName>VA</narrationName>
+    <helpText>Votre {{W|Valeur d’armure (VA)}} mesure votre protection contre les attaques physiques qui vous touchent. Plus elle est élevée, moins une attaque adverse pénétrera votre armure et vous infligera de dégâts.</helpText>
+  </statistic>
+  <statistic Name="DV">
+    <displayName>VE</displayName>
+    <displayNameSingular>VE</displayNameSingular>
+    <displayTitle>VE</displayTitle>
+    <displayTitleSingular>VE</displayTitleSingular>
+    <shortName>VE</shortName>
+    <shortTitle>VE</shortTitle>
+    <narrationName>VE</narrationName>
+    <helpText>Votre {{W|Valeur d’esquive (VE)}} mesure la probabilité que les attaques physiques vous touchent. Plus elle est élevée, moins une attaque adverse risque de vous atteindre. Votre VE est modifiée par votre modificateur d’Agilité.</helpText>
+  </statistic>
+  <statistic Name="MA">
+    <displayName>AM</displayName>
+    <displayNameSingular>AM</displayNameSingular>
+    <displayTitle>AM</displayTitle>
+    <displayTitleSingular>AM</displayTitleSingular>
+    <shortName>AM</shortName>
+    <shortTitle>AM</shortTitle>
+    <narrationName>AM</narrationName>
+    <helpText>Votre {{W|Armure mentale (AM)}} mesure votre protection contre les attaques mentales. Plus elle est élevée, moins une attaque mentale adverse risque de pénétrer vos défenses et de vous blesser. Votre AM est modifiée par votre modificateur de Volonté.</helpText>
+  </statistic>
+  <statistic Name="Speed">
+    <displayName>rapidité</displayName>
+    <displayNameSingular>rapidité</displayNameSingular>
+    <displayTitle>Rapidité</displayTitle>
+    <displayTitleSingular>Rapidité</displayTitleSingular>
+    <shortName>RAP</shortName>
+    <shortTitle>RAP</shortTitle>
+    <narrationName>rapidité</narrationName>
+    <helpText>Votre {{W|Rapidité}} mesure la vitesse à laquelle vous effectuez chacune de vos actions.</helpText>
+  </statistic>
+  <statistic Name="MoveSpeed">
+    <displayName>vitesse de déplacement</displayName>
+    <displayNameSingular>vitesse de déplacement</displayNameSingular>
+    <displayTitle>Vitesse de déplacement</displayTitle>
+    <displayTitleSingular>Vitesse de déplacement</displayTitleSingular>
+    <shortName>VD</shortName>
+    <shortTitle>VD</shortTitle>
+    <narrationName>vitesse de déplacement</narrationName>
+    <helpText>Votre {{W|Vitesse de déplacement}} mesure la vitesse à laquelle vous marchez ou volez.</helpText>
+  </statistic>
+  <statistic Name="Temperature">
+    <displayName>température</displayName>
+    <displayNameSingular>température</displayNameSingular>
+    <displayTitle>Température</displayTitle>
+    <displayTitleSingular>Température</displayTitleSingular>
+    <shortName>T</shortName>
+    <shortTitle>T</shortTitle>
+    <narrationName>température</narrationName>
+    <helpText>Votre {{W|Température}} indique à quel point vous avez chaud ou froid. Un froid excessif peut réduire votre Rapidité et vous empêcher d’effectuer des actions physiques. Une chaleur excessive peut vous enflammer et vous infliger des dégâts à chaque tour.</helpText>
+  </statistic>
+  <statistic Name="AcidResistance">
+    <displayName>résistance à l’acide</displayName>
+    <displayNameSingular>résistance à l’acide</displayNameSingular>
+    <displayTitle>Résistance à l’acide</displayTitle>
+    <displayTitleSingular>Résistance à l’acide</displayTitleSingular>
+    <shortName>RAc</shortName>
+    <shortTitle>RAc</shortTitle>
+    <narrationName>résistance à l’acide</narrationName>
+    <helpText>Votre {{W|Résistance à l’acide}} détermine la quantité de dégâts d’acide que vous absorbez. À 100, vous êtes immunisé·e aux dégâts d’acide.</helpText>
+  </statistic>
+  <statistic Name="ColdResistance">
+    <displayName>résistance au froid</displayName>
+    <displayNameSingular>résistance au froid</displayNameSingular>
+    <displayTitle>Résistance au froid</displayTitle>
+    <displayTitleSingular>Résistance au froid</displayTitleSingular>
+    <shortName>RFr</shortName>
+    <shortTitle>RFr</shortTitle>
+    <narrationName>résistance au froid</narrationName>
+    <helpText>Votre {{W|Résistance au froid}} détermine la quantité de dégâts de froid que vous absorbez et votre isolation contre les effets qui réduisent votre température. À 100, vous êtes immunisé·e aux dégâts de froid et votre température ne peut plus diminuer.</helpText>
+  </statistic>
+  <statistic Name="ElectricResistance">
+    <displayName>résistance électrique</displayName>
+    <displayNameSingular>résistance électrique</displayNameSingular>
+    <displayTitle>Résistance électrique</displayTitle>
+    <displayTitleSingular>Résistance électrique</displayTitleSingular>
+    <shortName>RÉl</shortName>
+    <shortTitle>RÉl</shortTitle>
+    <narrationName>résistance électrique</narrationName>
+    <helpText>Votre {{W|Résistance électrique}} détermine la quantité de dégâts électriques que vous absorbez et votre résistance au courant électrique. À 100, vous êtes immunisé·e aux dégâts électriques et ne conduisez pas l’électricité.</helpText>
+  </statistic>
+  <statistic Name="HeatResistance">
+    <displayName>résistance à la chaleur</displayName>
+    <displayNameSingular>résistance à la chaleur</displayNameSingular>
+    <displayTitle>Résistance à la chaleur</displayTitle>
+    <displayTitleSingular>Résistance à la chaleur</displayTitleSingular>
+    <shortName>RCh</shortName>
+    <shortTitle>RCh</shortTitle>
+    <narrationName>résistance à la chaleur</narrationName>
+    <helpText>Votre {{W|Résistance à la chaleur}} détermine la quantité de dégâts de chaleur que vous absorbez et votre isolation contre les effets qui augmentent votre température. À 100, vous êtes immunisé·e aux dégâts de chaleur et votre température ne peut plus augmenter.</helpText>
+  </statistic>
+  <statistic Name="Hitpoints">
+    <displayName>points de vie</displayName>
+    <displayNameSingular>point de vie</displayNameSingular>
+    <displayTitle>Points de vie</displayTitle>
+    <displayTitleSingular>Point de vie</displayTitleSingular>
+    <shortName>PV</shortName>
+    <shortTitle>PV</shortTitle>
+    <narrationName>vie</narrationName>
+  </statistic>
+  <statistic Name="AP">
+    <displayName>points d’attribut</displayName>
+    <displayNameSingular>point d’attribut</displayNameSingular>
+    <displayTitle>Points d’attribut</displayTitle>
+    <displayTitleSingular>Point d’attribut</displayTitleSingular>
+    <shortName>PA</shortName>
+    <shortTitle>PA</shortTitle>
+    <narrationName>points d’attribut</narrationName>
+  </statistic>
+  <statistic Name="MP">
+    <displayName>points de mutation</displayName>
+    <displayNameSingular>point de mutation</displayNameSingular>
+    <displayTitle>Points de mutation</displayTitle>
+    <displayTitleSingular>Point de mutation</displayTitleSingular>
+    <shortName>PM</shortName>
+    <shortTitle>PM</shortTitle>
+    <narrationName>points de mutation</narrationName>
+  </statistic>
+  <statistic Name="SP">
+    <displayName>points de compétence</displayName>
+    <displayNameSingular>point de compétence</displayNameSingular>
+    <displayTitle>Points de compétence</displayTitle>
+    <displayTitleSingular>Point de compétence</displayTitleSingular>
+    <shortName>PC</shortName>
+    <shortTitle>PC</shortTitle>
+    <narrationName>points de compétence</narrationName>
+  </statistic>
+  <statistic Name="XP">
+    <displayName>points d’expérience</displayName>
+    <displayNameSingular>point d’expérience</displayNameSingular>
+    <displayTitle>Points d’expérience</displayTitle>
+    <displayTitleSingular>Point d’expérience</displayTitleSingular>
+    <shortName>XP</shortName>
+    <shortTitle>XP</shortTitle>
+    <narrationName>points d’expérience</narrationName>
+  </statistic>
+  <statistic Name="XPValue">
+    <displayName>valeur d’expérience</displayName>
+    <displayNameSingular>valeur d’expérience</displayNameSingular>
+    <displayTitle>Valeur d’expérience</displayTitle>
+    <displayTitleSingular>Valeur d’expérience</displayTitleSingular>
+    <shortName>VX</shortName>
+    <shortTitle>VX</shortTitle>
+    <narrationName>valeur d’expérience</narrationName>
+  </statistic>
+  <statistic Name="Level">
+    <displayName>niveau</displayName>
+    <displayNameSingular>niveau</displayNameSingular>
+    <displayTitle>Niveau</displayTitle>
+    <displayTitleSingular>Niveau</displayTitleSingular>
+    <shortName>NIV</shortName>
+    <shortTitle>Niv</shortTitle>
+    <narrationName>niveau</narrationName>
+  </statistic>
+  <statistic Name="Energy">
+    <displayName>énergie</displayName>
+    <displayNameSingular>énergie</displayNameSingular>
+    <displayTitle>Énergie</displayTitle>
+    <displayTitleSingular>Énergie</displayTitleSingular>
+    <shortName>ÉN</shortName>
+    <shortTitle>Én</shortTitle>
+    <narrationName>énergie</narrationName>
+  </statistic>
+</statistics>

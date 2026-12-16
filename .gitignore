@@ -1,0 +1,28 @@
+# Fichiers de travail locaux et sorties du jeu
+reference/
+.venv/
+.translation-cache/
+.local-tools/
+.local-models/
+*.log
+build_log.txt
+Player.log
+
+# Fichiers d’éditeur
+.vs/
+.vscode/
+*.user
+
+# Python
+__pycache__/
+*.pyc
+
+# .NET build artifacts
+tools/runtime/obj/
+tools/runtime/bin/
+
+# Scripts de traduction : restent en local, non publiés
+*.py
+requirements-translation.txt
+tools/Run-Max-Review.ps1
+tools/Start-LocalReviewer.ps1

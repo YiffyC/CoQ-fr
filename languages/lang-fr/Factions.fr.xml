@@ -1,0 +1,89 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<factions Lang="fr" Encoding="utf-8">
+  <faction Name="Prey" DisplayName="hédonistes qui paissent"/>
+  <faction Name="Joppa" DisplayName="habitants de Joppa" FormatWithArticle="true"/>
+  <faction Name="Kyakukya" DisplayName="Les villageois de Kyakukya" FormatWithArticle="true"/>
+  <faction Name="Ezra" DisplayName="les villageois d'Ezra" FormatWithArticle="true"/>
+  <faction Name="Snapjaws" DisplayName="claquemâchoires"/>
+  <faction Name="Baboons" DisplayName="les babouins"/>
+  <faction Name="Apes" DisplayName="les singes"/>
+  <faction Name="Crabs" DisplayName="les crabes"/>
+  <faction Name="Bears" DisplayName="les ours"/>
+  <faction Name="Winged Mammals" DisplayName="mammifères ailés"/>
+  <faction Name="Birds" DisplayName="oiseaux"/>
+  <faction Name="Fish" DisplayName="poisson">
+    <interests>
+      <interest Tags="opalduskwaters,riveryonth,riversvy,mountainstream,riveropal" MatchAny="true" Description="lieux aquatiques"/>
+    </interests>
+  </faction>
+  <faction Name="Insects" DisplayName="les insectes"/>
+  <faction Name="Swine" DisplayName="porc"/>
+  <faction Name="Unshelled Reptiles" DisplayName="reptiles sans carapace"/>
+  <faction Name="Cannibals" DisplayName="les cannibales"/>
+  <faction Name="Arachnids" DisplayName="arachnides"/>
+  <faction Name="Cats" DisplayName="les chats"/>
+  <faction Name="Dogs" DisplayName="les chiens"/>
+  <faction Name="Cragmensch" DisplayName="Cragmensch"/>
+  <faction Name="Mollusks" DisplayName="Mollusques"/>
+  <faction Name="Tortoises" DisplayName="Tortues"/>
+  <faction Name="Robots" DisplayName="Robots"/>
+  <faction Name="Baetyls" DisplayName="Baétylles"/>
+  <faction Name="Dromad" DisplayName="Marchands de dromades"/>
+  <faction Name="Entropic" DisplayName="Êtres très entropiques"/>
+  <faction Name="Antelopes" DisplayName="Antilopes"/>
+  <faction Name="Worms" DisplayName="Vers"/>
+  <faction Name="Oozes" DisplayName="Suintants"/>
+  <faction Name="Equines" DisplayName="Équidés"/>
+  <faction Name="Newly Sentient Beings" DisplayName="Créatures nouvellement sensibles">
+    <interests Blurb=" Je ne sais rien."/>
+  </faction>
+  <faction Name="Goatfolk" DisplayName="Barbicornes"/>
+  <faction Name="Hermits" DisplayName="les ermites"/>
+  <faction Name="Frogs" DisplayName="les grenouilles"/>
+  <faction Name="Svardym" DisplayName="Svardym">
+    <interests>
+      <interest Tags="gyreplagues" WillBuy="false" WillSell="true" Description="les fléaux du Gyre"/>
+    </interests>
+  </faction>
+  <faction Name="Naphtaali" DisplayName="Tribu des Naphthali" FormatWithArticle="true" Plural="false"/>
+  <faction Name="Trolls" DisplayName="les trolls"/>
+  <faction Name="Issachari" DisplayName="Tribu des Issahari" FormatWithArticle="true" Plural="false"/>
+  <faction Name="Strangers" DisplayName="Des étrangers mystérieux"/>
+  <faction Name="Pariahs" DisplayName="les paria"/>
+  <faction Name="Hindren" DisplayName="Hendrén de Bey Lah" FormatWithArticle="true"/>
+  <faction Name="Mopango" DisplayName="Mopango" FormatWithArticle="true"/>
+  <faction Name="Girsh" DisplayName="Girsh" FormatWithArticle="true"/>
+  <faction Name="Barathrumites" DisplayName="Barathrumites" FormatWithArticle="true">
+    <ranks>
+      <rank Name="apprentice" DisplayName="apprenti"/>
+      <rank Name="journeyfriend" DisplayName="ami de voyage"/>
+      <rank Name="disciple" DisplayName="disciple"/>
+      <rank Name="meyvn" DisplayName="meyvn"/>
+    </ranks>
+  </faction>
+  <faction Name="Consortium" DisplayName="Consortium de Phyta" FormatWithArticle="true" Plural="false"/>
+  <faction Name="Templar" DisplayName="Templier de Putus" FormatWithArticle="true">
+    <interests>
+      <interest Tags="ruins,tech,historic,sultan,cybernetics,rebekah,sultanTombPropaganda" WillBuy="true" WillSell="false" MatchAny="true" Inverse="true" Description="le monde moderne"/>
+    </interests>
+  </faction>
+  <faction Name="Mechanimists" DisplayName="Mécanimistes" FormatWithArticle="true"/>
+  <faction Name="Gyre Wights" DisplayName="Les Wights de Gyre" FormatWithArticle="true"/>
+  <faction Name="Mamon" DisplayName="Les enfants de Mammon" FormatWithArticle="true"/>
+  <faction Name="Seekers" DisplayName="Ceux qui cherchent la Voie sans regard" FormatWithArticle="true"/>
+  <faction Name="Wardens" DisplayName="La communion des gardiens" FormatWithArticle="true" Plural="false"/>
+  <faction Name="Water" DisplayName="Barons de l'eau"/>
+  <faction Name="Flowers" DisplayName="Fleurs"/>
+  <faction Name="Roots" DisplayName="Racines"/>
+  <faction Name="Fungi" DisplayName="Champignons"/>
+  <faction Name="Vines" DisplayName="Vignes"/>
+  <faction Name="Urchins" DisplayName="Les épinards"/>
+  <faction Name="Succulents" DisplayName="Les succulents"/>
+  <faction Name="Trees" DisplayName="Arbres"/>
+  <faction Name="Merchants" DisplayName="Le syndicat des marchands" FormatWithArticle="true" Plural="false"/>
+  <faction Name="Farmers" DisplayName="La Guilde des agriculteurs" FormatWithArticle="true" Plural="false"/>
+  <faction Name="Resheph" DisplayName="Le culte de l'Agneau enroulé" FormatWithArticle="true" Plural="false"/>
+  <faction Name="Daughters" DisplayName="Les filles de l'exil" FormatWithArticle="true" Plural="true"/>
+  <faction Name="YdFreehold" DisplayName="les résidents de la propriété libre Yd" FormatWithArticle="true"/>
+  <faction Name="Chavvah" DisplayName="Chavvah, l'Arbre de la Vie" FormatWithArticle="false" Plural="false"/>
+</factions>

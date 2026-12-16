@@ -1,0 +1,1165 @@
+{
+  "ActivatedAbilities": [
+    {
+      "xpath": ".//ability[@Command='CommandMentalMirror']/description/p",
+      "text_lines": ["Lorsque vous subissez une attaque mentale alors que Miroir mental n’est pas en cours de recharge, vous gagnez +"]
+    },
+    {
+      "xpath": ".//ability[@Command='CommandMentalMirror']/description/p/stat[@Name='BonusMA']",
+      "tail_lines": [" AM. Si l’attaque ne parvient alors pas à pénétrer votre AM, elle est renvoyée à votre assaillant."]
+    },
+    {
+      "xpath": ".//ability[@Command='CommandSnapjawHowl']/description/p",
+      "text_lines": ["Vous hurlez et plongez les claquemâchoires proches dans une frénésie."]
+    },
+    {
+      "xpath": ".//ability[@Command='CommandSwipe']/description/p",
+      "match_index": 1,
+      "text_lines": ["{{W|Posture défensive}} : repousse d’une case toutes les créatures adjacentes et tente de faire trébucher les adversaires (jet de Force ou d’Agilité ; difficulté 30)."]
+    },
+    {
+      "xpath": ".//ability[@Command='CommandSwipe']/description/p",
+      "match_index": 2,
+      "text_lines": ["{{W|Posture de duel}} : attaque un adversaire et tente de le désarmer (jet de Force ; difficulté 25 + modificateur d’Agilité). L’attaque touche à coup sûr et pénètre l’armure au moins une fois."]
+    }
+  ],
+  "Books": [
+    {
+      "xpath": ".//book[@ID='Animals']/page",
+      "text_replacements": {
+        "Les reptiles non conçus semblent avoir peu de crainte de la mimétisation, croyant peut-être que les imitateurs sont en partie réellement des reptiles. Les mollusques, les arbres et les insectes ont tous tendance à s'identifier avec les porteurs de coquillages, les donneurs de feuilles et les symbiotes de la mouche à feu.": "Les reptiles sans carapace semblent peu gênés par le mimétisme, peut-être parce qu’ils croient que leurs imitateurs sont en partie de véritables reptiles. De même, les mollusques, les arbres et les insectes se reconnaissent respectivement dans les porteurs de coquilles, de feuilles et de symbiotes lucioles.\n\nToutes les créatures, sans exception, semblent toutefois détester que l’on porte le visage arraché de leurs semblables. Voilà qui est curieux."
+      }
+    },
+    {
+      "xpath": ".//book[@ID='Diary']/page",
+      "text_replacements": {
+        "Je me rapproche de la forêt des champignons et de sa promesse absurde.": "J’arrive maintenant à Qud, auprès des Chercheurs de la Voie sans regard. Leurs psalmodies se sont accumulées dans mon crâne jusqu’à une extase finale, lorsque j’ai rejoint un esprit collectif d’une ampleur que je n’avais jamais imaginée. J’y étais pourtant préparé : depuis ma première union sur Ettinspine, toutes ces années auparavant, jusqu’au Rite de l’Allégresse guidé par le Voyant libre, je savais que la vue ne nous guide pas davantage que le sel. L’extase existe bel et bien dans l’union des esprits, et l’Ancien en est le centre le plus puissant que j’aie connu. Mais un centre reste un centre, et là où il y a un centre, il y a une hiérarchie.\n\nJe me rapproche de la forêt des champignons et de sa promesse absurde."
+      }
+    },
+    {
+      "xpath": ".//book[@ID='FaunsoftheMeadow']/page",
+      "text_replacements": {
+        "Je ne vois pas l'extrême peur que les hindrén ont de l'extérieur.": "Après avoir échappé aux gardes et atteint la première rangée de vigne d’eau soigneusement entretenue, je vis les cultivateurs hindren s’enfuir, terrifiés.\n\nJe ne comprends pas la peur extrême que les hindren éprouvent envers le monde extérieur."
+      }
+    },
+    {
+      "xpath": ".//book[@ID='InMaqqomYd']/page",
+      "text_replacements": {
+        "Après une marche de trois jours": "Le corbeau-lueur m’aurait fait traverser la Forêt arc-en-ciel, mais, plus avisée, je longeai la lisière de la jungle. Après une marche de trois jours"
+      }
+    }
+  ],
+  "Manual": [
+    {
+      "xpath": ".//topic[@name='Quickstart']",
+      "text_lines": [
+        "",
+        "Voici neuf choses à faire au début d’une partie.",
+        "Utilisez ensuite le reste de cette aide comme manuel de référence.",
+        "",
+        "{{W|1. Se déplacer}}",
+        "",
+        "{{?KB|Déplacez-vous avec les touches directionnelles (~CmdMoveN, ~CmdMoveE, etc.) ou en cliquant sur la carte.}}{{?Gamepad|Indiquez une direction avec ~UI:Navigate et appuyez sur ~Take A Step pour avancer d’une case, ou maintenez ~Take A Step pour vous déplacer en continu.}}{{?Gamepad|",
+        "Vous pouvez aussi explorer automatiquement la carte avec ~CmdAutoExplore.}}",
+        "",
+        "{{W|2. Interagir avec les choses}}",
+        "",
+        "Placez-vous à côté d’un PNJ ou d’un autre objet et appuyez sur ~CmdUse.",
+        "",
+        "{{W|3. Examiner les choses}}",
+        "",
+        "{{?KB|Appuyez sur }}~CmdLook pour passer en mode Observation, puis déplacez le curseur sur la carte.{{?KB|",
+        "Vous pouvez aussi faire un {{hotkey|right-click}} pour examiner rapidement.}}",
+        "",
+        "{{W|4. Utiliser vos capacités}}",
+        "",
+        "{{?KB|Cliquez sur un bouton de la barre de capacités en bas de l’écran",
+        "ou appuyez sur le raccourci correspondant.}}{{?Gamepad|Parcourez la barre de raccourcis en bas de l’écran avec ~UI:Navigate/left et ~UI:Navigate/right,",
+        "puis appuyez sur ~Use Ability pour utiliser une capacité.}}",
+        "",
+        "{{W|5. Consulter votre fiche de personnage}}",
+        "",
+        "{{?KB|Appuyez sur ~CmdCharacter pour afficher les informations principales de votre personnage.",
+        "Appuyez sur ~CmdEquipment pour afficher votre équipement.",
+        "Appuyez sur ~CmdInventory pour afficher votre inventaire.",
+        "Appuyez sur ~CmdJournal pour afficher votre journal.",
+        "Appuyez sur ~CmdQuests pour afficher vos quêtes.",
+        "Appuyez sur ~CmdSkillsPowers pour afficher vos compétences.",
+        "Appuyez sur ~CmdFactions pour afficher vos relations avec les factions.",
+        "",
+        "Vous pouvez parcourir ces pages avec ~Page Left et ~Page Right.}}{{?Gamepad|Appuyez sur ~CmdCharacter pour afficher les informations principales de votre personnage.",
+        "Parcourez les autres pages de votre fiche de personnage avec ~Page Left et ~Page Right.}}",
+        "",
+        "{{W|6. Afficher la liste des points d’intérêt}}",
+        "",
+        "Appuyez sur ~CmdMoveToPointOfInterest.",
+        "",
+        "{{W|7. Afficher des informations supplémentaires sur les objets de la carte}}",
+        "",
+        "Appuyez sur ~Highlight pour afficher une surcouche donnant des informations supplémentaires, comme l’hostilité des créatures",
+        "(rouge = hostile, jaune = neutre, vert = amicale), et fait ressortir clairement",
+        "les objets intéressants.",
+        "",
+        "{{W|8. Passer à une autre carte}}",
+        "",
+        "Il suffit de sortir de l’écran, ou d’accéder à la carte du monde avec ~CmdMoveU.",
+        "",
+        "{{W|9. Attaquer un ennemi}}",
+        "",
+        "Pour effectuer une attaque de base, avancez simplement sur une créature hostile.",
+        "Vous pouvez aussi utiliser une capacité d’attaque.",
+        ""
+      ]
+    },
+    {
+      "xpath": ".//topic[@name='Attributes']",
+      "text_lines": [
+        "",
+        "[[{{C|Force}}]]",
+        "Votre Force détermine les dégâts que vous infligez au corps à corps (en améliorant",
+        "votre pénétration d’armure), votre capacité à résister aux déplacements forcés et votre",
+        "capacité de charge.",
+        "",
+        "[[{{C|Agilité}}]]",
+        "Votre Agilité détermine votre précision avec les armes de corps à corps et à distance,",
+        "ainsi que votre capacité à esquiver les attaques.",
+        "",
+        "[[{{C|Endurance}}]]",
+        "Votre Endurance détermine votre nombre de points de vie, votre vitesse de régénération",
+        "des points de vie et votre capacité à résister au poison et aux maladies.",
+        "",
+        "[[{{C|Intelligence}}]]",
+        "Votre Intelligence détermine votre nombre de points de compétence et votre capacité",
+        "à examiner les artefacts.",
+        "",
+        "[[{{C|Volonté}}]]",
+        "Votre Volonté modifie le temps de recharge de vos capacités activées, détermine votre",
+        "capacité à résister aux attaques mentales et modifie la vitesse de régénération de vos",
+        "points de vie.",
+        "",
+        "[[{{C|Ego}}]]",
+        "Votre Ego détermine la puissance de vos mutations mentales, votre capacité à marchander",
+        "avec les commerçants et votre capacité à dominer la volonté des autres êtres vivants.",
+        "",
+        "[[{{C|Valeur d’armure et valeur d’esquive (VA / VE)}}]]",
+        "Votre valeur d’armure (VA) mesure votre protection contre les attaques physiques qui vous",
+        "touchent. Plus elle est élevée, moins une attaque adverse risque de vous infliger de graves",
+        "dégâts. La plupart des personnages commencent avec une VA de base de 0.",
+        "",
+        "Votre valeur d’esquive (VE) mesure la probabilité que les attaques physiques vous touchent.",
+        "Plus elle est élevée, moins une attaque adverse risque de vous atteindre. Votre VE est",
+        "modifiée par votre modificateur d’Agilité. La plupart des personnages commencent avec une",
+        "VE de base de 6.",
+        "",
+        "[[{{C|Armure mentale (AM)}}]]",
+        "Votre armure mentale (AM) mesure votre protection contre les attaques mentales, de la même",
+        "façon que votre valeur d’armure mesure votre protection contre les attaques physiques.",
+        "Plus elle est élevée, moins une attaque mentale adverse risque d’avoir un effet grave sur",
+        "vous. Votre AM est modifiée par votre modificateur de Volonté. La plupart des personnages",
+        "commencent avec une AM de base de 4.",
+        "",
+        "[[{{C|Rapidité (RAP)}}]]",
+        "Votre Rapidité mesure la vitesse à laquelle vous accomplissez chacune de vos actions.",
+        "Votre Rapidité de base est de 100. Notez qu’il existe très peu de moyens d’augmenter",
+        "cette valeur.",
+        "",
+        "[[{{C|Vitesse de déplacement (VD)}}]]",
+        "Votre vitesse de déplacement mesure la vitesse à laquelle vous marchez ou volez.",
+        "Votre vitesse de déplacement de base est de 100.",
+        "",
+        "[[{{C|Température (T)}}]]",
+        "Votre température indique à quel point vous avez chaud ou froid. Si vous êtes transi·e,",
+        "votre Rapidité est réduite de moitié. Si vous êtes gelé·e, vous ne pouvez plus effectuer",
+        "d’actions physiques. Si vous êtes en feu, vous subissez des dégâts de chaleur à chaque tour",
+        "jusqu’à ce que votre température diminue.",
+        "",
+        "[[{{C|Résistance à l’acide}}]]",
+        "Votre résistance à l’acide mesure la quantité de dégâts d’acide que vous absorbez.",
+        "Sa valeur de base est de 0. À 100, vous êtes immunisé·e aux dégâts d’acide.",
+        "",
+        "[[{{C|Résistance au froid}}]]",
+        "Votre résistance au froid mesure la quantité de dégâts de froid que vous absorbez et votre",
+        "isolation contre les effets qui réduisent votre température. Sa valeur de base est de 0.",
+        "À 100, vous êtes immunisé·e aux dégâts de froid et votre température ne peut plus diminuer.",
+        "",
+        "[[{{C|Résistance électrique}}]]",
+        "Votre résistance électrique mesure la quantité de dégâts électriques que vous absorbez et",
+        "votre résistance au courant électrique. Sa valeur de base est de 0. À 100, vous êtes",
+        "immunisé·e aux dégâts électriques et ne conduisez pas l’électricité.",
+        "",
+        "[[{{C|Résistance à la chaleur}}]]",
+        "Votre résistance à la chaleur mesure la quantité de dégâts de chaleur que vous absorbez et",
+        "votre isolation contre les effets qui augmentent votre température. Sa valeur de base est",
+        "de 0. À 100, vous êtes immunisé·e aux dégâts de chaleur et votre température ne peut plus",
+        "augmenter.",
+        ""
+      ]
+    },
+    {
+      "xpath": ".//topic[@name='Combat']",
+      "text_lines": [
+        "",
+        "[[{{C|Combat au corps à corps}}]]",
+        "Le combat au corps à corps oppose deux adversaires adjacents équipés d’armes de mêlée",
+        "ordinaires, comme des épées, des dagues, des haches ou des gourdins. Pour attaquer un",
+        "adversaire hostile adjacent, déplacez-vous simplement dans sa direction. Pour attaquer",
+        "autre chose, comme un adversaire non hostile ou un mur, utilisez '~CmdAttackDirection'",
+        "et choisissez la direction dans laquelle vous souhaitez attaquer.",
+        "",
+        "Lorsque vous effectuez une attaque au corps à corps contre une cible, les événements",
+        "suivants se produisent :",
+        "",
+        "[[{{c|1. Déterminer si vous touchez la cible.}}]]",
+        "Votre jet d’attaque est égal à 1d20, plus votre modificateur d’Agilité et tous les bonus",
+        "conférés par votre arme ou vos compétences. Si ce résultat dépasse la valeur d’esquive",
+        "(VE) de votre adversaire, vous le touchez. Une icône en forme de cercle vide au-dessus de",
+        "votre cible indique que votre attaque a échoué.",
+        "",
+        "[[{{c|2. Déterminer si un bouclier bloque l’attaque.}}]]",
+        "Si la cible est équipée d’un bouclier, elle a 25 % de chances de base de bloquer avec,",
+        "une probabilité qui augmente grâce aux compétences. Un blocage réussi ajoute la valeur",
+        "d’armure (VA) du bouclier à la VA de la cible pour cette attaque.",
+        "",
+        "[[{{c|3. Déterminer à quel point votre attaque pénètre l’armure de la cible.}}]]",
+        "Chaque arme possède une valeur de pénétration ({{C|→}}4, par exemple). Cette valeur",
+        "représente la valeur d’armure (VA) que votre arme pénètre généralement sans difficulté.",
+        "Si la valeur de pénétration de votre arme dépasse largement la VA de la cible, votre arme",
+        "pénétrera probablement plusieurs fois. Chaque fois que votre arme pénètre l’armure de la",
+        "cible, celle-ci subit des dégâts égaux à la valeur de dégâts de votre arme ({{R|♥}}1d4, par",
+        "exemple). Une icône en forme de cercle plein au-dessus de la cible indique que votre attaque",
+        "l’a touchée sans parvenir à pénétrer son armure. Une icône en forme de cœur indique que",
+        "votre attaque a touché la cible et pénétré son armure.",
+        "",
+        "[[{{c|4. Déterminer si plusieurs attaques sont effectuées.}}]]",
+        "Vous avez 15 % de chances d’effectuer une attaque supplémentaire avec votre main",
+        "secondaire. Les personnages possédant plusieurs membres peuvent effectuer encore d’autres",
+        "attaques.",
+        "",
+        "[[{{C|Combat à distance}}]]",
+        "Le combat à distance oppose deux adversaires équipés d’armes de tir, comme des arcs, des",
+        "pistolets ou des fusils. Pour effectuer une attaque à distance, appuyez sur '~CmdFire' afin",
+        "de viser avec votre arme, puis de nouveau sur '~CmdFire' pour tirer.",
+        "",
+        "Lorsque vous effectuez une attaque à distance, les événements suivants se produisent :",
+        "",
+        "[[{{c|1. Déterminer la trajectoire de votre projectile.}}]]",
+        "L’écart probable d’un projectile par rapport à sa trajectoire prévue dépend de votre",
+        "Agilité et de la précision de votre arme.",
+        "",
+        "[[{{c|2. Toucher le premier objet de taille moyenne ou supérieure situé sur la}}",
+        "{{c|trajectoire.}}]]",
+        "",
+        "[[{{c|3. Déterminer à quel point le projectile pénètre l’armure de la cible.}}]]",
+        "Cette étape se résout de la même manière que pour une attaque au corps à corps.",
+        "",
+        "[[{{c|4. Déterminer si plusieurs attaques sont effectuées.}}]]",
+        "Certaines compétences vous permettent de tirer plusieurs projectiles avec certaines armes",
+        "à distance.",
+        "",
+        "Si vous êtes engagé·e au corps à corps avec plusieurs adversaires hostiles, chacune de vos",
+        "attaques à distance a 50 % de chances de dévier (de 45 degrés vers la gauche ou la droite).",
+        ""
+      ]
+    },
+    {
+      "xpath": ".//topic[@name='Skills']",
+      "text_lines": [
+        "",
+        "Vos compétences représentent les aptitudes acquises au cours de votre vie. Chaque arbre de",
+        "compétences en regroupe plusieurs. Vous commencez avec différentes compétences déterminées",
+        "par votre caste ou votre vocation. Vous pouvez en acheter d’autres en dépensant les points",
+        "de compétence gagnés à chaque niveau ; plus votre Intelligence est élevée, plus vous recevez",
+        "de points de compétence.",
+        "",
+        "Pour acheter une nouvelle compétence, vous devez d’abord acquérir la compétence racine de",
+        "son arbre. Vous devez également satisfaire à ses prérequis d’attributs ou de pouvoirs. Votre",
+        "caste ou votre vocation peut toutefois vous accorder certaines compétences sans leur",
+        "compétence racine.",
+        "",
+        "Les compétences confèrent souvent des capacités activées. Après avoir acheté une compétence,",
+        "vous pouvez accéder à sa capacité depuis le menu Gérer les capacités ('~CmdAbilities').",
+        ""
+      ]
+    },
+    {
+      "xpath": ".//topic[@name='Mutations and Defects']",
+      "text_lines": [
+        "",
+        "Les mutations sont des pouvoirs biologiques particuliers dont sont dotés les habitants de",
+        "Qud ; les Pur-souche des arcologies extérieures n’en possèdent pas. Il existe deux types de",
+        "mutations : physiques et mentales. Chaque mutation possède un niveau. Le niveau de vos",
+        "mutations physiques et le temps de recharge des capacités qu’elles confèrent sont fixes.",
+        "En revanche, le niveau de vos mutations mentales est modifié par votre modificateur d’Ego,",
+        "et le temps de recharge de leurs capacités varie de 5 % pour chaque point de Volonté",
+        "au-dessus ou en dessous de 16.",
+        "",
+        "La plupart des personnages commencent avec des mutations de niveau 1. Vous gagnez un point",
+        "de mutation à chaque nouveau niveau et pouvez le dépenser pour augmenter de 1 le niveau de",
+        "l’une de vos mutations. Aucune mutation ne peut dépasser 1 + la moitié de votre niveau de",
+        "personnage. De plus, les points de mutation ne peuvent augmenter une mutation qu’au niveau",
+        "10, même si votre Ego peut porter vos mutations mentales au-delà de cette limite.",
+        "",
+        "Vous pouvez aussi dépenser 4 points de mutation pour choisir une nouvelle mutation parmi",
+        "trois propositions aléatoires. La mutation choisie commence au niveau 1. Une Chimère ne se",
+        "voit proposer que des mutations physiques ; un Esper, que des mutations mentales ; les autres",
+        "personnages reçoivent trois choix entièrement aléatoires. Les mutations confèrent souvent des",
+        "capacités activées. Après avoir obtenu une mutation, vous pouvez accéder à sa capacité depuis",
+        "le menu Gérer les capacités ('~CmdAbilities').",
+        "",
+        "Les défauts sont des mutations aux effets principalement négatifs. Certains mutants commencent",
+        "avec un seul défaut. Les défauts ne possèdent pas de niveau.",
+        ""
+      ]
+    },
+    {
+      "xpath": ".//topic[@name='Artifacts']",
+      "text_lines": [
+        "",
+        "Les artefacts sont des objets d’une complexité technologique telle que peu d’habitants de Qud",
+        "les comprennent. Un artefact non identifié vous apparaît comme un « artefact étrange ». Vous",
+        "pouvez l’examiner pour tenter de l’identifier. En cas de réussite, vous réduisez le nombre de",
+        "fonctions possibles : ce qui semblait n’être qu’un « gourdin » pourra, par exemple, être",
+        "reconnu comme un « fusil ». Vous finirez peut-être par l’identifier complètement. Chaque échec",
+        "d’identification comporte toutefois un faible risque de briser l’objet. Vos chances de réussite",
+        "dépendent de votre Intelligence.",
+        ""
+      ]
+    },
+    {
+      "xpath": ".//topic[@name='Tonics']",
+      "text_lines": [
+        "",
+        "Les toniques sont des préparations chimiques qui améliorent vos caractéristiques mentales et",
+        "physiques de diverses manières. Ce sont des artefacts : vous devez donc les identifier pour",
+        "comprendre leurs effets. Ingérer un tonique alors qu’un autre agit déjà est dangereux ; plus",
+        "vous en ingérez, plus ils risquent de réagir défavorablement entre eux. Une Endurance élevée",
+        "augmente vos chances de supporter plusieurs toniques sans effet indésirable.",
+        "",
+        "Les toniques produisent des effets plus puissants chez les Pur-souche que chez les humains",
+        "mutants. La chimie corporelle instable des mutants leur donne également 5 % de chances qu’un",
+        "tonique produise un effet indésirable à la place de son effet normal.",
+        "",
+        "La compétence Bricolage permet de préparer des toniques. Outre des bits, leur fabrication",
+        "nécessite souvent un ingrédient naturel.",
+        ""
+      ]
+    },
+    {
+      "xpath": ".//topic[@name='Weapons and Armor']",
+      "text_lines": [
+        "",
+        "[[{{C|Armes}}]]",
+        "Chaque arme possède une valeur de pénétration et une valeur de dégâts (par exemple,",
+        "{{C|→}}4 et {{R|♥}}1d4). La pénétration des armes de corps à corps dépend de votre Force,",
+        "mais elle est plafonnée selon le matériau de l’arme ; examinez une arme avec 'l' pour voir",
+        "son plafond de pénétration. Les armes de tir possèdent une pénétration fixe qui ne dépend pas",
+        "de votre Force. Les armes peuvent aussi modifier d’autres caractéristiques ; examinez-les avec",
+        "'l' pour connaître tous leurs effets.",
+        "",
+        "[[{{C|Armures}}]]",
+        "La plupart des pièces d’armure possèdent une valeur d’armure et une valeur d’esquive (par",
+        "exemple, {{b|♦}}4 {{K|○}}4), qui augmentent vos propres {{b|♦}}VA et {{K|○}}VE (voir",
+        "{{g|Attributs}}). Les pièces d’armure peuvent aussi modifier d’autres caractéristiques ;",
+        "examinez-les avec 'l' pour connaître tous leurs effets.",
+        ""
+      ]
+    },
+    {
+      "xpath": ".//topic[@name='Saving Throws']",
+      "text_lines": [
+        "",
+        "Certains effets ou certaines capacités obligent les créatures à réussir un jet de sauvegarde",
+        "sous peine d’en subir les conséquences. Chaque jet de sauvegarde est associé à un attribut et",
+        "à une difficulté. Pour le réussir, lancez 1d20 et ajoutez le modificateur de l’attribut",
+        "concerné. Si le résultat atteint ou dépasse la difficulté, le jet est réussi ; sinon, il",
+        "échoue. Pour certains jets contre les capacités d’une créature, le modificateur d’attribut de",
+        "cette créature s’ajoute également à la difficulté.",
+        ""
+      ]
+    },
+    {
+      "xpath": ".//topic[@name='Action Costs']",
+      "text_lines": [
+        "",
+        "Le temps nécessaire pour accomplir une action est représenté par son coût en action. La",
+        "plupart des tâches ont un coût de 1 000. Votre Rapidité augmente la vitesse à laquelle vous",
+        "récupérez ce coût et vous permet ainsi d’agir plus souvent que les créatures plus lentes.",
+        "",
+        "Certaines compétences, mutations et pièces d’équipement vous permettent d’effectuer des",
+        "actions précises à coût réduit, voire nul.",
+        ""
+      ]
+    }
+  ],
+  "Skills": [
+    {
+      "xpath": ".//skill[@Name='Acrobatics']",
+      "attributes": {"Description": "Vous maîtrisez les acrobaties.", "Snippet": "acrobaties"}
+    },
+    {
+      "xpath": ".//skill[@Name='Acrobatics']/power[@Name='Swift Reflexes']",
+      "attributes": {"Description": "Vous gagnez un bonus de +5 à votre VE lorsque vous esquivez une attaque de projectile.", "Snippet": "réagir vivement"}
+    },
+    {
+      "xpath": ".//skill[@Name='Acrobatics']/power[@Name='Spry']",
+      "attributes": {"Description": "Vous gagnez un bonus de +2 à votre VE.", "Snippet": "être alerte"}
+    },
+    {
+      "xpath": ".//skill[@Name='Acrobatics']/power[@Name='Jump']",
+      "attributes": {"Description": "Vous sautez sur une case libre située à une portée de 2. Vous ne pouvez pas franchir une case occupée par une créature, sauf si une capacité, comme le vol, améliore votre saut.", "Snippet": "sauter"}
+    },
+    {
+      "xpath": ".//skill[@Name='Acrobatics']/power[@Name='Tumble']",
+      "attributes": {"Description": "Vous gagnez un bonus de +1 à votre VE. De plus, le temps de recharge d’Esquive est réduit à 20.", "Snippet": "faire une roulade"}
+    },
+    {
+      "xpath": ".//skill[@Name='Axe']",
+      "attributes": {"Description": "Vous maîtrisez les haches.", "Snippet": "manier la hache"}
+    },
+    {
+      "xpath": ".//skill[@Name='Axe']/power[@Name='Axe Proficiency']",
+      "attributes": {"Description": "Vous gagnez +2 aux jets d’attaque avec les haches.", "Snippet": "manier la hache"}
+    },
+    {
+      "xpath": ".//skill[@Name='Axe']/power[@Name='Cleave']",
+      "attributes": {"Description": "Chaque fois que vous touchez un adversaire avec une hache, vous avez 75 % de chances de fendre son armure et de lui infliger une pénalité de -1 à la VA. Cette pénalité peut se cumuler un nombre de fois égal à la moitié de votre modificateur de Force, arrondie au supérieur, avec un cumul supplémentaire en cas de coup critique.", "Snippet": "fendre l’armure"}
+    },
+    {
+      "xpath": ".//skill[@Name='Axe']/power[@Name='Charging Strike']",
+      "attributes": {"Description": "Lorsque vous chargez avec une hache et touchez votre cible, si vous fendez son armure, elle subit une pénalité supplémentaire de -1 à la VA. Si vous possédez Démembrement, vos chances de démembrer lors d’une charge à la hache sont doublées. Lorsque vous chargez avec un gourdin et touchez votre cible, vous l’hébêtez automatiquement.", "Snippet": "charger et frapper"}
+    },
+    {
+      "xpath": ".//skill[@Name='Axe']/power[@Name='Dismember']",
+      "attributes": {"Description": "Activée ; temps de recharge : 30. Vous attaquez avec une hache. Si vous touchez et pénétrez l’armure, vous démembrez au hasard l’un des membres de la cible et elle commence à saigner (1 à 2 dégâts par tour ; jet d’Endurance, difficulté 35). De plus, vos attaques à la hache qui pénètrent ont 3 % de chances de démembrer avec une hache à une main et 6 % avec une hache à deux mains.", "Snippet": "démembrer"}
+    },
+    {
+      "xpath": ".//skill[@Name='Axe']/power[@Name='Hook and Drag']",
+      "attributes": {"Description": "Activée ; temps de recharge : 50. Vous accrochez un membre de votre adversaire avec le talon de votre hache. En cas de réussite, vous le traînez avec vous lors de vos déplacements et effectuez une attaque gratuite avec votre hache. L’adversaire peut résister au déplacement (jet de Force, difficulté 20 + votre modificateur de Force) et tenter de se libérer au début de son tour avec le même jet. L’effet dure 9 tours ou jusqu’à ce que vous démembriez l’adversaire.", "Snippet": "accrocher et traîner"}
+    },
+    {
+      "xpath": ".//skill[@Name='Axe']/power[@Name='Decapitate']",
+      "attributes": {"Description": "Les têtes sont ajoutées à la liste des membres que vous pouvez démembrer. Trancher l’unique tête d’une créature la tue instantanément. Si elle possède plusieurs têtes, elle commence à saigner abondamment (2 à 3 dégâts par tour ; jet d’Endurance, difficulté 35).", "Snippet": "décapiter"}
+    },
+    {
+      "xpath": ".//skill[@Name='Axe']/power[@Name='Berserk!']",
+      "attributes": {"Description": "Activée ; temps de recharge : 100. Vous entrez dans une frénésie sanglante : pendant 5 tours, vos attaques à la hache ont 100 % de chances de démembrer. Pour utiliser Berserk !, Démembrement ne doit pas être en cours de recharge ; utiliser Berserk ! déclenche le temps de recharge de Démembrement.", "Snippet": "entrer en frénésie"}
+    },
+    {
+      "xpath": ".//skill[@Name='Bow and Rifle']",
+      "attributes": {"Description": "Vous maîtrisez les arcs et les fusils.", "Snippet": "manier l’arc et le fusil"}
+    },
+    {
+      "xpath": ".//skill[@Name='Bow and Rifle']/power[@Name='Steady Hands']",
+      "attributes": {"Description": "Pour déterminer votre précision avec les arcs et les fusils, votre Agilité est considérée comme supérieure de 4 points.", "Snippet": "avoir les mains sûres"}
+    },
+    {
+      "xpath": ".//skill[@Name='Bow and Rifle']/power[@Name='Draw a Bead']",
+      "attributes": {"Description": "Vous consacrez un tour à mettre une cible en joue et à la marquer. Lorsque vous tirez sur une cible marquée avec un arc ou un fusil, votre Agilité est considérée comme supérieure de 2 points pour déterminer votre précision. Vous ne pouvez marquer qu’une cible à la fois. Une cible cesse d’être marquée si vous la perdez de vue.", "Snippet": "mettre en joue"}
+    },
+    {
+      "xpath": ".//skill[@Name='Bow and Rifle']/power[@Name='Suppressive Fire']",
+      "attributes": {"Description": "Vous tirez sur une cible marquée. Si votre tir pénètre son armure, elle est neutralisée et ne peut plus se déplacer pendant 3 à 5 tours. Elle cesse ensuite d’être marquée.", "Snippet": "effectuer un tir de suppression"}
+    },
+    {
+      "xpath": ".//skill[@Name='Bow and Rifle']/power[@Name='Flattening Fire']",
+      "attributes": {"Description": "Tant que votre cible est entourée d’au moins 6 obstacles solides, Tir de suppression devient Tir neutralisant. Tir neutralisant renverse et désarme également la cible.", "Snippet": "effectuer un tir neutralisant"}
+    },
+    {
+      "xpath": ".//skill[@Name='Bow and Rifle']/power[@Name='Wounding Fire']",
+      "attributes": {"Description": "Vous tirez sur une cible marquée. Pour chaque pénétration de chaque tir qui la touche, elle subit un saignement de 1 dégât par tour (jet : 20 + dégâts maximaux de l’arme). Elle cesse ensuite d’être marquée.", "Snippet": "effectuer un tir blessant"}
+    },
+    {
+      "xpath": ".//skill[@Name='Bow and Rifle']/power[@Name='Disorienting Fire']",
+      "attributes": {"Description": "Tant que votre cible ne peut voir ni entendre aucun allié de sa faction, Tir blessant devient Tir désorientant. Tir désorientant réduit également de 4 la VE et l’AM de la cible.", "Snippet": "effectuer un tir désorientant"}
+    },
+    {
+      "xpath": ".//skill[@Name='Bow and Rifle']/power[@Name='Sure Fire']",
+      "attributes": {"Description": "Vous tirez sur une cible marquée sans pénalité de précision ; la précision de votre arme s’applique toujours. La cible cesse ensuite d’être marquée.", "Snippet": "effectuer un tir assuré"}
+    },
+    {
+      "xpath": ".//skill[@Name='Bow and Rifle']/power[@Name='Beacon Fire']",
+      "attributes": {"Description": "Tant que votre cible est en feu, lumineuse ou phosphorescente, Tir assuré devient Tir de balisage. Les tirs de balisage sont également considérés comme des coups critiques.", "Snippet": "effectuer un tir de balisage"}
+    },
+    {
+      "xpath": ".//skill[@Name='Bow and Rifle']/power[@Name='Ultra Fire']",
+      "attributes": {"Description": "Temps de recharge : 100. Vous tirez sur une cible marquée. Votre tir combine les effets de toutes vos autres compétences de tir.", "Snippet": "effectuer un tir ultime"}
+    },
+    {
+      "xpath": ".//skill[@Name='Cudgel']",
+      "attributes": {"Description": "Vous maîtrisez les armes contondantes.", "Snippet": "manier le gourdin"}
+    },
+    {
+      "xpath": ".//skill[@Name='Cudgel']/power[@Name='Cudgel Proficiency']",
+      "attributes": {"Description": "Vous gagnez +2 aux jets d’attaque avec les gourdins.", "Snippet": "manier le gourdin"}
+    },
+    {
+      "xpath": ".//skill[@Name='Cudgel']/power[@Name='Bludgeon']",
+      "attributes": {"Description": "Chaque fois que vous touchez avec un gourdin, vous avez 50 % de chances d’hébéter votre adversaire (-4 INT, -4 AGI, -10 VD) pendant 3 à 4 tours. Si vous hébétez un adversaire déjà hébété, il est étourdi pendant 1 tour à la place : il ne peut effectuer aucune action et sa VE tombe à 0.", "Snippet": "matraquer"}
+    },
+    {
+      "xpath": ".//skill[@Name='Cudgel']/power[@Name='Charging Strike']",
+      "attributes": {"Description": "Lorsque vous chargez avec un gourdin et touchez votre cible, vous l’hébêtez automatiquement. Lorsque vous chargez avec une hache et touchez votre cible, si vous fendez son armure, elle subit une pénalité supplémentaire de -1 à la VA. Si vous possédez Démembrement, vos chances de démembrer lors d’une charge à la hache sont doublées.", "Snippet": "charger et frapper"}
+    },
+    {
+      "xpath": ".//skill[@Name='Cudgel']/power[@Name='Conk']",
+      "attributes": {"Description": "Activée ; temps de recharge : 10. Vous attaquez un adversaire adjacent avec un gourdin. Si vous le touchez, vous l’hébêtez automatiquement pendant 3 à 4 tours. Hébéter un adversaire déjà hébété l’étourdit. Assommer un adversaire étourdi le rend inconscient pendant 30 à 40 tours ; il se réveille hébété s’il subit des dégâts.", "Snippet": "assommer"}
+    },
+    {
+      "xpath": ".//skill[@Name='Cudgel']/power[@Name='Backswing']",
+      "attributes": {"Description": "Chaque fois que vous attaquez avec un gourdin dans votre main principale, vous avez 25 % de chances d’effectuer une attaque gratuite supplémentaire avec la même main.", "Snippet": "porter un revers"}
+    },
+    {
+      "xpath": ".//skill[@Name='Cudgel']/power[@Name='Slam']",
+      "attributes": {"Description": "Activée ; temps de recharge : 50. Vous attaquez un adversaire adjacent avec un gourdin et gagnez +1 au jet de pénétration. Si vous le touchez, vous le projetez jusqu’à 3 cases en arrière, en repoussant les autres créatures et en traversant les murs dont la VA est inférieure à 5 fois votre modificateur de Force. La cible est étourdie pendant 1 tour, plus 1 tour par case parcourue. Elle subit les dégâts de l’arme pour chaque mur qu’elle traverse ou contre lequel elle est projetée. Les adversaires gigantesques ne sont pas repoussés, mais restent étourdis pendant 1 tour. Détruit un mur ou une porte si sa VA est inférieure à 5 fois votre modificateur de Force.", "Snippet": "percuter"}
+    },
+    {
+      "xpath": ".//skill[@Name='Cudgel']/power[@Name='Demolish']",
+      "attributes": {"Description": "Activée ; temps de recharge : 100. Pendant les 5 prochains tours, vos attaques au gourdin ont 100 % de chances d’hébéter et Percussion n’a aucun temps de recharge. Pour utiliser Démolir, Percussion ne doit pas être en cours de recharge ; utiliser Démolir déclenche le temps de recharge de Percussion.", "Snippet": "démolir"}
+    },
+    {
+      "xpath": ".//skill[@Name='Shield']",
+      "attributes": {"Description": "Vous maîtrisez les boucliers.", "Snippet": "manier le bouclier"}
+    },
+    {
+      "xpath": ".//skill[@Name='Shield']/power[@Name='Block']",
+      "attributes": {"Description": "Tant que vous maniez un bouclier, vous avez 50 % de chances de bloquer une attaque de corps à corps par tour. Lors d’un blocage, le bonus de VA du bouclier s’ajoute à votre VA contre cette attaque. Si vous équipez plusieurs boucliers, la limite d’un blocage par tour s’applique à chacun d’eux, mais vous ne pouvez tenter de bloquer une même attaque qu’une fois, avec le meilleur bouclier utilisable.", "Snippet": "parer"}
+    },
+    {
+      "xpath": ".//skill[@Name='Shield']/power[@Name='Shield Slam']",
+      "attributes": {"Description": "Activée ; temps de recharge : 40. Vous tentez de renverser un adversaire et de lui infliger (modificateur de Force)d2 + bonus de VA de votre bouclier en dégâts. Il peut résister avec un jet de Force, difficulté 20 + votre modificateur de Force. Lorsque vous chargez un adversaire avec un bouclier équipé, vous effectuez gratuitement une attaque de Coup de bouclier contre lui.", "Snippet": "frapper avec le bouclier"}
+    },
+    {
+      "xpath": ".//skill[@Name='Shield']/power[@Name='Deft Blocking']",
+      "attributes": {"Description": "Vos chances de bloquer avec un bouclier passent à 75 %.", "Snippet": "parer adroitement"}
+    },
+    {
+      "xpath": ".//skill[@Name='Shield']/power[@Name='Swift Blocking']",
+      "attributes": {"Description": "Chaque bouclier peut bloquer une attaque supplémentaire par tour.", "Snippet": "parer rapidement"}
+    },
+    {
+      "xpath": ".//skill[@Name='Shield']/power[@Name='Staggering Block']",
+      "attributes": {"Description": "Chaque fois que vous bloquez l’attaque d’un adversaire, vous avez (Force × 2) - 35 % de chances de l’étourdir pendant 1d2 tours.", "Snippet": "déstabiliser en parant"}
+    },
+    {
+      "xpath": ".//skill[@Name='Shield']/power[@Name='Shield Wall']",
+      "attributes": {"Description": "Pendant les 3 prochains tours, vous bloquez automatiquement toutes les attaques de corps à corps. Cette capacité ne peut pas être utilisée avec une rondache.", "Snippet": "former un mur de boucliers"}
+    },
+    {
+      "xpath": ".//skill[@Name='Short Blade']",
+      "attributes": {"Description": "Vous maîtrisez les petits couteaux et les lames courtes à une main.", "Snippet": "manier une lame courte"}
+    },
+    {
+      "xpath": ".//skill[@Name='Short Blade']/power[@Name='Short Blade Expertise']",
+      "attributes": {"Description": "Vous gagnez +1 aux jets d’attaque avec les lames courtes. De plus, le coût en action des attaques effectuées avec une lame courte dans votre main principale est réduit de 25 %.", "Snippet": "manier une lame courte"}
+    },
+    {
+      "xpath": ".//skill[@Name='Short Blade']/power[@Name='Bloodletter']",
+      "attributes": {"Description": "Vos attaques à la lame courte qui pénètrent ont 75 % de chances de faire saigner l’adversaire (0 à 1 dégât par tour ; jet d’Endurance, difficulté 20 + votre modificateur d’Agilité). L’adversaire tente d’arrêter le saignement à chaque tour et la difficulté du jet diminue de 1 par tour. Cet effet peut se cumuler un nombre de fois égal à 1 + votre modificateur d’Agilité.", "Snippet": "provoquer une saignée"}
+    },
+    {
+      "xpath": ".//skill[@Name='Short Blade']/power[@Name='Jab']",
+      "attributes": {"Description": "Chaque fois que vous attaquez avec une lame courte dans une main secondaire, vous effectuez immédiatement une seconde attaque avec la même arme. Les attaques de Déluge de coups ne déclenchent pas cet effet.", "Snippet": "porter un estoc"}
+    },
+    {
+      "xpath": ".//skill[@Name='Short Blade']/power[@Name='Hobble']",
+      "attributes": {"Description": "Vous attaquez avec une lame courte dans votre main principale en visant un point faible de l’armure adverse. Si vous touchez, l’attaque pénètre exactement une fois et estropie la cible (-50 % VD pendant 16 à 20 tours).", "Snippet": "estropier"}
+    },
+    {
+      "xpath": ".//skill[@Name='Short Blade']/power[@Name='Pointed Circle']",
+      "attributes": {"Description": "Chaque fois que vous contournez un adversaire avec Esquive tout en tenant une lame courte dans votre main principale, vous effectuez une attaque gratuite. Si vous possédez Saignée, cette attaque a 100 % de chances de provoquer un saignement.", "Snippet": "former un cercle de pointes"}
+    },
+    {
+      "xpath": ".//skill[@Name='Short Blade']/power[@Name='Rejoinder']",
+      "attributes": {"Description": "Une fois par tour, lorsqu’un adversaire vous manque avec une attaque de corps à corps, vous avez 40 % de chances d’effectuer une attaque gratuite avec une lame courte que vous maniez.", "Snippet": "riposter"}
+    },
+    {
+      "xpath": ".//skill[@Name='Short Blade']/power[@Name='Shank']",
+      "attributes": {"Description": "Activée ; temps de recharge : 10 avec la main principale, ou 20 avec une main secondaire. Vous effectuez une attaque de corps à corps avec une lame courte dans votre main principale de préférence, ou dans une main secondaire. Si vous touchez, l’attaque gagne +2 aux jets de pénétration pour chaque effet négatif subi par l’adversaire.", "Snippet": "suriner"}
+    },
+    {
+      "xpath": ".//skill[@Name='Persuasion']",
+      "attributes": {"Description": "Vous savez convaincre les autres."}
+    },
+    {
+      "xpath": ".//skill[@Name='Physic']",
+      "attributes": {"Description": "Vous maîtrisez la médecine.", "Snippet": "pratiquer la médecine"}
+    },
+    {
+      "xpath": ".//skill[@Name='Nonlinearity']",
+      "attributes": {"Description": "Vous vous étendez au-delà de la causalité linéaire.", "Snippet": "dépasser la linéarité"}
+    },
+    {
+      "xpath": ".//skill[@Name='Customs and Folklore']/power[@Name='Tactful']",
+      "attributes": {"Description": "Chaque fois que vous commencez le rituel de l’eau avec une nouvelle créature, vous gagnez 25 points de réputation supplémentaires. Si vous achetez ce pouvoir après avoir déjà accompli le rituel avec une créature, vous recevrez ces 25 points la prochaine fois.", "Snippet": "faire preuve de diplomatie"}
+    }
+  ],
+  "Statistics": [
+    {
+      "xpath": ".//statistic[@Name='Strength']",
+      "children": {
+        "displayName": "force", "displayNameSingular": "force", "displayTitle": "Force", "displayTitleSingular": "Force", "shortName": "FOR", "shortTitle": "For", "narrationName": "force",
+        "helpText": "Votre {{W|Force}} détermine les dégâts que vous infligez au corps à corps (en améliorant votre pénétration d’armure), votre capacité à résister aux déplacements forcés et votre capacité de charge."
+      }
+    },
+    {
+      "xpath": ".//statistic[@Name='Agility']",
+      "children": {
+        "displayName": "agilité", "displayNameSingular": "agilité", "displayTitle": "Agilité", "displayTitleSingular": "Agilité", "shortName": "AGI", "shortTitle": "Agi", "narrationName": "agilité",
+        "helpText": "Votre {{W|Agilité}} détermine votre précision avec les armes de corps à corps et à distance, ainsi que vos chances d’esquiver les attaques."
+      }
+    },
+    {
+      "xpath": ".//statistic[@Name='Toughness']",
+      "children": {
+        "displayName": "endurance", "displayNameSingular": "endurance", "displayTitle": "Endurance", "displayTitleSingular": "Endurance", "shortName": "END", "shortTitle": "End", "narrationName": "endurance",
+        "helpText": "Votre {{W|Endurance}} détermine votre nombre de points de vie, leur vitesse de régénération et votre capacité à résister au poison et aux maladies."
+      }
+    },
+    {
+      "xpath": ".//statistic[@Name='Intelligence']",
+      "children": {
+        "displayName": "intelligence", "displayNameSingular": "intelligence", "displayTitle": "Intelligence", "displayTitleSingular": "Intelligence", "shortName": "INT", "shortTitle": "Int", "narrationName": "intelligence",
+        "helpText": "Votre {{W|Intelligence}} détermine votre nombre de points de compétence et votre capacité à examiner les artefacts."
+      }
+    },
+    {
+      "xpath": ".//statistic[@Name='Willpower']",
+      "children": {
+        "displayName": "volonté", "displayNameSingular": "volonté", "displayTitle": "Volonté", "displayTitleSingular": "Volonté", "shortName": "VOL", "shortTitle": "Vol", "narrationName": "volonté",
+        "helpText": "Votre {{W|Volonté}} modifie le temps de recharge de vos capacités activées, détermine votre capacité à résister aux attaques mentales et modifie la vitesse de régénération de vos points de vie."
+      }
+    },
+    {
+      "xpath": ".//statistic[@Name='Ego']",
+      "children": {
+        "displayName": "ego", "displayNameSingular": "ego", "displayTitle": "Ego", "displayTitleSingular": "Ego", "shortName": "EGO", "shortTitle": "Ego", "narrationName": "ego",
+        "helpText": "Votre {{W|Ego}} détermine la puissance de vos mutations mentales, votre capacité à marchander avec les commerçants et votre capacité à dominer la volonté des autres êtres vivants."
+      }
+    },
+    {
+      "xpath": ".//statistic[@Name='AV']",
+      "children": {
+        "displayName": "VA", "displayNameSingular": "VA", "displayTitle": "VA", "displayTitleSingular": "VA", "shortName": "VA", "shortTitle": "VA", "narrationName": "VA",
+        "helpText": "Votre {{W|Valeur d’armure (VA)}} mesure votre protection contre les attaques physiques qui vous touchent. Plus elle est élevée, moins une attaque adverse pénétrera votre armure et vous infligera de dégâts."
+      }
+    },
+    {
+      "xpath": ".//statistic[@Name='DV']",
+      "children": {
+        "displayName": "VE", "displayNameSingular": "VE", "displayTitle": "VE", "displayTitleSingular": "VE", "shortName": "VE", "shortTitle": "VE", "narrationName": "VE",
+        "helpText": "Votre {{W|Valeur d’esquive (VE)}} mesure la probabilité que les attaques physiques vous touchent. Plus elle est élevée, moins une attaque adverse risque de vous atteindre. Votre VE est modifiée par votre modificateur d’Agilité."
+      }
+    },
+    {
+      "xpath": ".//statistic[@Name='MA']",
+      "children": {
+        "displayName": "AM", "displayNameSingular": "AM", "displayTitle": "AM", "displayTitleSingular": "AM", "shortName": "AM", "shortTitle": "AM", "narrationName": "AM",
+        "helpText": "Votre {{W|Armure mentale (AM)}} mesure votre protection contre les attaques mentales. Plus elle est élevée, moins une attaque mentale adverse risque de pénétrer vos défenses et de vous blesser. Votre AM est modifiée par votre modificateur de Volonté."
+      }
+    },
+    {
+      "xpath": ".//statistic[@Name='Speed']",
+      "children": {
+        "displayName": "rapidité", "displayNameSingular": "rapidité", "displayTitle": "Rapidité", "displayTitleSingular": "Rapidité", "shortName": "RAP", "shortTitle": "RAP", "narrationName": "rapidité",
+        "helpText": "Votre {{W|Rapidité}} mesure la vitesse à laquelle vous effectuez chacune de vos actions."
+      }
+    },
+    {
+      "xpath": ".//statistic[@Name='MoveSpeed']",
+      "children": {
+        "displayName": "vitesse de déplacement", "displayNameSingular": "vitesse de déplacement", "displayTitle": "Vitesse de déplacement", "displayTitleSingular": "Vitesse de déplacement", "shortName": "VD", "shortTitle": "VD", "narrationName": "vitesse de déplacement",
+        "helpText": "Votre {{W|Vitesse de déplacement}} mesure la vitesse à laquelle vous marchez ou volez."
+      }
+    },
+    {
+      "xpath": ".//statistic[@Name='Temperature']",
+      "children": {
+        "displayName": "température", "displayNameSingular": "température", "displayTitle": "Température", "displayTitleSingular": "Température", "shortName": "T", "shortTitle": "T", "narrationName": "température",
+        "helpText": "Votre {{W|Température}} indique à quel point vous avez chaud ou froid. Un froid excessif peut réduire votre Rapidité et vous empêcher d’effectuer des actions physiques. Une chaleur excessive peut vous enflammer et vous infliger des dégâts à chaque tour."
+      }
+    },
+    {
+      "xpath": ".//statistic[@Name='AcidResistance']",
+      "children": {
+        "displayName": "résistance à l’acide", "displayNameSingular": "résistance à l’acide", "displayTitle": "Résistance à l’acide", "displayTitleSingular": "Résistance à l’acide", "shortName": "RAc", "shortTitle": "RAc", "narrationName": "résistance à l’acide",
+        "helpText": "Votre {{W|Résistance à l’acide}} détermine la quantité de dégâts d’acide que vous absorbez. À 100, vous êtes immunisé·e aux dégâts d’acide."
+      }
+    },
+    {
+      "xpath": ".//statistic[@Name='ColdResistance']",
+      "children": {
+        "displayName": "résistance au froid", "displayNameSingular": "résistance au froid", "displayTitle": "Résistance au froid", "displayTitleSingular": "Résistance au froid", "shortName": "RFr", "shortTitle": "RFr", "narrationName": "résistance au froid",
+        "helpText": "Votre {{W|Résistance au froid}} détermine la quantité de dégâts de froid que vous absorbez et votre isolation contre les effets qui réduisent votre température. À 100, vous êtes immunisé·e aux dégâts de froid et votre température ne peut plus diminuer."
+      }
+    },
+    {
+      "xpath": ".//statistic[@Name='ElectricResistance']",
+      "children": {
+        "displayName": "résistance électrique", "displayNameSingular": "résistance électrique", "displayTitle": "Résistance électrique", "displayTitleSingular": "Résistance électrique", "shortName": "RÉl", "shortTitle": "RÉl", "narrationName": "résistance électrique",
+        "helpText": "Votre {{W|Résistance électrique}} détermine la quantité de dégâts électriques que vous absorbez et votre résistance au courant électrique. À 100, vous êtes immunisé·e aux dégâts électriques et ne conduisez pas l’électricité."
+      }
+    },
+    {
+      "xpath": ".//statistic[@Name='HeatResistance']",
+      "children": {
+        "displayName": "résistance à la chaleur", "displayNameSingular": "résistance à la chaleur", "displayTitle": "Résistance à la chaleur", "displayTitleSingular": "Résistance à la chaleur", "shortName": "RCh", "shortTitle": "RCh", "narrationName": "résistance à la chaleur",
+        "helpText": "Votre {{W|Résistance à la chaleur}} détermine la quantité de dégâts de chaleur que vous absorbez et votre isolation contre les effets qui augmentent votre température. À 100, vous êtes immunisé·e aux dégâts de chaleur et votre température ne peut plus augmenter."
+      }
+    },
+    {
+      "xpath": ".//statistic[@Name='Hitpoints']",
+      "children": {
+        "displayName": "points de vie", "displayNameSingular": "point de vie", "displayTitle": "Points de vie", "displayTitleSingular": "Point de vie", "shortName": "PV", "shortTitle": "PV", "narrationName": "vie"
+      }
+    },
+    {
+      "xpath": ".//statistic[@Name='AP']",
+      "children": {
+        "displayName": "points d’attribut", "displayNameSingular": "point d’attribut", "displayTitle": "Points d’attribut", "displayTitleSingular": "Point d’attribut", "shortName": "PA", "shortTitle": "PA", "narrationName": "points d’attribut"
+      }
+    },
+    {
+      "xpath": ".//statistic[@Name='MP']",
+      "children": {
+        "displayName": "points de mutation", "displayNameSingular": "point de mutation", "displayTitle": "Points de mutation", "displayTitleSingular": "Point de mutation", "shortName": "PM", "shortTitle": "PM", "narrationName": "points de mutation"
+      }
+    },
+    {
+      "xpath": ".//statistic[@Name='SP']",
+      "children": {
+        "displayName": "points de compétence", "displayNameSingular": "point de compétence", "displayTitle": "Points de compétence", "displayTitleSingular": "Point de compétence", "shortName": "PC", "shortTitle": "PC", "narrationName": "points de compétence"
+      }
+    },
+    {
+      "xpath": ".//statistic[@Name='XP']",
+      "children": {
+        "displayName": "points d’expérience", "displayNameSingular": "point d’expérience", "displayTitle": "Points d’expérience", "displayTitleSingular": "Point d’expérience", "shortName": "XP", "shortTitle": "XP", "narrationName": "points d’expérience"
+      }
+    },
+    {
+      "xpath": ".//statistic[@Name='XPValue']",
+      "children": {
+        "displayName": "valeur d’expérience", "displayNameSingular": "valeur d’expérience", "displayTitle": "Valeur d’expérience", "displayTitleSingular": "Valeur d’expérience", "shortName": "VX", "shortTitle": "VX", "narrationName": "valeur d’expérience"
+      }
+    },
+    {
+      "xpath": ".//statistic[@Name='Level']",
+      "children": {
+        "displayName": "niveau", "displayNameSingular": "niveau", "displayTitle": "Niveau", "displayTitleSingular": "Niveau", "shortName": "NIV", "shortTitle": "Niv", "narrationName": "niveau"
+      }
+    },
+    {
+      "xpath": ".//statistic[@Name='Energy']",
+      "children": {
+        "displayName": "énergie", "displayNameSingular": "énergie", "displayTitle": "Énergie", "displayTitleSingular": "Énergie", "shortName": "ÉN", "shortTitle": "Én", "narrationName": "énergie"
+      }
+    }
+  ],
+  "Furniture": [
+    {
+      "xpath": ".//object[@Name='Bed']/part[@Name='Description']",
+      "attributes": {"Short": "Des étoffes bourrées de paille de vigne d’eau sont posées sur des lattes de bois, à la manière des peuples des collines."}
+    },
+    {
+      "xpath": ".//object[@Name='Sofa']/part[@Name='Description']",
+      "attributes": {"Short": "De riches touffes vertes sont tissées en un treillis dense et moelleux, bourrées de paille de vigne d’eau et de plumes de corbeau-lueur, puis fixées à un cadre de bois incliné."}
+    }
+  ],
+  "HiddenObjects": [
+    {
+      "xpath": ".//object[@Name='Prism Girshling']/part[@Name='Render']",
+      "attributes": {"DisplayName": "girshlin prismatique"}
+    },
+    {
+      "xpath": ".//object[@Name='TerrainTelescope']/part[@Name='Description']",
+      "attributes": {"Short": "La corne et son vaste nid d’abeilles de miroirs recueillent la lumière humide venue des confins de cette dimension et des dimensions voisines. Grâce à elle, les Dévoreurs observaient les premiers instants de la naissance de l’univers, puis les éons qui les précédèrent."}
+    },
+    {
+      "xpath": ".//object[@Name='Chiliad Creature Wardens']/part[@Name='Render']",
+      "attributes": {"DisplayName": "gardien =creatureRegionAdjective="}
+    },
+    {
+      "xpath": ".//object[@Name='Chiliad Creature Goatfolk']/part[@Name='Render']",
+      "attributes": {"DisplayName": "barbicorne =creatureRegionNoun="}
+    }
+  ],
+  "InventoryActions": [
+    {
+      "xpath": ".//inventoryAction[@Name='ActivateTeleporterPairCooldown']/display",
+      "text_lines": ["activer [recharge : {{C|=turns=}} tour(s)]"]
+    }
+  ],
+  "Items": [
+    {
+      "xpath": ".//object[@Name='Woven Tunic']/part[@Name='Description']",
+      "attributes": {"Short": "Une tunique grossière en lin est cintrée par une corde en chanvre de vigne d’eau."}
+    },
+    {
+      "xpath": ".//object[@Name='Grassy Yurtmat']/part[@Name='Description']",
+      "attributes": {"Short": "Un tapis crocheté de feuilles et de mousse, semblable à ceux qui couvrent les yourtes enfumées des Barbicornes, a été cousu sur un col de cuir. Son porteur prend ainsi l’allure d’un buisson rampant."}
+    },
+    {
+      "xpath": ".//object[@Name='CrysteelHandBones']/part[@Name='Render']",
+      "attributes": {"DisplayName": "{{Y|os de main en cristacier}}"}
+    }
+  ],
+  "Naming": [
+    {
+      "xpath": ".//namestyle[@Name='Goatfolk Hero Title']/templates/template",
+      "attributes": {"Name": "le chaman barbicorne du clan =clan="}
+    }
+  ],
+  "Quests": [
+    {
+      "xpath": ".//step[@ID='Find Mamon Souldrinker']/text",
+      "text_lines": ["Rendez-vous au village barbicorne et trouvez Mamon Souldrinker."]
+    }
+  ],
+  "Strings.Conversations": [
+    {
+      "xpath": ".//string[@Context='Conversation Irudad.Girshling.Text']",
+      "text_lines": ["Créature de peste, =player.formalAddressTerm=. Mmm. Celle-ci...", "", "{{emote|*L’ancien Irudad marque une pause.*}}", "", "Celle-ci, couverte de mucus et expulsée par la pompe de cale d’Agolgot endormi, dans la grotte sous les Cloaca...", "", "Mmm, mais ici ? Un girshlin si loin à l’ouest ? Il doit y en avoir des centaines pour qu’un seul parvienne jusqu’ici... Mmm, le Gyre s’élargit-il de nouveau ?"]
+    },
+    {
+      "xpath": ".//string[@Context='Conversation Nuntu.Welcome.JoppaChoice.Text']",
+      "text_lines": ["Avez-vous entendu parler de girshlins à la surface de Qud ? Les cultivateurs de vigne d’eau de Joppa le confirment."]
+    },
+    {
+      "xpath": ".//string[@Context='Conversation Nuntu.Work.Text']",
+      "text_lines": ["Une main d’eau, vraiment ? Parlez à mon ami, le Gardien Indrix. Vous le trouverez en patrouille dans le village."]
+    },
+    {
+      "xpath": ".//string[@Context='Conversation Indrix.Raising3b.Text']",
+      "text_lines": ["En effet. Premièrement, Mamon aura probablement soumis plusieurs barbicornes à son emprise, et ils le protégeront à tout prix.", "", "Deuxièmement, veillez à rester hors de portée de Mamon, car son pouvoir est le plus puissant lorsqu’il peut poser les mains sur vous.", "", "Enfin, une fois le prisme récupéré, ne le brandissez sous aucun prétexte. Inutile de vous décrire les conséquences si vous revenez devant moi en portant ce charme.", "", "C’est tout. Acceptez-vous ?"]
+    },
+    {
+      "xpath": ".//string[@Context='Conversation Keh.Neel before me.Text']",
+      "text_lines": ["La Gardienne Neelahind s’acquitte admirablement de ses devoirs. Elle ne s’impose guère, mais elle n’en a pas besoin.", "", "Je suis surpris qu’elle accepte cette enquête menée par quelqu’un de l’extérieur, mais elle a toujours eu un faible pour l’exilée."]
+    },
+    {
+      "xpath": ".//string[@Context='Conversation Goek.Towering.Text']",
+      "text_lines": ["Rrk est une Svardym, comme la petite qui sort de l’œuf, mais des siècles ont défilé et elle est devenue si longue et verruqueuse ! Rrk aussi fut une petite autrefois ; elle en pleure rien que d’y penser !"]
+    },
+    {
+      "xpath": ".//string[@Context='Conversation Une.Snub.Text']",
+      "text_lines": ["{{emote|*Le Gardien Une penche la tête et pince les lèvres.*}}", "", "Très bien. Avez-vous besoin de quoi que ce soit, ô Sans-Nom ?"]
+    },
+    {
+      "xpath": ".//string[@Context='Conversation Thah.SlynthDecision']",
+      "text_lines": ["Après discussion et délibération, nous sommes parvenus à un consensus : Joppa sera la nouvelle demeure des slynth. L’idée d’une vie durable, paisible et, hum, porteuse de sens séduit nombre d’entre nous. Et quel meilleur endroit que le marais de vigne d’eau d’Abram ?", "", "Notre groupe d’émigrants partira demain matin pour les marais salants."]
+    }
+  ],
+  "Strings": [
+    {
+      "xpath": ".//string[@Context='FactionInterest'][@ID='the locations of snapjaw forts']",
+      "text_lines": ["les emplacements des forts de claquemâchoires"]
+    },
+    {
+      "xpath": ".//string[@Context='CookingDomainAttributes_UnitPermanentAllStats_25Percent Journal muralText']",
+      "text_lines": ["=name= le Dévoreur goûta au nectar royal et se métamorphosa en divinité."]
+    },
+    {
+      "xpath": ".//string[@Context='CookingDomainAttributes_UnitPermanentAllStats_25Percent Journal gospelText']",
+      "text_lines": ["En traversant =terrain.t=, =name= s’arrêta dans une taverne près de =landmark.nearest=. Là, plutôt que de jouer aux dés, =subject.they= choisit sagement une portion nourrissante de nectar des Dévoreurs."]
+    },
+    {
+      "xpath": ".//string[@Context='Campfire CookFromIngredients Inspired Recipe MuralText']",
+      "text_lines": ["Dans un élan d’inspiration divine, le Chef au carbure =player.name= inventa le délicieux plat nommé {{|=recipe.name=}}."]
+    },
+    {
+      "xpath": ".//string[@Context='KithAndKinGameState MotiveEvidence Keh RumorClueConvo 1']",
+      "text_lines": ["Par les Dévoreurs, quelle prospérité ! Jamais je n’ai vu le village regorger d’autant d’eau douce."]
+    },
+    {
+      "xpath": ".//string[@ID='current set [{{=widgetColor=|=currentLoadoutName=}}] | [{{hotkey|~CmdDelete}}] manage sets']",
+      "text_lines": ["ensemble actuel [{{=widgetColor=|=currentLoadoutName=}}] | [{{hotkey|~CmdDelete}}] gérer les ensembles"]
+    },
+    {
+      "xpath": ".//string[@Context='EquipmentLoadoutManager no equipment set default name']",
+      "text_lines": ["Aucun ensemble d’équipement"]
+    },
+    {
+      "xpath": ".//string[@Context='EquipmentLoadoutSystem choice to switch to using no loadout at all']",
+      "text_lines": ["Aucun ensemble d’équipement"]
+    },
+    {
+      "xpath": ".//string[@Context='Description LongDescription Physical Features']",
+      "text_lines": ["Caractéristiques physiques : =features.commaList="]
+    },
+    {
+      "xpath": ".//string[@Context='Calendar TimeOfDay'][@ID='Beetle Moon Zenith']",
+      "text_lines": ["Zénith de la lune des scarabées"]
+    },
+    {
+      "xpath": ".//string[@Context='Calendar TimeOfDay'][@ID='Waning Beetle Moon']",
+      "text_lines": ["Lune des scarabées décroissante"]
+    },
+    {
+      "xpath": ".//string[@Context='Calendar TimeOfDay'][@ID='The Shallows']",
+      "text_lines": ["Les Hauts-fonds"]
+    },
+    {
+      "xpath": ".//string[@Context='Calendar TimeOfDay'][@ID='Harvest Dawn']",
+      "text_lines": ["Aube des moissons"]
+    },
+    {
+      "xpath": ".//string[@Context='Calendar TimeOfDay'][@ID='Waxing Salt Sun']",
+      "text_lines": ["Soleil de sel croissant"]
+    },
+    {
+      "xpath": ".//string[@Context='Calendar TimeOfDay'][@ID='High Salt Sun']",
+      "text_lines": ["Soleil de sel au zénith"]
+    },
+    {
+      "xpath": ".//string[@Context='Calendar TimeOfDay'][@ID='Waning Salt Sun']",
+      "text_lines": ["Soleil de sel déclinant"]
+    },
+    {
+      "xpath": ".//string[@Context='Calendar TimeOfDay'][@ID='Hindsun']",
+      "text_lines": ["Soleil du couchant"]
+    },
+    {
+      "xpath": ".//string[@Context='Calendar TimeOfDay'][@ID='Jeweled Dusk']",
+      "text_lines": ["Crépuscule serti"]
+    },
+    {
+      "xpath": ".//string[@Context='Calendar TimeOfDay'][@ID='Waxing Beetle Moon']",
+      "text_lines": ["Lune des scarabées croissante"]
+    },
+    {
+      "xpath": ".//string[@Context='Calendar TimeOfDay default'][@ID='Zero Hour']",
+      "text_lines": ["Heure zéro"]
+    }
+  ],
+  "Walls": [
+    {
+      "xpath": ".//object[@Name='ColumbariumWall']/part[@Name='Description']",
+      "attributes": {"Short": "Des mondes entiers sont sculptés en bas-relief, simulacres des vies bigarrées de Dévoreurs rêvant de cendres. Des feuilles de palmier soulèvent des pyramides vers le ciel zébré d’étoiles, tandis que l’eau de la vie déborde d’un oinochoé."}
+    }
+  ],
+  "WorldTerrain": [
+    {
+      "xpath": ".//object[@Name='TerrainBaroqueRuins']/part[@Name='Description']",
+      "attributes": {"Short": "Une végétation exubérante couvre l’éclat rayonnant des plus riches ouvrages des Dévoreurs. Aux lisières déchirées de la jungle affleurent des balustrades de cristacier et des lancettes d’orchidées-étoiles."}
+    }
+  ],
+  "Factions": [
+    {
+      "xpath": ".//faction[@Name='Snapjaws']",
+      "attributes": {"DisplayName": "claquemâchoires"}
+    },
+    {
+      "xpath": ".//faction[@Name='Unshelled Reptiles']",
+      "attributes": {"DisplayName": "reptiles sans carapace"}
+    },
+    {
+      "xpath": ".//faction[@Name='Goatfolk']",
+      "attributes": {"DisplayName": "Barbicornes"}
+    },
+    {
+      "xpath": ".//faction[@Name='Mechanimists']",
+      "attributes": {"DisplayName": "Mécanimistes"}
+    }
+  ],
+  "Creatures": [
+    {
+      "xpath": ".//object[@Name='Snapjaw Brute']/part[@Name='Render']",
+      "attributes": {"DisplayName": "brute claquemâchoire"}
+    },
+    {
+      "xpath": ".//object[@Name='Snapjaw Feeder']/part[@Name='Render']",
+      "attributes": {"DisplayName": "nourrisseur claquemâchoire"}
+    },
+    {
+      "xpath": ".//object[@Name='Snapjaw Spearfiend']/part[@Name='Render']",
+      "attributes": {"DisplayName": "démon lancier claquemâchoire"}
+    },
+    {
+      "xpath": ".//object[@Name='Snapjaw Trapper']/part[@Name='Render']",
+      "attributes": {"DisplayName": "trappeur claquemâchoire"}
+    },
+    {
+      "xpath": ".//object[@Name='Snapjaw Howler']/part[@Name='Render']",
+      "attributes": {"DisplayName": "hurleur claquemâchoire"}
+    },
+    {
+      "xpath": ".//object[@Name='Goatfolk']/part[@Name='Render']",
+      "attributes": {"DisplayName": "barbicorne"}
+    },
+    {
+      "xpath": ".//object[@Name='Goatfolk Corpse']/part[@Name='Render']",
+      "attributes": {"DisplayName": "cadavre de barbicorne"}
+    },
+    {
+      "xpath": ".//object[@Name='Flayed Goatfolk Corpse']/part[@Name='Render']",
+      "attributes": {"DisplayName": "cadavre de barbicorne écorché"}
+    },
+    {
+      "xpath": ".//object[@Name='Charred Goatfolk Corpse']/part[@Name='Render']",
+      "attributes": {"DisplayName": "cadavre de barbicorne calciné"}
+    },
+    {
+      "xpath": ".//object[@Name='Goatfolk Bully']/part[@Name='Render']",
+      "attributes": {"DisplayName": "brute barbicorne"}
+    },
+    {
+      "xpath": ".//object[@Name='Goatfolk Hornblower']/part[@Name='Render']",
+      "attributes": {"DisplayName": "sonneur de cor barbicorne"}
+    },
+    {
+      "xpath": ".//object[@Name='Goatfolk Sower']/part[@Name='Render']",
+      "attributes": {"DisplayName": "semeur barbicorne"}
+    },
+    {
+      "xpath": ".//object[@Name='Goatfolk Yurtwarden']/part[@Name='Render']",
+      "attributes": {"DisplayName": "gardien de yourte barbicorne"}
+    },
+    {
+      "xpath": ".//object[@Name='Goatfolk Shaman']/part[@Name='Render']",
+      "attributes": {"DisplayName": "chaman barbicorne"}
+    },
+    {
+      "xpath": ".//object[@Name='Goatfolk Thrall']/part[@Name='Render']",
+      "attributes": {"DisplayName": "serviteur barbicorne"}
+    },
+    {
+      "xpath": ".//object[@Name='Goatfolk Qlippoth']/part[@Name='Render']",
+      "attributes": {"DisplayName": "barbicorne qlippoth"}
+    },
+    {
+      "xpath": ".//object[@Name='Goatfolk Golem']/part[@Name='Render']",
+      "attributes": {"DisplayName": "golem barbicorne"}
+    },
+    {
+      "xpath": ".//object[@Name='Mechanimist Choraler']/part[@Name='Render']",
+      "attributes": {"DisplayName": "{{K|choriste mécanimiste}}"}
+    },
+    {
+      "xpath": ".//object[@Name='Svardym Egg Sac']/part[@Name='Render']",
+      "attributes": {"DisplayName": "sac d’œufs svardym"}
+    },
+    {
+      "xpath": ".//object[@Name='Svardym Hatchling']/part[@Name='Render']",
+      "attributes": {"DisplayName": "jeune svardym"}
+    },
+    {
+      "xpath": ".//object[@Name='Svardym Jut']/part[@Name='Render']",
+      "attributes": {"DisplayName": "saillie svardym"}
+    },
+    {
+      "xpath": ".//object[@Name='Svardym Golem']/part[@Name='Render']",
+      "attributes": {"DisplayName": "golem svardym"}
+    },
+    {
+      "xpath": ".//object[@Name='PigFarmerConvert']/part[@Name='Render']",
+      "attributes": {"DisplayName": "éleveur de porcs converti au mécanimisme"}
+    },
+    {
+      "xpath": ".//object[@Name='Tungsten Carbide Hammer-Fist']/part[@Name='Render']",
+      "attributes": {"DisplayName": "poing-marteau en carbure de tungstène"}
+    },
+    {
+      "xpath": ".//object[@Name='Galgal']/part[@Name='Description']",
+      "attributes": {"Short": "Une troïka de roues monstrueuses et étincelantes orbite autour d’une sphère de nuages de xénon et d’éclairs de gallium. Les rayons sont en cristacier laminé, purgés de leurs imperfections émeraude, et les jantes, faites d’un épithélium laiteux, forment chacune un iris étiré selon la topologie d’un tore. Leur face intérieure est constellée de pupilles. =pronouns.Possessive= mouvement retrace la charpente des mondes."}
+    },
+    {
+      "xpath": ".//object[@Name=\"Eaters' Crest\"]/part[@Name='Render']",
+      "attributes": {"DisplayName": "{{Y|emblème des Dévoreurs}}"}
+    },
+    {
+      "xpath": ".//object[@Name='Ctesiphus']/part[@Name='Description']",
+      "attributes": {"Short": "Par une nuit zébrée d’étoiles, un ray cat traversa le terreau marécageux et s’aventura dans Joppa. Réveillés par les cris de joie d’une fillette, les cultivateurs de vigne d’eau se rassemblèrent pour célébrer cet heureux présage et louer la générosité de la Lune du Scarabée. Depuis, Ctesiphus passe ses journées blotti à l’ombre des huttes de tiges-de-saumure ou flânant sur les chemins de terre. Pourvu qu’on l’approche avec douceur, il accueille volontiers les caresses de ses amis comme celles des inconnus.\n\n{{m|phosphorescent}}"}
+    },
+    {
+      "xpath": ".//object[@Name='Neelahind']/part[@Name='Honorifics']",
+      "attributes": {"Primary": "Gardienne"}
+    },
+    {
+      "xpath": ".//object[@Name='Neelahind']/part[@Name='Description']",
+      "attributes": {"Short": "Toute en muscles souples et en vigilance farouche, Neelahind incarne sa charge de Gardienne de Bey Lah. Elle s’épanouit dans son armure, mais quiconque soutient son regard attentif discerne une vérité secrète : dans le corps robuste de la guerrière se cache une faundren effrayée et troublée."}
+    },
+    {
+      "xpath": ".//object[@Name='Warden Indrix']/part[@Name='Description']",
+      "attributes": {"Short": "Sous une crinière de poils drus, les lèvres du Gardien Indrix remuent sans produire aucun son, peut-être pour former une litanie au nom du dieu vengeur qu’il sert. Ce poil grossier descend d’une masse ininterrompue le long de son torse, humain mais plus large et plus tendu de muscles que celui de n’importe quel homme, et ne disparaît que derrière la ceinture de son kilt. Hormis le maire Nuntu et le Gardien lui-même, nul ne connaît les circonstances qui ont séparé Indrix des siens ; personne n’ose en parler, de peur de provoquer sa colère. L’une de ses grandes cornes recourbées a pourtant été tranchée net. Elle pend avec plusieurs autres à une ceinture basse sur ses hanches, faisant d’Indrix le seul guerrier à porter son propre appendice comme trophée."}
+    },
+    {
+      "xpath": ".//object[@Name='Warden Indrix']/part[@Name='Titles']",
+      "attributes": {"Primary": "Paria barbicorne"}
+    }
+  ],
+  "Mutations": [
+    {
+      "xpath": ".//category[@Name='Morphotypes']",
+      "attributes": {"DisplayName": "{{W|Morphotypes}}"}
+    },
+    {
+      "xpath": ".//category[@Name='Physical']",
+      "attributes": {"DisplayName": "{{G|Mutations physiques}}"}
+    },
+    {
+      "xpath": ".//category[@Name='Mental']",
+      "attributes": {"DisplayName": "{{G|Mutations mentales}}"}
+    },
+    {
+      "xpath": ".//category[@Name='MentalDefects']",
+      "attributes": {"DisplayName": "{{R|Défauts mentaux}}"}
+    },
+    {
+      "xpath": ".//mutation[@Name='Regeneration']/leveltext/switch/default/p",
+      "match_index": 0,
+      "text_lines": ["{{rules|Vous ne pouvez pas être décapité·e.}}"]
+    },
+    {
+      "xpath": ".//mutation[@Name='Spinnerets']/leveltext/switch/default/p",
+      "text_lines": ["{{rules|Solidité accrue des toiles}}"]
+    },
+    {
+      "xpath": ".//mutation[@Name='Cryokinesis']/leveltext/switch/case/p",
+      "match_index": 1,
+      "text_lines": ["{{rules|Intensité de refroidissement accrue}}"]
+    },
+    {
+      "xpath": ".//mutation[@Name='Cryokinesis']/leveltext/switch/default/p",
+      "text_lines": ["{{rules|Intensité de refroidissement réduite}}"]
+    },
+    {
+      "xpath": ".//mutation[@Name='Mass Mind']/leveltext/switch/default/p",
+      "text_lines": ["{{rules|Risque réduit qu’un autre esper vous vole vos pouvoirs}}"]
+    },
+    {
+      "xpath": ".//mutation[@Name='Stinger (Confusing Venom)']/leveltext/statline[@Name='Cooldown']",
+      "attributes": {"DisplayName": "Temps de recharge de Dard"}
+    },
+    {
+      "xpath": ".//mutation[@Name='Stinger (Paralyzing Venom)']/leveltext/statline[@Name='Cooldown']",
+      "attributes": {"DisplayName": "Temps de recharge de Dard"}
+    },
+    {
+      "xpath": ".//mutation[@Name='Stinger (Poisoning Venom)']/leveltext/statline[@Name='Cooldown']",
+      "attributes": {"DisplayName": "Temps de recharge de Dard"}
+    },
+    {
+      "xpath": ".//mutation[@Name='Mental Mirror']/leveltext/p",
+      "match_index": 0,
+      "text_lines": ["Lorsque vous subissez une attaque mentale alors que Miroir mental n’est pas en cours de recharge, vous gagnez +"]
+    },
+    {
+      "xpath": ".//mutation[@Name='Mental Mirror']/leveltext/p/stat[@Name='BonusMA']",
+      "tail_lines": [" points d’armure mentale (AM)."]
+    },
+    {
+      "xpath": ".//mutation[@Name='Mental Mirror']/leveltext/p",
+      "match_index": 1,
+      "text_lines": ["Si l’attaque ne parvient alors pas à pénétrer votre AM, elle est renvoyée à votre assaillant."]
+    },
+    {
+      "xpath": ".//mutation[@Name='Electrical Generation']/leveltext/p",
+      "match_index": 4,
+      "text_lines": ["Une IEM provoque une décharge involontaire (jet de Volonté de difficulté 18)."]
+    },
+    {
+      "xpath": ".//mutation[@Name='Triple-jointed']/leveltext/p/stat[@Name='Chance']",
+      "tail_lines": [" % de chances que Sprint et les compétences exigeant de l’Agilité ne passent pas en recharge après utilisation"]
+    }
+  ]
+}

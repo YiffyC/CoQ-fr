@@ -1,0 +1,250 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<embarkmodules Lang="fr" Encoding="utf-8">
+  <module Class="XRL.CharacterBuilds.Qud.QudGamemodeModule">
+    <window ID="Chargen/Modes">
+      <title>: choisir le mode de jeu:</title>
+      <name>Mode de jeu</name>
+    </window>
+    <modes>
+      <mode ID="Tutorial" Title="Tutoriel">
+        <description>
+          Apprenez les bases de Caves of Qud.
+              </description>
+      </mode>
+      <mode ID="Classic" Title="Classique">
+        <description>
+          Permadeath : perdez votre personnage quand vous mourrez.
+              </description>
+      </mode>
+      <mode ID="Roleplay" Title="Jeu de rôle">
+        <description>
+          Un point de contrôle dans les colonies.
+              </description>
+      </mode>
+      <mode ID="Wander" Title="Randonnée">
+        <description>
+          {{c|∙}} La plupart des créatures commencent à neutres pour vous.
+          {{c|∙}} Pas d'XP pour tuer.
+          {{c|∙}} Plus d'expérience pour les découvertes et pour le rituel de l'eau.
+          {{c|∙}} pour débuter.
+              </description>
+      </mode>
+      <mode ID="Daily" Title="Run quotidienne">
+        <description>
+          {{c|∙}} Une chance avec un personnage fixe et une graine de monde.
+          {{c|∙}} Actuellement en journée {{W|=now.dayOfYear=}} de {{W|=now.year=}}.
+              </description>
+      </mode>
+    </modes>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudChartypeModule">
+    <window ID="Chargen/CharType">
+      <name>Types de personnage</name>
+      <title>: choisir le type de personnage:</title>
+    </window>
+    <types>
+      <type ID="Pregen" Title="Préparations">
+        <description>
+          Choisissez parmi plusieurs personnages prédéfinis. Une fois que vous vous sentez à l'aise, vous pourrez les personnaliser.
+               </description>
+      </type>
+      <type ID="New" Title="Nouveau">
+        <description>
+          Créez un nouveau personnage.
+              </description>
+      </type>
+      <type ID="Random" Title="Le hasard">
+        <description>
+          Jouez un personnage aléatoire.
+              </description>
+      </type>
+      <type ID="Library" Title="Bibliothèque">
+        <description>
+          Choisissez un personnage de votre bibliothèque de construction.
+              </description>
+      </type>
+      <type ID="Last" Title="La dernière">
+        <description>
+          Rejouez le dernier personnage que vous avez joué.
+              </description>
+      </type>
+    </types>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudBuildLibraryModule">
+    <window ID="Chargen/BuildLibrary">
+      <name>Construire une bibliothèque</name>
+      <title>:construire une bibliothèque:</title>
+    </window>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudGenotypeModule">
+    <window ID="Chargen/ChooseGenotypes">
+      <name>Génotypes</name>
+      <title>: choisir le génotype:</title>
+    </window>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudPregenModule">
+    <window ID="Chargen/Pregens">
+      <name>Archétype</name>
+      <title>: choisir le pré-défini:</title>
+    </window>
+    <pregens>
+      <pregen ID="Praetorian Prime" Name="Première prétorienne">
+        <description>
+{{c|∙}} Combat basé sur les charges
+{{c|∙}} Commence avec la vision nocturne
+{{c|∙}} {{W|Le plus robuste}} pour débuter
+              </description>
+      </pregen>
+      <pregen ID="First Gardener" Name="Le premier jardinier">
+        <description>
+{{c|∙}} Combattant hybride mélée et à distance
+{{c|∙}} Commence avec Cuisiner et Rassembler
+{{c|∙}} {{W|Très robuste}} pour débuter
+              </description>
+      </pregen>
+      <pregen ID="First Child of the Hearth" Name="Le premier enfant de l'Âtre">
+        <description>
+{{c|∙}} Combattant de mélée et combattant lourd
+{{c|∙}} Commence avec Os de la main en carbure
+{{c|∙}} {{W|Très robuste}} pour débuter
+              </description>
+      </pregen>
+      <pregen ID="Marsh Taur" Name="Taur des Marais">
+        <description>
+{{c|∙}} Combattant à charge
+{{c|∙}} Peut geler les ennemis
+{{c|∙}} Très maniable
+{{c|∙}} {{W|Le plus robuste}} pour débuter
+              </description>
+      </pregen>
+      <pregen ID="Dream Tortoise" Name="Tortue Onirique">
+        <description>
+{{c|∙}} Combattant de méle
+{{c|∙}} Très bien armé.
+{{c|∙}} Émet du gaz soporifique pour affaiblir les ennemis
+{{c|∙}} {{W|Très robuste}} pour débuter
+              </description>
+      </pregen>
+      <pregen ID="Gunwing" Name="Pistociel">
+        <description>
+{{c|∙}} Combattant à distance
+{{c|∙}} Rapide et maniable
+{{c|∙}} Vole
+{{c|∙}} {{W|Très robuste}} pour débuter
+              </description>
+      </pregen>
+      <pregen ID="Star-Eye Esper" Name="Esper à l'oeil étoilé">
+        <description>
+{{c|∙}} Combattant à distance basé sur l'esprit
+{{c|∙}} Contrôle efficace de la foule et vision de la carte
+{{c|∙}} Difficulté {{W|moyenne}}
+              </description>
+      </pregen>
+      <pregen ID="Firefrond" Name="Brûlefeuille">
+        <description>
+{{c|∙}} Combattant hybride et lanceur mental
+{{c|∙}} Peut mettre le feu aux ennemis
+{{c|∙}} Fait pousser des plantes récoltables à proximité.
+{{c|∙}} Un vrai {{W|défi}}
+              </description>
+      </pregen>
+      <pregen ID="bzzzt" Name="bzzzt">
+        <description>
+{{c|∙}} Combattant hybride et attaquant électrique
+{{c|∙}} Pose des pièges
+{{c|∙}} Commence avec la Vision nocturne
+{{c|∙}} Un vrai {{W|défi}}
+              </description>
+      </pregen>
+    </pregens>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudSubtypeModule">
+    <window ID="Chargen/ChooseSubtypes">
+      <name>Les sous-types</name>
+      <title>: choisir le sous-type:</title>
+    </window>
+    <window ID="Chargen/ChooseSubtypesCategory">
+      <name>Sous-types avec catégorie</name>
+      <title>: choisir le sous-type:</title>
+    </window>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudMutationsModule">
+    <window ID="Chargen/Mutations">
+      <name>Mutations</name>
+      <title>: choisir des mutations:</title>
+    </window>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudAttributesModule">
+    <window ID="Chargen/PickAttributes">
+      <title>: choisir les attributs:</title>
+      <name>Les attributs</name>
+    </window>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudCyberneticsModule">
+    <window ID="Chargen/Cybernetic">
+      <name>La cybernétique</name>
+      <title>: choisir un implant cybernétique:</title>
+    </window>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudBuildSummaryModule">
+    <window ID="Chargen/BuildSummary">
+      <name>Résumé</name>
+      <title>: construire un résumé:</title>
+    </window>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudCustomizeCharacterModule">
+    <window ID="Chargen/Customize">
+      <name>Personnaliser</name>
+      <title>: personnaliser le personnage:</title>
+    </window>
+  </module>
+  <module Class="XRL.CharacterBuilds.Qud.QudChooseStartingLocationModule">
+    <window ID="Chargen/ChooseStartingLocation">
+      <name>Lieu de départ</name>
+      <title>: choisir le lieu de départ:</title>
+    </window>
+    <locations>
+      <location ID="Joppa" Name="{{Y|Joppa}}">
+        <description>
+          Recommandé aux nouveaux joueurs.
+              </description>
+      </location>
+      <location ID="SaltMarshVillage" Name="{{G|marécage salé}}&#10;village">
+        <description>
+          {{c|∙}} Un village aléatoire dans les marais salés.
+          {{c|∙}} Le village enseigne la récolte.
+          {{c|∙}} +50 réputation avec les insectes et les poissons.
+          {{c|∙}} Commencez par une paire de {{g|croc{{G|à la}}péchés}}.
+              </description>
+      </location>
+      <location ID="SaltDuneVillage" Name="{{Y|dunes salées}}&#10;village">
+        <description>
+          {{c|∙}} Un village aléatoire dans les dunes salées.
+          {{c|∙}} Le village enseigne la voie du jeûne.
+          {{c|∙}} +100 réputation avec les reptiles.
+          {{c|∙}} Commencez par un {{Y|Le Issach{{r|à la}}le}} Une bannière.
+              </description>
+      </location>
+      <location ID="DesertCanyonsVillage" Name="{{W|canyon du désert}}&#10;village">
+        <description>
+          {{c|∙}} Un village aléatoire dans les canyons du désert.
+          {{c|∙}} Le village enseigne le Voyage.
+          {{c|∙}} +50 réputation avec les chevaux, les tortues et les vignes.
+              </description>
+      </location>
+      <location ID="HillsVillage" Name="{{Y|colline}}&#10;village">
+        <description>
+          {{c|∙}} Un village aléatoire dans les collines.
+          {{c|∙}} Le village enseigne le carnage.
+          {{c|∙}} +100 réputation auprès des ermites.
+          {{c|∙}} Commencez avec {{r|couleur sanglante}} une amulette
+              </description>
+      </location>
+      <location ID="JoppaTutorial" Name="un caravanserai coulé,">
+        <description>
+          Vous arrivez à la périphérie de Qud.
+              </description>
+      </location>
+    </locations>
+  </module>
+</embarkmodules>

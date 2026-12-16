@@ -1,0 +1,43 @@
+name: Erreur de traduction
+description: Faute, contresens, tournure maladroite ou texte resté en anglais
+title: "[Traduction] "
+labels: ["traduction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci ! Plus le signalement est précis, plus la correction est rapide.
+        Vous pouvez aussi corriger vous-même directement : voir CONTRIBUTING.md.
+  - type: textarea
+    id: actuel
+    attributes:
+      label: Texte français actuel
+      description: Copiez le texte tel qu'il apparaît en jeu.
+    validations:
+      required: true
+  - type: textarea
+    id: anglais
+    attributes:
+      label: Texte anglais d'origine (si connu)
+    validations:
+      required: false
+  - type: textarea
+    id: proposition
+    attributes:
+      label: Votre proposition
+    validations:
+      required: true
+  - type: input
+    id: contexte
+    attributes:
+      label: Où l'avez-vous vu ?
+      description: "Ex. : dialogue avec Argyve, description d'un objet, livre, menu..."
+    validations:
+      required: true
+  - type: textarea
+    id: capture
+    attributes:
+      label: Capture d'écran (facultatif)
+      description: Glissez-déposez l'image ici.
+    validations:
+      required: false
