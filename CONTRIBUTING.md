@@ -5,11 +5,15 @@ choisissez celle qui vous convient.
 
 ## 1. Signaler un problème (aucune connaissance technique requise)
 
-Ouvrez une **Issue** (onglet *Issues* → *New issue*) et choisissez le formulaire :
+Ouvrez une **Issue** en choisissant le formulaire :
 
-- **Erreur de traduction** : faute, contresens, tournure maladroite, texte resté en anglais ;
-- **Bug du mod** : texte cassé, variable affichée telle quelle (`=subject.the=`),
-  plantage, affichage incorrect.
+- [**Erreur de traduction**](https://github.com/YiffyC/CoQ-fr/issues/new?template=erreur-traduction.yml) :
+  faute, contresens, tournure maladroite, texte resté en anglais ;
+- [**Bug du mod**](https://github.com/YiffyC/CoQ-fr/issues/new?template=bug.yml) :
+  texte cassé, variable affichée telle quelle (`=subject.the=`), plantage, affichage incorrect.
+
+Pensez à vérifier la [liste des signalements](https://github.com/YiffyC/CoQ-fr/issues)
+pour éviter les doublons.
 
 Le plus utile : le **texte anglais d’origine** si vous le connaissez, le texte
 français actuel, votre proposition et une capture d’écran.
