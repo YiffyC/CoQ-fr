@@ -10,6 +10,8 @@ pour la branche expérimentale `lang-experimental` du jeu.
 [![Signalements ouverts](https://img.shields.io/github/issues/YiffyC/CoQ-fr?label=signalements%20ouverts&color=1D76DB)](https://github.com/YiffyC/CoQ-fr/issues)
 [![Branche du jeu](https://img.shields.io/badge/branche-lang--experimental-orange)](#-installation)
 
+[![S'abonner sur le Steam Workshop](https://img.shields.io/badge/S%27abonner_sur_le_Steam_Workshop-171A21?style=for-the-badge&logo=steam&logoColor=white)](https://steamcommunity.com/sharedfiles/filedetails/?id=3773288151)
+
 </div>
 
 ---
@@ -61,13 +63,15 @@ procéduraux. **Chaque signalement compte !**
 > d'y basculer**. Une partie commencée dans une autre langue peut rester partiellement traduite.
 
 1. Dans Steam, clic droit sur Caves of Qud → **Propriétés** → **Bêtas** → choisir **`lang-experimental`**.
-2. Installez le mod (voir ci-dessous).
+2. **[Abonnez-vous au mod sur le Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3773288151)** :
+   Steam le télécharge et le met à jour automatiquement.
 3. Dans le jeu, activez les mods et **autorisez les mods de script** dans les options de modding,
    puis activez **Caves of Qud – Traduction française** dans le menu des mods.
 4. En bas à gauche du menu principal, dans **Languages**, choisissez **Français**.
 5. Redémarrez le jeu quand il le demande.
 
-**Installer la dernière version depuis GitHub** (inclut les corrections les plus récentes) :
+**Ou, sans Steam Workshop : installer la toute dernière version depuis GitHub**
+(elle inclut les corrections pas encore publiées sur le Workshop) :
 
 1. Cliquez sur le bouton vert **Code** → **Download ZIP** en haut de cette page.
 2. Copiez `manifest.json` et le dossier `languages` dans :
